@@ -24,6 +24,9 @@ Export z n8n (prosinec 2026):
 - `creators.csv` – oblíbení autoři a jejich blogy / newslettery
 - `comics.csv` – komiksy (XKCD, SMBC, …)
 - `articles.json` – posouzené články (přijaté i odmítnuté), plní ho čtení feedů
+- `editions.json` – vydání za poslední týden (každý řádek = jeden článek ve vydání)
+- `komiksy.json` – nejnovější díl každého komiksu
+- `autori.json` – 3 nejnovější příspěvky každého aktivního autora
 
 Proč JSON a ne databáze SQLite: soubor je čitelný, na GitHubu je vidět, co přesně
 se při každém běhu změnilo, a jde snadno uložit z GitHub Actions. Článků je málo
@@ -51,6 +54,25 @@ ANTHROPIC_API_KEY=... npm run cteni-feedu
 Na GitHubu běží přes workflow `.github/workflows/cteni-feedu.yml` (záložka Actions →
 „Čtení feedů“ → Run workflow). Automatické spouštění každé 3 hodiny je zatím vypnuté.
 
+## Sestavení vydání (`src/vydani/`)
+
+Přepis n8n workflow „ŇuňuNews – sestavení vydání“ (v n8n běží v 6, 12 a 18 h):
+
+1. smaže vydání starší 7 dní a články starší 14 dní,
+2. z přijatých článků za posledních 36 h vybere nejlepší do sekcí
+   (novinky 25, věda 25, AI 20, cestování 15, vaření 15; skóre aspoň 50;
+   nejvýš 4 články z jednoho zdroje; nejvýš 24 českých a 6 španělských),
+3. najde nejnovější díl XKCD, SMBC a Avian Intelligence (`data/comics.csv`),
+4. stáhne 3 nejnovější příspěvky aktivních autorů (`data/creators.csv`).
+
+Když některý komiks nebo autor zrovna nejde stáhnout, zůstane poslední uložený stav.
+
+```bash
+npm run sestaveni-vydani
+```
+
+Na GitHubu: Actions → „Sestavení vydání“ → Run workflow.
+
 ### Klíč k Claude API
 
 Workflow čte klíč z GitHub secretu `ANTHROPIC_API_KEY`
@@ -61,8 +83,9 @@ Workflow čte klíč z GitHub secretu `ANTHROPIC_API_KEY`
 1. ✅ Založit repozitář a uložit export dat z n8n.
 2. ✅ Napsat skript, který stáhne články ze zdrojů v `data/`.
 3. ✅ Přidat posouzení článků přes Claude API.
-4. Vygenerovat statickou stránku a nasadit ji na Cloudflare Pages.
-5. Nastavit GitHub Actions, aby vše běželo automaticky podle plánu.
-6. Chvíli provozovat souběžně s n8n, porovnat výsledky a pak n8n workflow vypnout.
+4. ✅ Sestavit vydání, komiksy a příspěvky autorů.
+5. Vygenerovat statickou stránku a nasadit ji na Cloudflare Pages.
+6. Nastavit GitHub Actions, aby vše běželo automaticky podle plánu.
+7. Chvíli provozovat souběžně s n8n, porovnat výsledky a pak n8n workflow vypnout.
 
 Workflow v n8n zůstává beze změny, dokud nová verze nebude ověřená.

@@ -12,9 +12,9 @@ on:
   # schedule:
   #   - cron: '45 1,4,7,10,13,16,19,22 * * *'
 
-# Nikdy neběží dva běhy najednou (oba by zapisovaly do stejného souboru).
+# Nikdy neběží dva běhy najednou (všechny workflow zapisují do složky data/).
 concurrency:
-  group: cteni-feedu
+  group: nununews-data
   cancel-in-progress: false
 
 permissions:
