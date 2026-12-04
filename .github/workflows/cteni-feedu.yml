@@ -1,0 +1,58 @@
+# Čtení feedů: stáhne články, nechá je posoudit Claudem a uloží data/articles.json.
+name: Čtení feedů
+
+on:
+  # Ruční spuštění tlačítkem "Run workflow" na záložce Actions.
+  workflow_dispatch:
+
+  # Automatické spouštění je ZATÍM VYPNUTÉ (aby nevznikaly náklady a neběželo souběžně s n8n).
+  # Zapnete ho odstraněním "#" na dvou řádcích níže.
+  # GitHub počítá čas v UTC. n8n běží v :45 hodin 2,5,8,...,23 pražského času.
+  # V zimě (UTC+1) to odpovídá níže uvedeným hodinám přesně, v létě (UTC+2) poběží o hodinu později.
+  # schedule:
+  #   - cron: '45 1,4,7,10,13,16,19,22 * * *'
+
+# Nikdy neběží dva běhy najednou (oba by zapisovaly do stejného souboru).
+concurrency:
+  group: cteni-feedu
+  cancel-in-progress: false
+
+permissions:
+  contents: write   # aby mohl uložit data/articles.json zpět do repozitáře
+
+jobs:
+  cteni-feedu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Testy
+        run: npm test
+
+      - name: Čtení a posouzení článků
+        run: npm run cteni-feedu
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+
+      # Uloží výsledek i tehdy, když část dávek selhala (úspěšné dávky se neztratí).
+      - name: Uložit data/articles.json
+        if: always()
+        run: |
+          if git diff --quiet -- data/articles.json; then
+            echo "Žádné nové články."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/articles.json
+          git commit -m "Čtení feedů: nové články"
+          git pull --rebase
+          git push
