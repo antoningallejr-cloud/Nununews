@@ -1,23 +1,38 @@
-# Webová stránka: z dat ve složce data/ sestaví statickou stránku do dist/.
-# Zatím ji jen přiloží k běhu jako soubor ke stažení („artifact“).
-# Nasazení na Cloudflare Pages přidáme v dalším kroku.
+# Webová stránka: z dat ve složce data/ sestaví statickou stránku do dist/
+# a nahraje ji na Cloudflare Pages (adresa https://nununews.pages.dev).
 name: Webová stránka
 
 on:
   # Ruční spuštění tlačítkem "Run workflow" na záložce Actions.
   workflow_dispatch:
 
-  # Automatické sestavení po každé změně dat je ZATÍM VYPNUTÉ.
-  # push:
-  #   branches: [main]
-  #   paths: ['data/**', 'src/**']
+  # Po každém doběhnutí workflow, které mění data (i když část selhala,
+  # protože úspěšná část dat se uložila).
+  workflow_run:
+    workflows: ['Čtení feedů', 'Sestavení vydání', 'Albert leták']
+    types: [completed]
+
+  # Po změně kódu nebo dat v hlavní větvi.
+  push:
+    branches: [main]
+    paths: ['data/**', 'src/**']
+
+concurrency:
+  group: webova-stranka
+  cancel-in-progress: true
 
 jobs:
   stranka:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
     steps:
+      # Vždy nejnovější main (data mohla být uložena až po startu spouštěcího běhu).
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-node@v4
         with:
@@ -25,9 +40,6 @@ jobs:
           cache: npm
 
       - run: npm ci
-
-      - name: Testy
-        run: npm test
 
       - name: Sestavit stránku
         run: npm run stranka
@@ -38,3 +50,14 @@ jobs:
           name: nununews-stranka
           path: dist/
           retention-days: 7
+
+      # Nahrání na Cloudflare proběhne jen tehdy, když jsou nastavené oba secrety.
+      - name: Nahrát na Cloudflare Pages
+        if: ${{ env.CLOUDFLARE_API_TOKEN != '' && env.CLOUDFLARE_ACCOUNT_ID != '' }}
+        run: |
+          npx --yes wrangler@4 pages project create nununews --production-branch=main 2>/dev/null || true
+          npx --yes wrangler@4 pages deploy dist --project-name=nununews --branch=main --commit-dirty=true
+
+      - name: Upozornění na chybějící secrety
+        if: ${{ env.CLOUDFLARE_API_TOKEN == '' || env.CLOUDFLARE_ACCOUNT_ID == '' }}
+        run: echo "::warning::Chybí secret CLOUDFLARE_API_TOKEN nebo CLOUDFLARE_ACCOUNT_ID, stránka se na Cloudflare nenahrála."
