@@ -1,0 +1,9 @@
+poradi,name,feed_url,site_url,active
+1,Kechlibar,https://kechlibar.net/feed/,https://kechlibar.net,true
+2,Musings of a Wandering Mind (Zoe Scaman),https://zoescaman.substack.com/feed,https://zoescaman.substack.com,true
+3,PHỞznámky,https://blog.phosh.uk/rss,https://blog.phosh.uk,true
+4,The Etymology Nerd (Adam Aleksic),https://etymology.substack.com/feed,https://etymology.substack.com,true
+5,The Map is Mostly Water (Simon Sarris),https://map.simonsarris.com/feed,https://map.simonsarris.com,true
+6,Pluralistic (Cory Doctorow),https://pluralistic.net/feed/,https://pluralistic.net,true
+7,Notes from the Quirky Kitchen,,https://quirkycookiescakes.wordpress.com,false
+8,Zbyhněv,,https://zbyhnev.wordpress.com,false

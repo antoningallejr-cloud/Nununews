@@ -1,0 +1,79 @@
+name,feed_url,language,section,active,note
+Good News Network,https://www.goodnewsnetwork.org/feed/,en,novinky,true,dobré zprávy
+Positive News,https://www.positive.news/feed/,en,novinky,true,dobré zprávy
+Reasons to be Cheerful,https://reasonstobecheerful.world/feed/,en,novinky,true,dobré zprávy
+The Optimist Daily,https://www.optimistdaily.com/feed/,en,novinky,true,dobré zprávy
+Good Good Good,https://www.goodgoodgood.co/articles/rss.xml,en,novinky,true,dobré zprávy
+Fix the News,https://fixthenews.substack.com/feed,en,novinky,true,dobré zprávy
+The Guardian – The Upside,https://www.theguardian.com/world/series/the-upside/rss,en,novinky,true,dobré zprávy
+YES! Magazine,https://www.yesmagazine.org/feed,en,novinky,true,dobré zprávy
+BBC News,https://feeds.bbci.co.uk/news/rss.xml,en,novinky,true,obecné zprávy
+BBC World,https://feeds.bbci.co.uk/news/world/rss.xml,en,novinky,true,obecné zprávy
+The Guardian World,https://www.theguardian.com/world/rss,en,novinky,true,obecné zprávy
+The Guardian Environment,https://www.theguardian.com/environment/rss,en,novinky,true,obecné zprávy
+iROZHLAS,https://www.irozhlas.cz/rss/irozhlas,cs,novinky,true,obecné zprávy
+Deník.cz,https://www.denik.cz/rss/zpravy.html,cs,novinky,true,obecné zprávy
+20minutos,https://www.20minutos.es/rss/,es,novinky,true,jednodušší španělština
+BBC Science,https://feeds.bbci.co.uk/news/science_and_environment/rss.xml,en,veda,true,
+The Guardian Science,https://www.theguardian.com/science/rss,en,veda,true,
+ScienceDaily,https://www.sciencedaily.com/rss/top/science.xml,en,veda,true,
+Phys.org,https://phys.org/rss-feed/,en,veda,true,
+NASA,https://www.nasa.gov/feed/,en,veda,true,
+Quanta Magazine,https://www.quantamagazine.org/feed/,en,veda,true,málo článků
+Nature,https://www.nature.com/nature.rss,en,veda,true,biotech/zdraví
+Nature – Biotechnology,https://www.nature.com/subjects/biotechnology.rss,en,veda,true,biotech
+Science News,https://www.sciencenews.org/feed,en,veda,true,
+Science (AAAS) News,https://www.science.org/rss/news_current.xml,en,veda,true,
+MedicalXpress,https://medicalxpress.com/rss-feed/,en,veda,true,zdraví
+STAT News,https://www.statnews.com/feed/,en,veda,true,zdraví/biotech
+GEN – Genetic Engineering News,https://www.genengnews.com/feed/,en,veda,true,biotech
+ScienceDaily Health,https://www.sciencedaily.com/rss/health_medicine.xml,en,veda,true,zdraví
+OSEL.cz,https://www.osel.cz/rss/rss.php,cs,veda,true,
+iROZHLAS Věda,https://www.irozhlas.cz/rss/irozhlas/section/veda-technologie,cs,veda,true,
+21. století,https://www.21stoleti.cz/feed/,cs,veda,true,
+Muy Interesante,https://www.muyinteresante.com/feed/,es,veda,true,
+20minutos Ciencia,https://www.20minutos.es/rss/ciencia/,es,veda,true,
+OpenAI,https://openai.com/news/rss.xml,en,ai,true,laboratoř
+Google DeepMind,https://deepmind.google/blog/rss.xml,en,ai,true,laboratoř
+Google Research,https://research.google/blog/rss/,en,ai,true,laboratoř
+Google AI Blog,https://blog.google/technology/ai/rss/,en,ai,true,laboratoř
+Anthropic (neoficiální feed),https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml,en,ai,true,neoficiální kopie novinek
+Hugging Face,https://huggingface.co/blog/feed.xml,en,ai,true,laboratoř
+NVIDIA,https://blogs.nvidia.com/feed/,en,ai,true,laboratoř
+Microsoft Research,https://www.microsoft.com/en-us/research/feed/,en,ai,true,laboratoř
+AWS Machine Learning,https://aws.amazon.com/blogs/machine-learning/feed/,en,ai,true,laboratoř
+MIT Technology Review AI,https://www.technologyreview.com/topic/artificial-intelligence/feed,en,ai,true,
+The Verge AI,https://www.theverge.com/rss/ai-artificial-intelligence/index.xml,en,ai,true,
+Ars Technica AI,https://arstechnica.com/ai/feed/,en,ai,true,
+TechCrunch AI,https://techcrunch.com/category/artificial-intelligence/feed/,en,ai,true,
+Simon Willison,https://simonwillison.net/atom/everything/,en,ai,true,
+Lupa.cz,https://www.lupa.cz/rss/clanky/,cs,ai,true,
+CzechCrunch,https://www.czechcrunch.cz/feed/,cs,ai,true,
+Živě.cz,https://www.zive.cz/rss/sc-47/,cs,ai,true,
+Xataka,https://www.xataka.com/index.xml,es,ai,true,
+Genbeta,https://www.genbeta.com/index.xml,es,ai,true,
+Finding the Universe,https://www.findingtheuniverse.com/feed/,en,cestovani,true,blog EU/UK
+Adventurous Kate,https://www.adventurouskate.com/feed/,en,cestovani,true,blog EU/UK
+The Travel Hack,https://www.thetravelhack.com/feed/,en,cestovani,true,blog EU/UK
+Travels of Adam,https://www.travelsofadam.com/feed/,en,cestovani,true,blog EU
+Wandering Wheatleys,https://wanderingwheatleys.com/feed/,en,cestovani,true,blog EU
+The Whole World Is a Playground,https://www.thewholeworldisaplayground.com/feed/,en,cestovani,true,blog EU/UK
+Earth Trekkers,https://www.earthtrekkers.com/feed/,en,cestovani,true,blog
+The Guardian Travel,https://www.theguardian.com/travel/rss,en,cestovani,true,
+Atlas Obscura,https://www.atlasobscura.com/feeds/latest,en,cestovani,true,
+Condé Nast Traveler,https://www.cntraveler.com/feed/rss,en,cestovani,true,
+Time Out London,https://www.timeout.com/london/blog/feed.rss,en,cestovani,true,
+Nomadic Matt,https://www.nomadicmatt.com/feed/,en,cestovani,false,vypnuto – málo aktivní
+iDNES Cestování,https://www.idnes.cz/cestovani/rss,cs,cestovani,true,
+Traveler.es,https://www.traveler.es/feed/rss,es,cestovani,true,
+20minutos Viajes,https://www.20minutos.es/rss/viajes/,es,cestovani,true,
+The Guardian Food,https://www.theguardian.com/food/rss,en,vareni,true,
+Bon Appétit,https://www.bonappetit.com/feed/rss,en,vareni,true,
+King Arthur Baking,https://www.kingarthurbaking.com/blog/feed,en,vareni,true,pečení
+Sally's Baking Addiction,https://sallysbakingaddiction.com/feed/,en,vareni,true,pečení
+Smitten Kitchen,https://smittenkitchen.com/feed/,en,vareni,true,
+Budget Bytes,https://www.budgetbytes.com/feed/,en,vareni,true,
+Apetit,https://www.apetitonline.cz/rss,cs,vareni,true,
+TopRecepty.cz,https://www.toprecepty.cz/rss/,cs,vareni,true,
+Directo al Paladar,https://www.directoalpaladar.com/index.xml,es,vareni,true,
+20minutos Gastronomía,https://www.20minutos.es/rss/gastronomia/,es,vareni,true,

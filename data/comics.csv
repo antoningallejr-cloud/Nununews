@@ -1,0 +1,4 @@
+klic,poradi,serie,autor,feed_url,archiv_url
+xkcd,1,XKCD,Randall Munroe,https://xkcd.com/atom.xml,https://xkcd.com/archive/
+smbc,2,SMBC,Zach Weinersmith,https://www.smbc-comics.com/comic/rss,https://www.smbc-comics.com/
+avian,3,Avian Intelligence,David Revoy,https://www.peppercarrot.com/en/rss/miniFantasyTheater.xml,https://www.peppercarrot.com/en/webcomics/miniFantasyTheater__Avian-Intelligence.html
