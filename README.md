@@ -103,6 +103,14 @@ liší se jen způsob doručení: místo serveru vznikne statická stránka ve s
 npm run stranka     # pak otevřete dist/index.html v prohlížeči
 ```
 
+### Nasazení na Cloudflare Pages
+
+Workflow „Webová stránka“ se spustí sám po každém čtení feedů, sestavení vydání
+a čtení letáku. Sestaví stránku a nahraje ji na https://nununews.pages.dev.
+Potřebuje GitHub secrety `CLOUDFLARE_API_TOKEN` (token s oprávněním
+*Account → Cloudflare Pages → Edit*) a `CLOUDFLARE_ACCOUNT_ID`. Bez nich stránku
+jen sestaví a přiloží ke stažení.
+
 ### Klíč k Claude API
 
 Workflow čte klíč z GitHub secretu `ANTHROPIC_API_KEY`
@@ -115,7 +123,7 @@ Workflow čte klíč z GitHub secretu `ANTHROPIC_API_KEY`
 3. ✅ Přidat posouzení článků přes Claude API.
 4. ✅ Sestavit vydání, komiksy a příspěvky autorů.
 5. ✅ Vygenerovat statickou stránku.
-6. Nasadit stránku na Cloudflare Pages.
+6. ✅ Nasadit stránku na Cloudflare Pages.
 7. Nastavit GitHub Actions, aby vše běželo automaticky podle plánu.
 8. Chvíli provozovat souběžně s n8n, porovnat výsledky a pak n8n workflow vypnout.
 
