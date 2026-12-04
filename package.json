@@ -4,9 +4,12 @@
   "private": true,
   "description": "ŇuňuNews – osobní zpravodaj",
   "type": "module",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "cteni-feedu": "node src/cteni-feedu.js",
+    "sestaveni-vydani": "node src/sestaveni-vydani.js",
     "test": "node --test"
   },
   "dependencies": {
