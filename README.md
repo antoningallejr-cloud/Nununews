@@ -26,6 +26,8 @@ Export z n8n (prosinec 2026):
 - `articles.json` – posouzené články (přijaté i odmítnuté), plní ho čtení feedů
 - `editions.json` – vydání za poslední týden (každý řádek = jeden článek ve vydání)
 - `komiksy.json` – nejnovější díl každého komiksu
+- `albert-akce.json` – akce z letáku Albert, `albert-strany.json` – už přečtené strany,
+  `albert-stav.json` – týden, pro který je leták celý přečtený
 - `autori.json` – 3 nejnovější příspěvky každého aktivního autora
 
 Proč JSON a ne databáze SQLite: soubor je čitelný, na GitHubu je vidět, co přesně
@@ -72,6 +74,20 @@ npm run sestaveni-vydani
 ```
 
 Na GitHubu: Actions → „Sestavení vydání“ → Run workflow.
+
+## Albert leták (`src/albert/`)
+
+Přepis n8n workflow „ŇuňuNews – Albert leták“ (v n8n běží v úterý a ve středu každou hodinu):
+
+1. když je leták pro tento týden už celý přečtený (`data/albert-stav.json`), skončí,
+2. smaže akce a strany starší 21 dní,
+3. najde na albert.cz supermarketový leták a vybere nejvýš 10 nepřečtených stran,
+4. pošle obrázky stran po dvou Claudovi, který vypíše zboží, ceny a kategorie,
+5. uloží akce; stránky, které se nepovedly, zkusí při dalším běhu.
+
+```bash
+ANTHROPIC_API_KEY=... npm run albert-letak
+```
 
 ## Webová stránka (`src/web/`)
 

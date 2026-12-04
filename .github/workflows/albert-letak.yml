@@ -1,0 +1,57 @@
+# Albert leták: najde nový supermarketový leták, nechá Clauda přečíst obrázky stran
+# a uloží akce do data/albert-akce.json. Za jeden běh přečte nejvýš 10 stran.
+name: Albert leták
+
+on:
+  # Ruční spuštění tlačítkem "Run workflow" na záložce Actions.
+  workflow_dispatch:
+
+  # Automatické spouštění je ZATÍM VYPNUTÉ (aby neběželo souběžně s n8n).
+  # n8n běží v úterý a ve středu každou hodinu 7–22 h pražského času.
+  # GitHub počítá v UTC: v zimě to sedí přesně, v létě o hodinu později.
+  # schedule:
+  #   - cron: '0 6-21 * * 2,3'
+
+concurrency:
+  group: nununews-data
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  albert-letak:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Testy
+        run: npm test
+
+      - name: Přečíst leták
+        run: npm run albert-letak
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+
+      # Uloží i část, která se povedla (zbylé strany se zkusí příště).
+      - name: Uložit data
+        if: always()
+        run: |
+          if git diff --quiet -- data/; then
+            echo "Žádné změny."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git commit -m "Albert leták: nové akce"
+          git pull --rebase
+          git push
