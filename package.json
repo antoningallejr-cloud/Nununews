@@ -10,6 +10,7 @@
   "scripts": {
     "cteni-feedu": "node src/cteni-feedu.js",
     "sestaveni-vydani": "node src/sestaveni-vydani.js",
+    "albert-letak": "node src/albert-letak.js",
     "stranka": "node src/postavit-stranku.js",
     "test": "node --test"
   },
