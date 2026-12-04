@@ -6,11 +6,11 @@ on:
   # Ruční spuštění tlačítkem "Run workflow" na záložce Actions.
   workflow_dispatch:
 
-  # Automatické spouštění je ZATÍM VYPNUTÉ (aby neběželo souběžně s n8n).
+  # Automatické spouštění (vypnete ho tak, že před dva řádky schedule/cron dáte "#").
   # n8n běží v úterý a ve středu každou hodinu 7–22 h pražského času.
   # GitHub počítá v UTC: v zimě to sedí přesně, v létě o hodinu později.
-  # schedule:
-  #   - cron: '0 6-21 * * 2,3'
+  schedule:
+    - cron: '0 6-21 * * 2,3'
 
 concurrency:
   group: nununews-data
