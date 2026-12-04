@@ -5,12 +5,11 @@ on:
   # Ruční spuštění tlačítkem "Run workflow" na záložce Actions.
   workflow_dispatch:
 
-  # Automatické spouštění je ZATÍM VYPNUTÉ (aby nevznikaly náklady a neběželo souběžně s n8n).
-  # Zapnete ho odstraněním "#" na dvou řádcích níže.
+  # Automatické spouštění (vypnete ho tak, že před dva řádky schedule/cron dáte "#").
   # GitHub počítá čas v UTC. n8n běží v :45 hodin 2,5,8,...,23 pražského času.
   # V zimě (UTC+1) to odpovídá níže uvedeným hodinám přesně, v létě (UTC+2) poběží o hodinu později.
-  # schedule:
-  #   - cron: '45 1,4,7,10,13,16,19,22 * * *'
+  schedule:
+    - cron: '45 1,4,7,10,13,16,19,22 * * *'
 
 # Nikdy neběží dva běhy najednou (všechny workflow zapisují do složky data/).
 concurrency:
