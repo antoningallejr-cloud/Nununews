@@ -73,6 +73,20 @@ npm run sestaveni-vydani
 
 Na GitHubu: Actions → „Sestavení vydání“ → Run workflow.
 
+## Webová stránka (`src/web/`)
+
+Přepis n8n workflow „ŇuňuNews – webová stránka“. Vzhled a texty jsou beze změny,
+liší se jen způsob doručení: místo serveru vznikne statická stránka ve složce `dist/`.
+
+- `dist/index.html` – nejnovější vydání,
+- `dist/vydani-RRRR-MM-DD-HHMM.html` – archivní vydání za poslední týden,
+- hledání v akcích Albertu běží přímo v prohlížeči (adresa `?hledat=…` funguje dál),
+- „před 3 h“ a „dnes / včera“ se přepočítá při otevření stránky.
+
+```bash
+npm run stranka     # pak otevřete dist/index.html v prohlížeči
+```
+
 ### Klíč k Claude API
 
 Workflow čte klíč z GitHub secretu `ANTHROPIC_API_KEY`
@@ -84,8 +98,9 @@ Workflow čte klíč z GitHub secretu `ANTHROPIC_API_KEY`
 2. ✅ Napsat skript, který stáhne články ze zdrojů v `data/`.
 3. ✅ Přidat posouzení článků přes Claude API.
 4. ✅ Sestavit vydání, komiksy a příspěvky autorů.
-5. Vygenerovat statickou stránku a nasadit ji na Cloudflare Pages.
-6. Nastavit GitHub Actions, aby vše běželo automaticky podle plánu.
-7. Chvíli provozovat souběžně s n8n, porovnat výsledky a pak n8n workflow vypnout.
+5. ✅ Vygenerovat statickou stránku.
+6. Nasadit stránku na Cloudflare Pages.
+7. Nastavit GitHub Actions, aby vše běželo automaticky podle plánu.
+8. Chvíli provozovat souběžně s n8n, porovnat výsledky a pak n8n workflow vypnout.
 
 Workflow v n8n zůstává beze změny, dokud nová verze nebude ověřená.

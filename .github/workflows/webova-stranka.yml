@@ -1,0 +1,40 @@
+# Webová stránka: z dat ve složce data/ sestaví statickou stránku do dist/.
+# Zatím ji jen přiloží k běhu jako soubor ke stažení („artifact“).
+# Nasazení na Cloudflare Pages přidáme v dalším kroku.
+name: Webová stránka
+
+on:
+  # Ruční spuštění tlačítkem "Run workflow" na záložce Actions.
+  workflow_dispatch:
+
+  # Automatické sestavení po každé změně dat je ZATÍM VYPNUTÉ.
+  # push:
+  #   branches: [main]
+  #   paths: ['data/**', 'src/**']
+
+jobs:
+  stranka:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Testy
+        run: npm test
+
+      - name: Sestavit stránku
+        run: npm run stranka
+
+      - name: Přiložit stránku ke stažení
+        uses: actions/upload-artifact@v4
+        with:
+          name: nununews-stranka
+          path: dist/
+          retention-days: 7
