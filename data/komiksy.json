@@ -1,1 +1,41 @@
-[]
+[
+  {
+    "klic": "xkcd",
+    "poradi": 1,
+    "serie": "XKCD",
+    "autor": "Randall Munroe",
+    "archiv_url": "https://xkcd.com/archive/",
+    "nazev": "the xkcd store is back",
+    "odkaz": "https://store.xkcd.com/",
+    "obrazek_url": "https://imgs.xkcd.com/store_news/news_back.png",
+    "popisek": "xkcd store news",
+    "vydano": "2026-12-03T00:00:00.000Z",
+    "zkontrolovano_at": "2026-12-04T12:26:42.885Z"
+  },
+  {
+    "klic": "smbc",
+    "poradi": 2,
+    "serie": "SMBC",
+    "autor": "Zach Weinersmith",
+    "archiv_url": "https://www.smbc-comics.com/",
+    "nazev": "Clip",
+    "odkaz": "https://www.smbc-comics.com/comic/clip",
+    "obrazek_url": "https://www.smbc-comics.com/comics/1796260986-20261203.webp",
+    "popisek": "Please, METR. I will personally pay for up to 2^12 paperclips.",
+    "vydano": "2026-12-03T16:20:00.000Z",
+    "zkontrolovano_at": "2026-12-04T12:26:42.885Z"
+  },
+  {
+    "klic": "avian",
+    "poradi": 3,
+    "serie": "Avian Intelligence",
+    "autor": "David Revoy",
+    "archiv_url": "https://www.peppercarrot.com/en/webcomics/miniFantasyTheater__Avian-Intelligence.html",
+    "nazev": "81. The Illusion of Productivity",
+    "odkaz": "https://www.peppercarrot.com/en/miniFantasyTheater/081.html",
+    "obrazek_url": "https://www.peppercarrot.com/0_sources/miniFantasyTheater/low-res/en_081_miniFantasyTheater.jpg",
+    "popisek": "",
+    "vydano": "2026-12-02T18:30:00.000Z",
+    "zkontrolovano_at": "2026-12-04T12:26:42.885Z"
+  }
+]

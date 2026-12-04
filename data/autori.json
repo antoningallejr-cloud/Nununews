@@ -1,1 +1,152 @@
-[]
+[
+  {
+    "poradi": 1,
+    "name": "Kechlibar",
+    "prispevky": [
+      {
+        "nazev": "Když se kryptografie otřásá v základech",
+        "odkaz": "https://kechlibar.net/2026/12/03/kdyz-se-kryptografie-otrasa-v-zakladech/",
+        "vydano": "2026-12-03T10:31:10.000Z",
+        "perex": "Až dosud se dalo říci, že inovace plynoucí z nasazení AI měly jen okrajový dopad na praktický život populace. Jistě, úřady si stěžují na to, že je zavalila uměle vygenerovaná podání, a školáci všech stupňů podvádějí se…"
+      },
+      {
+        "nazev": "… a ozval se Vox čili hlas",
+        "odkaz": "https://kechlibar.net/2026/12/02/a-ozval-se-vox-cili-hlas/",
+        "vydano": "2026-12-02T12:04:48.000Z",
+        "perex": "Španělsko bude mít po mnoha letech pravicovou vládu. Poté, co španělským parlamentem těsně neprošly dva levicové návrhy zákonů o bydlení (nejkontroverznějším bodem bylo automatické prodlužování nájemních smluv)…"
+      },
+      {
+        "nazev": "Kdyby to mělo zachránit 0,8 života … !",
+        "odkaz": "https://kechlibar.net/2026/12/01/kdyby-to-melo-zachranit-08-zivota/",
+        "vydano": "2026-12-01T10:33:43.000Z",
+        "perex": "Jedním z poněkud dystopických směrů, kterým se moderní civilizace ubírá, je vznik “silnoslabých” států, které na jednu stranu vykazují až obřadnou bezmocnost, co se některých věcí týče (zásadní reforma imigrační a…"
+      }
+    ],
+    "zkontrolovano_at": "2026-12-04T12:26:42.885Z"
+  },
+  {
+    "poradi": 2,
+    "name": "Musings of a Wandering Mind (Zoe Scaman)",
+    "prispevky": [
+      {
+        "nazev": "The Tithe",
+        "odkaz": "https://zoescaman.substack.com/p/the-tithe",
+        "vydano": "2026-10-26T17:37:20.000Z",
+        "perex": "How AI broke fandom’s oldest currency"
+      },
+      {
+        "nazev": "The Identity Shift",
+        "odkaz": "https://zoescaman.substack.com/p/the-identity-shift",
+        "vydano": "2026-09-28T11:56:04.000Z",
+        "perex": "A talk from a year ago, revisited the week the agent got a face"
+      },
+      {
+        "nazev": "Dull Knives",
+        "odkaz": "https://zoescaman.substack.com/p/dull-knives",
+        "vydano": "2026-09-22T13:33:07.000Z",
+        "perex": "AI is being trained to be right. Nobody is training it to be original."
+      }
+    ],
+    "zkontrolovano_at": "2026-12-04T12:26:42.885Z"
+  },
+  {
+    "poradi": 3,
+    "name": "PHỞznámky",
+    "prispevky": [
+      {
+        "nazev": "Laskavost, která se nedá změřit",
+        "odkaz": "https://blog.phosh.uk/3mzudntwprc2i",
+        "vydano": "2026-11-09T06:52:22.000Z",
+        "perex": "O pomoci, vděčnosti a neviditelných dluzích, které někdy vznikají bez našeho souhlasu."
+      },
+      {
+        "nazev": "Polévka k snídani. A jiné skandály.",
+        "odkaz": "https://blog.phosh.uk/3mzidrlwo422c",
+        "vydano": "2026-11-04T12:22:34.000Z",
+        "perex": "O jídle, tradicích a pravidlech, která jsme si spletli s přírodními zákony."
+      },
+      {
+        "nazev": "Přestaňte mi říkat, že jsem odvážná.",
+        "odkaz": "https://blog.phosh.uk/3mzffzgcz3c2k",
+        "vydano": "2026-11-03T08:24:45.000Z",
+        "perex": "O komplimentech, které z cizího rozhodnutí dělají hrdinský příběh."
+      }
+    ],
+    "zkontrolovano_at": "2026-12-04T12:26:42.885Z"
+  },
+  {
+    "poradi": 4,
+    "name": "The Etymology Nerd (Adam Aleksic)",
+    "prispevky": [
+      {
+        "nazev": "post-human humor",
+        "odkaz": "https://etymology.substack.com/p/post-human-humor",
+        "vydano": "2026-10-30T21:49:45.000Z",
+        "perex": "on becoming brainrot"
+      },
+      {
+        "nazev": "reporting on everything",
+        "odkaz": "https://etymology.substack.com/p/reporting-on-everything",
+        "vydano": "2026-09-29T00:19:14.000Z",
+        "perex": "Media freaks love when a Weird Thing Happens."
+      },
+      {
+        "nazev": "lolcow theory of the internet",
+        "odkaz": "https://etymology.substack.com/p/lolcow-theory-of-the-internet",
+        "vydano": "2026-09-17T03:05:33.000Z",
+        "perex": "I’m back on schizogram again."
+      }
+    ],
+    "zkontrolovano_at": "2026-12-04T12:26:42.885Z"
+  },
+  {
+    "poradi": 5,
+    "name": "The Map is Mostly Water (Simon Sarris)",
+    "prispevky": [
+      {
+        "nazev": "Works and Days (Lately)",
+        "odkaz": "https://map.simonsarris.com/p/works-and-days-lately",
+        "vydano": "2026-11-16T01:59:38.000Z",
+        "perex": "Designing a Newer, Older Home, and Camera Nocta"
+      },
+      {
+        "nazev": "An interview about parenting, some tidings, and [paid subscribers] Ask Me Anything about parenting",
+        "odkaz": "https://map.simonsarris.com/p/an-interview-about-parenting-some",
+        "vydano": "2026-07-25T13:53:41.000Z",
+        "perex": "I was interviewed by Nicole Ruiz for The Third Oikos, mostly about my life as it relates to parenting."
+      },
+      {
+        "nazev": "Fujifilm X100 vs Leica Q vs Ricoh GR",
+        "odkaz": "https://map.simonsarris.com/p/fujifilm-x100-vs-leica-q-vs-ricoh",
+        "vydano": "2026-07-18T22:24:50.000Z",
+        "perex": "Notes on three fixed-lens camera lines"
+      }
+    ],
+    "zkontrolovano_at": "2026-12-04T12:26:42.885Z"
+  },
+  {
+    "poradi": 6,
+    "name": "Pluralistic (Cory Doctorow)",
+    "prispevky": [
+      {
+        "nazev": "A year in illustration (2026 edition)",
+        "odkaz": "https://pluralistic.net/2026/12/03/eating-the-elephant/",
+        "vydano": "2026-12-03T12:00:59.000Z",
+        "perex": "Portrait of the artist as an old man."
+      },
+      {
+        "nazev": "Every book I reviewed in 2026",
+        "odkaz": "https://pluralistic.net/2026/12/02/too-busy-writing/",
+        "vydano": "2026-12-02T10:23:46.000Z",
+        "perex": "A shorter list than usual, to my lasting regret."
+      },
+      {
+        "nazev": "Personal computing",
+        "odkaz": "https://pluralistic.net/2026/11/30/rainbows-end/",
+        "vydano": "2026-11-30T12:19:31.000Z",
+        "perex": "Vibe coding fixes all the things, but where will the FLOSS developers come from?"
+      }
+    ],
+    "zkontrolovano_at": "2026-12-04T12:26:42.885Z"
+  }
+]
