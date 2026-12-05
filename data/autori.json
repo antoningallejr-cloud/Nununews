@@ -22,7 +22,7 @@
         "perex": "Španělsko bude mít po mnoha letech pravicovou vládu. Poté, co španělským parlamentem těsně neprošly dva levicové návrhy zákonů o bydlení (nejkontroverznějším bodem bylo automatické prodlužování nájemních smluv)…"
       }
     ],
-    "zkontrolovano_at": "2026-12-05T11:48:14.761Z"
+    "zkontrolovano_at": "2026-12-05T17:40:57.162Z"
   },
   {
     "poradi": 2,
@@ -47,7 +47,7 @@
         "perex": "A talk from a year ago, revisited the week the agent got a face"
       }
     ],
-    "zkontrolovano_at": "2026-12-05T11:48:14.761Z"
+    "zkontrolovano_at": "2026-12-05T17:40:57.162Z"
   },
   {
     "poradi": 3,
@@ -72,7 +72,7 @@
         "perex": "O komplimentech, které z cizího rozhodnutí dělají hrdinský příběh."
       }
     ],
-    "zkontrolovano_at": "2026-12-05T11:48:14.761Z"
+    "zkontrolovano_at": "2026-12-05T17:40:57.162Z"
   },
   {
     "poradi": 4,
@@ -97,7 +97,7 @@
         "perex": "I’m back on schizogram again."
       }
     ],
-    "zkontrolovano_at": "2026-12-05T11:48:14.761Z"
+    "zkontrolovano_at": "2026-12-05T17:40:57.162Z"
   },
   {
     "poradi": 5,
@@ -122,12 +122,18 @@
         "perex": "Notes on three fixed-lens camera lines"
       }
     ],
-    "zkontrolovano_at": "2026-12-05T11:48:14.761Z"
+    "zkontrolovano_at": "2026-12-05T17:40:57.162Z"
   },
   {
     "poradi": 6,
     "name": "Pluralistic (Cory Doctorow)",
     "prispevky": [
+      {
+        "nazev": "Californians have the legal right to bypass customer service chatbots",
+        "odkaz": "https://pluralistic.net/2026/12/05/thank-you-come-again/",
+        "vydano": "2026-12-05T14:24:20.000Z",
+        "perex": "AI is what you use if you don't care whether the job is done well."
+      },
       {
         "nazev": "Regulating, fast and slow",
         "odkaz": "https://pluralistic.net/2026/12/04/quick-fixes/",
@@ -139,14 +145,8 @@
         "odkaz": "https://pluralistic.net/2026/12/03/eating-the-elephant/",
         "vydano": "2026-12-03T12:00:59.000Z",
         "perex": "Portrait of the artist as an old man."
-      },
-      {
-        "nazev": "Every book I reviewed in 2026",
-        "odkaz": "https://pluralistic.net/2026/12/02/too-busy-writing/",
-        "vydano": "2026-12-02T10:23:46.000Z",
-        "perex": "A shorter list than usual, to my lasting regret."
       }
     ],
-    "zkontrolovano_at": "2026-12-05T11:48:14.761Z"
+    "zkontrolovano_at": "2026-12-05T17:40:57.162Z"
   }
 ]

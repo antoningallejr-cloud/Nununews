@@ -10,7 +10,7 @@
     "obrazek_url": "https://imgs.xkcd.com/store_news/news_back.png",
     "popisek": "xkcd store news",
     "vydano": "2026-12-03T00:00:00.000Z",
-    "zkontrolovano_at": "2026-12-05T11:48:14.761Z"
+    "zkontrolovano_at": "2026-12-05T17:40:57.162Z"
   },
   {
     "klic": "smbc",
@@ -18,12 +18,12 @@
     "serie": "SMBC",
     "autor": "Zach Weinersmith",
     "archiv_url": "https://www.smbc-comics.com/",
-    "nazev": "Mona",
-    "odkaz": "https://www.smbc-comics.com/comic/mona",
-    "obrazek_url": "https://www.smbc-comics.com/comics/1796349656-20261204.webp",
-    "popisek": "Not to brag, but I have a BA in ASB.",
-    "vydano": "2026-12-04T16:40:05.000Z",
-    "zkontrolovano_at": "2026-12-05T11:48:14.761Z"
+    "nazev": "Fate",
+    "odkaz": "https://www.smbc-comics.com/comic/fate",
+    "obrazek_url": "https://www.smbc-comics.com/comics/1796427610-20261205.webp",
+    "popisek": "Later when he returns to slaughter he's way more chill about it.",
+    "vydano": "2026-12-05T16:20:00.000Z",
+    "zkontrolovano_at": "2026-12-05T17:40:57.162Z"
   },
   {
     "klic": "avian",
@@ -36,6 +36,6 @@
     "obrazek_url": "https://www.peppercarrot.com/0_sources/miniFantasyTheater/low-res/en_081_miniFantasyTheater.jpg",
     "popisek": "",
     "vydano": "2026-12-02T18:30:00.000Z",
-    "zkontrolovano_at": "2026-12-05T11:48:14.761Z"
+    "zkontrolovano_at": "2026-12-05T17:40:57.162Z"
   }
 ]
