@@ -10,7 +10,7 @@
     "obrazek_url": "https://imgs.xkcd.com/store_news/news_back.png",
     "popisek": "xkcd store news",
     "vydano": "2026-12-03T00:00:00.000Z",
-    "zkontrolovano_at": "2026-12-06T11:45:49.712Z"
+    "zkontrolovano_at": "2026-12-06T17:39:17.022Z"
   },
   {
     "klic": "smbc",
@@ -18,12 +18,12 @@
     "serie": "SMBC",
     "autor": "Zach Weinersmith",
     "archiv_url": "https://www.smbc-comics.com/",
-    "nazev": "Fate",
-    "odkaz": "https://www.smbc-comics.com/comic/fate",
-    "obrazek_url": "https://www.smbc-comics.com/comics/1796427610-20261205.webp",
-    "popisek": "Later when he returns to slaughter he's way more chill about it.",
-    "vydano": "2026-12-05T16:20:00.000Z",
-    "zkontrolovano_at": "2026-12-06T11:45:49.712Z"
+    "nazev": "Ego",
+    "odkaz": "https://www.smbc-comics.com/comic/ego",
+    "obrazek_url": "https://www.smbc-comics.com/comics/1796428688-20261206.webp",
+    "popisek": "Of course I'm not like this but you probably are.",
+    "vydano": "2026-12-06T16:20:00.000Z",
+    "zkontrolovano_at": "2026-12-06T17:39:17.022Z"
   },
   {
     "klic": "avian",
@@ -36,6 +36,6 @@
     "obrazek_url": "https://www.peppercarrot.com/0_sources/miniFantasyTheater/low-res/en_081_miniFantasyTheater.jpg",
     "popisek": "",
     "vydano": "2026-12-02T18:30:00.000Z",
-    "zkontrolovano_at": "2026-12-06T11:45:49.712Z"
+    "zkontrolovano_at": "2026-12-06T17:39:17.022Z"
   }
 ]
