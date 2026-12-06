@@ -12986,5 +12986,210 @@
     "simplified": false,
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/72e4/live/9c665b40-f0fa-11f1-b7f6-516d1600dd8b.jpg",
     "article_published_at": "2026-12-05T22:59:05.000Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/platny-zbrojni-pas-lovecke-listky-a-zadny-alkohol-policiste-na-vysocine-uz_2612060600_med",
+    "status": "rejected",
+    "first_seen_at": "2026-12-06T05:40:43.654Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/sport/zimni-sporty/snowboarding-svetovy-pohar-paralelni-obri-slalom-maderova-keclikova-minarik_2612060635_lbk",
+    "status": "accepted",
+    "title": "Snowboardistka Maděrová vybojovala první medaili ve Světovém poháru v sezoně. V Mylinu dojela třetí",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-06T05:40:43.654Z",
+    "score": 80,
+    "summary": "Zuzana Maděrová získala v čínském Mylinu bronzovou medaili v paralelním obřím slalomu a porazila juniorskou mistryni světa Mariji Traviničevovou. Týden po týmovém úspěchu s Kryštofem Minárikem se tak znovu umístila na třetím místě.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/uploader/profimedia-115628209_261206-063144_lbk.jpg?itok=NxhoSLJN",
+    "article_published_at": "2026-12-06T05:35:00.000Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/komentare/trumpuv-mir-v-kongu-rok-pote_2612060630_jor",
+    "status": "rejected",
+    "first_seen_at": "2026-12-06T05:40:43.654Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-svet/armada-spojenych-statu-vysetruje-moznost-ze-u-hormuzu-omylem-sestrelila-vlastni_2612060624_bva",
+    "status": "rejected",
+    "first_seen_at": "2026-12-06T05:40:43.654Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/sport/hokej/hokej-nhl-ny-rangers-colorado-ottawa-tampa-bay-carolina-toronto-vegas-winnipeg_2612060624_lbk",
+    "status": "accepted",
+    "title": "Hertl gólem rozhodl o výhře Vegas nad Winnipegem. Pastrňák s Nečasem se po zranění vrátili asistencemi",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-06T05:40:43.654Z",
+    "score": 70,
+    "summary": "Tomáš Hertl gólem v 56. minutě rozhodl o výhře Vegas 3:2 nad Winnipegem a byl vyhlášen první hvězdou. David Pastrňák a Martin Nečas se po zranění vrátili k zápasům s jednou asistencí.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/uploader/2026-11-28t202255z_1_261206-062000_lbk.JPG?itok=I1JhhNc5",
+    "article_published_at": "2026-12-06T05:24:00.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/ekonomika/na-stavbach-chybi-lidi-robot-nahradi-pet-zedniku-rika-kamil-jerabek/",
+    "status": "accepted",
+    "title": "Na stavbách chybí lidi. Robot nahradí pět zedníků, říká Kamil Jeřábek",
+    "source_name": "Deník.cz",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-06T05:40:43.654Z",
+    "score": 55,
+    "summary": "Kamil Jeřábek z firmy Wienerberger na konferenci uvedl, že robot může nahradit pět zedníků, protože na stavbách chybějí lidé. Rostoucí ceny paliv a energií přitom zvyšují náklady na výstavbu.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.denik.cz/images/api/image/1366x768/92a/92a3df70-d6e8-4d88-9878-8f0a54891b4e.jpeg",
+    "article_published_at": "2026-12-06T05:20:00.000Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/ods-v-usti-se-nepoucila-a-zase-ji-zbehl-zastupitel-ke-koalici-s-ano-a-spd-skodi_2612060600_jgr",
+    "status": "rejected",
+    "first_seen_at": "2026-12-06T05:40:43.654Z"
+  },
+  {
+    "url": "https://www.denik.cz/zdravi/moc-barva-zdravi/",
+    "status": "accepted",
+    "title": "Co všechno prozradí barva moči? Průhledná nemusí být vůbec dobrý signál",
+    "source_name": "Deník.cz",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-06T05:40:43.654Z",
+    "score": 55,
+    "summary": "Barva moči se může měnit kvůli pitnému režimu nebo jako varovný signál organismu. Téměř průhledná moč podle článku nemusí být dobrým znamením.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.denik.cz/images/api/image/1366x768/eea/eea5f9ae-e2eb-4241-85ae-1f8c8a4d5c6b.jpeg",
+    "article_published_at": "2026-12-06T05:00:00.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/ostatni-fotbal/kontroverze-specialni-helikoptera-a-udiv-soucek-nechteny-rekord-west-ham/",
+    "status": "accepted",
+    "title": "Kontroverze, speciální helikoptéra a údiv. Souček má „nechtěný“ rekord West Hamu",
+    "source_name": "Deník.cz",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-06T05:40:43.654Z",
+    "score": 60,
+    "summary": "Tomáš Souček nastoupil v základní sestavě West Hamu poprvé v sezoně s kapitánskou páskou a zařídil jediný gól v remíze 1:1 se Sheffieldem United. Zápas přinesl i sporné momenty, například uznaný gól z ofsajdu.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.denik.cz/images/api/image/1366x768/ebf/ebf88974-c86a-4baa-8c2c-3e22f55c2352.jpeg",
+    "article_published_at": "2026-12-06T05:00:00.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/ekonomika/duchody-v-roce-2027-terminy-vyplaceni-se-zmeni/",
+    "status": "accepted",
+    "title": "V roce 2027 přijdou seniorům důchody celkem čtyřikrát v jiném termínu",
+    "source_name": "Deník.cz",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-06T05:40:43.654Z",
+    "score": 60,
+    "summary": "Česká správa sociálního zabezpečení oznámila, že v roce 2027 dostanou penzisté důchod ve čtyřech případech v jiném termínu než obvykle. Letos tomu bylo šestkrát a důvodem bývají státní svátky.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.denik.cz/images/api/image/1366x768/94f/94f0f02a-c032-4a98-9e2b-53f57f9dae6c.jpeg",
+    "article_published_at": "2026-12-06T04:30:00.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/svet/iran-potaji-jedna-s-moskvou-o-raketovych-systemech-s-400/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-06T05:40:43.654Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-svet/ukrajina-rusko-zajatkyne-svedectvi_2612060500_ula",
+    "status": "rejected",
+    "first_seen_at": "2026-12-06T05:40:43.654Z"
+  },
+  {
+    "url": "https://www.denik.cz/historie/krvava-lazen-olympijsky-zapas-mezi-rusy-a-madary-se-pred-70-lety-zvrhl-v-bitku/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-06T05:40:43.654Z"
+  },
+  {
+    "url": "https://www.denik.cz/cesko/vanocni-kapr-spor-jak-by-se-mel-prodavat-zivy-mrtvy/",
+    "status": "accepted",
+    "title": "Boj o prodej živých kaprů graduje. Rybáři: Zákaz by měl vážné ekonomické dopady",
+    "source_name": "Deník.cz",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-06T05:40:43.654Z",
+    "score": 45,
+    "summary": "Spory o prodej živých kaprů o Vánocích pokračují, přičemž část politiků chce zákaz prodeje. Rybáři upozorňují na ekonomické dopady zákazu a na tradici, zatímco statistiky ukazují, že Češi sladkovodní ryby příliš nejedí.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.denik.cz/images/api/image/1366x768/91d/91d2e579-2da2-4849-a305-dd4271c5133b.jpeg",
+    "article_published_at": "2026-12-06T03:30:00.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/pro-zeny/tydenni-horoskop-od-7-prosince-pro-vsechna-znameni/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-06T05:40:43.654Z"
+  },
+  {
+    "url": "https://www.denik.cz/ekonomika/falesne-slevy-black-friday-alza-kupony-novy-trik/",
+    "status": "accepted",
+    "title": "Falešných slev na Black Friday přibylo. Alza i další obchody mají nový trik",
+    "source_name": "Deník.cz",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-06T05:40:43.654Z",
+    "score": 50,
+    "summary": "Velcí internetoví prodejci při výpočtu slev na Black Friday nezohlednili dřívější veřejné slevové kódy, takže zákazníkům ukazovali výhodnější nabídky, než byly ve skutečnosti. Česká obchodní inspekce podle článku může jít o porušení zákona.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.denik.cz/images/api/image/1366x768/934/934b353b-2f2c-4187-99a1-dd4b8fad81d7.jpeg",
+    "article_published_at": "2026-12-06T03:00:00.000Z"
+  },
+  {
+    "url": "http://www.osel.cz/15158-nemecky-startup-polaris-vypusti-na-prvni-let-novy-demonstrator-vesta.html",
+    "status": "accepted",
+    "title": "Německý startup Polaris vypustí na první let nový demonstrátor VESTA",
+    "source_name": "OSEL.cz",
+    "language": "cs",
+    "section": "veda",
+    "first_seen_at": "2026-12-06T05:40:43.654Z",
+    "score": 75,
+    "summary": "Německá firma POLARIS Spaceplanes chystá první let nového bezpilotního demonstrátoru VESTA. Osmimetrový stroj o vzletové hmotnosti kolem jedné tuny je dalším krokem k znovupoužitelným kosmickým a hypersonickým letounům.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-05T23:00:00.000Z"
+  },
+  {
+    "url": "https://www.directoalpaladar.com/salud/costumbre-que-debemos-evitar-al-comer-langostinos-urologos-1",
+    "status": "accepted",
+    "title": "La costumbre que debemos evitar al comer langostinos, según los urólogos",
+    "source_name": "Directo al Paladar",
+    "language": "es",
+    "section": "vareni",
+    "first_seen_at": "2026-12-06T05:40:49.376Z",
+    "score": 55,
+    "summary": "En Navidad es una época de muchas calorías y comidas abundantes. Después de las fiestas, en un análisis de sangre pueden cambiar valores como el ácido úrico, las transaminasas, los triglicéridos y la glucosa. El artículo habla de una costumbre al comer langostinos que los urólogos recomiendan evitar.",
+    "summary_cs": "Vánoce jsou obdobím hojných jídel a mnoha kalorií. Po svátcích se v krevním testu mohou změnit hodnoty, například kyselina močová, triglyceridy nebo glukóza. Článek popisuje zvyk při jedení krevet (langostinos), kterému se urologové doporučují vyhnout.",
+    "b1_level": "B2",
+    "simplified": true,
+    "image_url": "",
+    "article_published_at": "2026-12-06T05:02:21.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/ofertas-descuentos/no-mas-dramas-con-los-trayectos-coche-los-pequenos-descansaran-con-esta-almohada-cervical_7070034_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-06T05:40:49.376Z"
   }
 ]
