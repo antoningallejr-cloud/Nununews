@@ -22,7 +22,7 @@
         "perex": "Až dosud se dalo říci, že inovace plynoucí z nasazení AI měly jen okrajový dopad na praktický život populace. Jistě, úřady si stěžují na to, že je zavalila uměle vygenerovaná podání, a školáci všech stupňů podvádějí se…"
       }
     ],
-    "zkontrolovano_at": "2026-12-07T06:04:28.895Z"
+    "zkontrolovano_at": "2026-12-07T11:51:58.873Z"
   },
   {
     "poradi": 2,
@@ -47,7 +47,7 @@
         "perex": "A talk from a year ago, revisited the week the agent got a face"
       }
     ],
-    "zkontrolovano_at": "2026-12-07T06:04:28.895Z"
+    "zkontrolovano_at": "2026-12-07T11:51:58.873Z"
   },
   {
     "poradi": 3,
@@ -72,7 +72,7 @@
         "perex": "O komplimentech, které z cizího rozhodnutí dělají hrdinský příběh."
       }
     ],
-    "zkontrolovano_at": "2026-12-07T06:04:28.895Z"
+    "zkontrolovano_at": "2026-12-07T11:51:58.873Z"
   },
   {
     "poradi": 4,
@@ -97,7 +97,7 @@
         "perex": "I’m back on schizogram again."
       }
     ],
-    "zkontrolovano_at": "2026-12-07T06:04:28.895Z"
+    "zkontrolovano_at": "2026-12-07T11:51:58.873Z"
   },
   {
     "poradi": 5,
@@ -122,12 +122,18 @@
         "perex": "Notes on three fixed-lens camera lines"
       }
     ],
-    "zkontrolovano_at": "2026-12-07T06:04:28.895Z"
+    "zkontrolovano_at": "2026-12-07T11:51:58.873Z"
   },
   {
     "poradi": 6,
     "name": "Pluralistic (Cory Doctorow)",
     "prispevky": [
+      {
+        "nazev": "Ben Hatke's \"Home/World\"",
+        "odkaz": "https://pluralistic.net/2026/12/07/phineas-fogged/",
+        "vydano": "2026-12-07T10:01:18.000Z",
+        "perex": "A graphic memoir of a modern circumnavigation."
+      },
       {
         "nazev": "Californians have the legal right to bypass customer service chatbots",
         "odkaz": "https://pluralistic.net/2026/12/05/thank-you-come-again/",
@@ -139,14 +145,8 @@
         "odkaz": "https://pluralistic.net/2026/12/04/quick-fixes/",
         "vydano": "2026-12-04T13:05:24.000Z",
         "perex": "How competition and enforcement make each other stronger."
-      },
-      {
-        "nazev": "A year in illustration (2026 edition)",
-        "odkaz": "https://pluralistic.net/2026/12/03/eating-the-elephant/",
-        "vydano": "2026-12-03T12:00:59.000Z",
-        "perex": "Portrait of the artist as an old man."
       }
     ],
-    "zkontrolovano_at": "2026-12-07T06:04:28.895Z"
+    "zkontrolovano_at": "2026-12-07T11:51:58.873Z"
   }
 ]
