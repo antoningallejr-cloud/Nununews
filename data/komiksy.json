@@ -10,7 +10,7 @@
     "obrazek_url": "https://imgs.xkcd.com/store_news/news_back.png",
     "popisek": "xkcd store news",
     "vydano": "2026-12-03T00:00:00.000Z",
-    "zkontrolovano_at": "2026-12-07T11:51:58.873Z"
+    "zkontrolovano_at": "2026-12-07T17:53:59.377Z"
   },
   {
     "klic": "smbc",
@@ -18,12 +18,12 @@
     "serie": "SMBC",
     "autor": "Zach Weinersmith",
     "archiv_url": "https://www.smbc-comics.com/",
-    "nazev": "Ego",
-    "odkaz": "https://www.smbc-comics.com/comic/ego",
-    "obrazek_url": "https://www.smbc-comics.com/comics/1796428688-20261206.webp",
-    "popisek": "Of course I'm not like this but you probably are.",
-    "vydano": "2026-12-06T16:20:00.000Z",
-    "zkontrolovano_at": "2026-12-07T11:51:58.873Z"
+    "nazev": "Shared",
+    "odkaz": "https://www.smbc-comics.com/comic/shared",
+    "obrazek_url": "https://www.smbc-comics.com/comics/1796616253-20261207.webp",
+    "popisek": "The weird thing is when you can't tell if the left column is just a VR simulation or not.",
+    "vydano": "2026-12-07T16:20:00.000Z",
+    "zkontrolovano_at": "2026-12-07T17:53:59.377Z"
   },
   {
     "klic": "avian",
@@ -36,6 +36,6 @@
     "obrazek_url": "https://www.peppercarrot.com/0_sources/miniFantasyTheater/low-res/en_081_miniFantasyTheater.jpg",
     "popisek": "",
     "vydano": "2026-12-02T18:30:00.000Z",
-    "zkontrolovano_at": "2026-12-07T11:51:58.873Z"
+    "zkontrolovano_at": "2026-12-07T17:53:59.377Z"
   }
 ]
