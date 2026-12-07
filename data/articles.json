@@ -21057,5 +21057,978 @@
     "url": "https://www.bbc.co.uk/news/articles/c57427wxm38go?at_medium=RSS&at_campaign=rss",
     "status": "rejected",
     "first_seen_at": "2026-12-07T11:43:14.633Z"
+  },
+  {
+    "url": "https://www.toprecepty.cz/recept/88138-mekke-marokanky/",
+    "status": "accepted",
+    "title": "Měkké marokánky",
+    "source_name": "TopRecepty.cz",
+    "language": "cs",
+    "section": "vareni",
+    "first_seen_at": "2026-12-07T14:51:11.562Z",
+    "score": 70,
+    "summary": "Recept na měkké marokánky používá 250 ml smetany ke šlehání, 160 g krystalového cukru a 160 g nasekaných ořechů, mezi něž patří arašídy, lískové ořechy a mandle. Do těsta se přidává také kandované ovoce a rozinky namočené v rumu.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-07T15:20:08.000Z"
+  },
+  {
+    "url": "https://www.apetitonline.cz/zajimavosti/jake-maslo-do-cukrovi-vybrat-jaky-tuk",
+    "status": "accepted",
+    "title": "Nenechte se v obchodě ošálit: Jak poznat skutečné máslo od náhražky? Proč na něm nešetřit a kdy ho lze nahradit",
+    "source_name": "Apetit",
+    "language": "cs",
+    "section": "vareni",
+    "first_seen_at": "2026-12-07T14:51:11.562Z",
+    "score": 65,
+    "summary": "Článek vysvětluje, proč má máslo v cukroví zásadní vliv na chuť, vůni a křehkost těsta. Radí, jak poznat skutečné máslo od náhražky a kdy se vyplatí připlatit si za kvalitu.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.apetitonline.cz/sites/default/files/styles/seznam_teaser/public/musaka.png.webp",
+    "article_published_at": "2026-12-07T14:30:03.000Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/maly-vytah-uzke-chodby-chybejici-umyvadla-kobyla-nad-vidnavkou-zmodernizuje_2612071522_raf",
+    "status": "accepted",
+    "title": "Malý výtah, úzké chodby, chybějící umyvadla. Kobylá nad Vidnavkou zmodernizuje zázemí domova seniorů",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-07T14:51:11.562Z",
+    "score": 60,
+    "summary": "V Kobylé nad Vidnavkou na Jesenicku začaly přípravné práce na modernizaci domova pro seniory, který sídlí v budově zámku. Plánuje se rekonstrukce hlavní budovy a výstavba dvou nových pavilonů, protože současné chodby jsou úzké a výtah malý.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/uploader/2_1_261207-124258_raf.jpeg?itok=3laPf8lH",
+    "article_published_at": "2026-12-07T14:22:00.000Z"
+  },
+  {
+    "url": "https://cc.cz/v-byvalych-sklenicich-na-rajcata-ted-roste-konopi-za-stovky-milionu-maly-ostrov-nasel-necekany-zlaty-dul/",
+    "status": "accepted",
+    "title": "V bývalých sklenících na rajčata teď roste konopí za stovky milionů. Malý ostrov našel nečekaný zlatý důl",
+    "source_name": "CzechCrunch",
+    "language": "cs",
+    "section": "ai",
+    "first_seen_at": "2026-12-07T14:51:11.562Z",
+    "score": 50,
+    "summary": "Ostrov Jersey díky rychlým povolením vyvezl loni přes devět tun léčebných rostlin a poprvé skončil v zisku. Část místních obyvatel si podle článku stěžuje na zápach.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-07T14:15:06.000Z"
+  },
+  {
+    "url": "https://www.toprecepty.cz/recept/88137-vanocni-orechove-cukrovi-s-vuni-skorice/",
+    "status": "accepted",
+    "title": "Vánoční ořechové cukroví s vůní skořice",
+    "source_name": "TopRecepty.cz",
+    "language": "cs",
+    "section": "vareni",
+    "first_seen_at": "2026-12-07T14:51:11.562Z",
+    "score": 65,
+    "summary": "Vánoční ořechové cukroví s vůní skořice se připravuje z 200 g hladké mouky, 50 g mletých vlašských ořechů, 140 g másla, medu a dvou žloutků. Na obalení se používá moučkový cukr smíchaný s mletou skořicí.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-07T14:00:44.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/zdravi/eliska-sanfilippuv-syndrom/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:51:11.562Z"
+  },
+  {
+    "url": "https://www.denik.cz/zimni-sporty/ukrajinska-krasobruslarka-odmitla-rusky-gesto-opustila-stupne-vitezu/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:51:11.562Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/klempir-odvolal-stehlika-z-funkce-reditele-pamatniku-lidice-ztratil-duveru-tvrdi_2612071451_elv",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:51:11.562Z"
+  },
+  {
+    "url": "https://www.denik.cz/evropa/nemecko-novicok-varovani-utoky-rusko-tajna-sluzba/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:51:11.562Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/podminka-a-propadnuti-desitek-milionu-korun-soud-zmirnil-trest-manazerovi_2612071448_adn",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:51:11.562Z"
+  },
+  {
+    "url": "https://www.denik.cz/evropa/pervitin-pasovali-z-egypta-do-ceska-v-lahvich-v-kauze-obzalovali-14-lidi/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:51:11.562Z"
+  },
+  {
+    "url": "https://www.denik.cz/florbal/cesko-svedsko-ms-florbal-muzi/",
+    "status": "accepted",
+    "title": "Pozdní čas a jiný sport, kdy se pojede na krev. Švédi u Čechů ztrácí dominanci",
+    "source_name": "Deník.cz",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-07T14:51:11.562Z",
+    "score": 45,
+    "summary": "Čeští florbalisté se utkají se Švédy až pozdě večer v 19:00 SEČ, zatímco úvodní zápas s Německem hráli v netradičním dopoledním čase. Na mistrovství světa dokázali se Švédy remizovat pouze jednou a na výhru stále čekají.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.denik.cz/images/api/image/1366x768/6ac/6acdd2c9-0682-4866-8ece-c818bc4b80c0.jpeg",
+    "article_published_at": "2026-12-07T13:45:00.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/kultura/klempir-odvolal-reditele-pamatniku-lidice-stehlika-ztratil-podle-nej-duveru/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:51:11.562Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/ekonomika/muskovy-spolecnosti-tesla-a-spacex-ukoncily-jednani-o-fuzi-nedohodly-se-na_2612071442_ako",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:51:11.562Z"
+  },
+  {
+    "url": "https://www.apetitonline.cz/lide-jidlo/radek-palka-film-prvni-hvezda-skutecny-pribeh",
+    "status": "accepted",
+    "title": "Otec ho nikdy nepochválil a nechtěl ho vidět ani v televizi. Šéfkuchař Radek Pálka proměnil bolestné vzpomínky ve film",
+    "source_name": "Apetit",
+    "language": "cs",
+    "section": "vareni",
+    "first_seen_at": "2026-12-07T14:51:11.562Z",
+    "score": 50,
+    "summary": "Film První hvězda, který právě běží v kinech, je inspirovaný skutečným příběhem šéfkuchaře Radka Pálky. Vypráví o touze získat uznání otce a otevírá témata rodinných vztahů a sourozenecké rivality.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.apetitonline.cz/sites/default/files/styles/seznam_teaser/public/musaka7-815.jpg.webp",
+    "article_published_at": "2026-12-07T13:30:03.000Z"
+  },
+  {
+    "url": "https://www.lupa.cz/aktuality/drony-promenuji-v-lovce-radiovych-signalu-technologie-otestovana-na-ukrajine-se-zalibila-cechum/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:51:11.562Z"
+  },
+  {
+    "url": "https://www.denik.cz/kultura/zemrel-martin-marcyn-hampel-kytarista-skupiny-buty/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:51:11.562Z"
+  },
+  {
+    "url": "https://www.lupa.cz/aktuality/nejvetsi-vydavatelsti-v-cesku-propousti-korektory-nahradi-je-umela-inteligence/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:51:11.562Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-svet/durynska-rozvedka-varuje-pred-utoky-novicokem-ohrozeni-jsou-dodavatele-zbrani-na_2612071406_adn",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:51:11.562Z"
+  },
+  {
+    "url": "https://21stoleti.cz/2026/12/07/harpyje-pralesni-okridlene-vladkyne-dzungle-s-lidskym-oblicejem/",
+    "status": "accepted",
+    "title": "Harpyje pralesní: Okřídlené vládkyně džungle s „lidským obličejem“",
+    "source_name": "21. století",
+    "language": "cs",
+    "section": "veda",
+    "first_seen_at": "2026-12-07T14:51:11.562Z",
+    "score": 60,
+    "summary": "Harpyje pralesní je dravec s velkými drápy a masivním zobákem, který v džungli loví opice. Článek popisuje, jak se dravec vynoří mezi stromy a odnáší pomalejší kořist.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-07T13:00:49.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/zivot-ridice/se-stresnim-boxem-ma-auto-jinou-vysku-pred-garazi-pomuze-obycejna-nalepka/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:51:18.585Z"
+  },
+  {
+    "url": "https://www.idnes.cz/spotrebitel/test/zahranicni-supermarkety-prispevky-ctenaru-posilejte-fotografie.A260326_142030_kolem-sveta_misl",
+    "status": "accepted",
+    "title": "Co se skrývá v zahraničních regálech? Pošlete nám své úlovky ze supermarketů",
+    "source_name": "iDNES Cestování",
+    "language": "cs",
+    "section": "cestovani",
+    "first_seen_at": "2026-12-07T14:51:18.585Z",
+    "score": 40,
+    "summary": "Redakce vyzývá čtenáře, aby posílali fotografie zajímavých produktů, které si přivezli z nákupů v zahraničních supermarketech.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://1gr.cz/fotky/idnes/26/031/cl6/ICHb62607bc50_profimedia_1032457934.jpg",
+    "article_published_at": "2026-12-07T12:55:00.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/evropa/stonehenge-svatby-vyjdou-na-stovky-ticic-korun/",
+    "status": "accepted",
+    "title": "Stonehenge poprvé povolí svatby. Obřad vyjde na stovky tisíc korun",
+    "source_name": "Deník.cz",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-07T14:51:18.585Z",
+    "score": 80,
+    "summary": "Stonehenge v anglickém hrabství Wiltshire získal povolení k civilním svatbám, což je v moderní historii poprvé. Obřad přímo v kamenném kruhu přijde páry na stovky tisíc korun.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.denik.cz/images/api/image/1366x768/140/140c1e1f-b3b0-4632-88bf-db166f1b6951.jpeg",
+    "article_published_at": "2026-12-07T12:54:21.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/ostatni-fotbal/cesti-fotbaliste-zahaji-kvalifikaci-o-euro-doma-proti-favoritovi-skupiny/",
+    "status": "accepted",
+    "title": "Čeští fotbalisté zahájí kvalifikaci o Euro doma proti favoritovi skupiny",
+    "source_name": "Deník.cz",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-07T14:51:18.585Z",
+    "score": 60,
+    "summary": "Čeští fotbalisté zahájí kvalifikaci o postup na mistrovství Evropy 24. září doma proti favoritovi skupiny A a 16. listopadu se doma představí proti Polsku.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.denik.cz/images/api/image/1366x768/c1d/c1d0da28-4675-4c40-a267-a4d6a66e60cc.jpeg",
+    "article_published_at": "2026-12-07T12:54:00.000Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/boxy-na-naradi-uz-maji-dva-pardubicke-hrbitovy-sprava-zjistuje-zajem-i-na_2612071352_zfr",
+    "status": "accepted",
+    "title": "Boxy na nářadí už mají dva pardubické hřbitovy. Správa zjišťuje zájem i na dalších pohřebištích",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-07T14:51:18.585Z",
+    "score": 65,
+    "summary": "Pardubický centrální hřbitov nabízí návštěvníkům 36 uzamykatelných boxů na nářadí a potřeby k péči o hroby. Správa je nabízí jako náhradu za podomácku stavěné skříňky, které byly v rozporu s řádem.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/uploader/aa_250831-092804_jptacek.jpg?itok=GdaW_v1M",
+    "article_published_at": "2026-12-07T12:52:00.000Z"
+  },
+  {
+    "url": "https://www.toprecepty.cz/recept/88136-vanocni-bonbony-z-kokosu/",
+    "status": "accepted",
+    "title": "Vánoční bonbony z kokosu",
+    "source_name": "TopRecepty.cz",
+    "language": "cs",
+    "section": "vareni",
+    "first_seen_at": "2026-12-07T14:51:18.585Z",
+    "score": 60,
+    "summary": "Recept na vánoční bonbony z kokosu vyžaduje 100 g moučkového cukru, 125 g sušeného mléka a 100 g strouhaného kokosu. Ztužený tuk se nejprve rozehřeje ve vodní lázni.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-07T12:48:26.000Z"
+  },
+  {
+    "url": "https://doupe.zive.cz/gta-6-recenze-ps5",
+    "status": "accepted",
+    "title": "Recenze hry Grand Theft Auto VI. Živý svět, extrémní interaktivita a příběh s duší. Rockstar hraje jinou ligu",
+    "source_name": "Živě.cz",
+    "language": "cs",
+    "section": "ai",
+    "first_seen_at": "2026-12-07T14:51:18.585Z",
+    "score": 50,
+    "summary": "Recenze hodnotí Grand Theft Auto VI jako mimořádný open world, který podle autora spojuje lásku, zločin a satiru. Kampaň má vydržet na desítky hodin.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-07T12:45:00.000Z"
+  },
+  {
+    "url": "https://www.apetitonline.cz/jak-na/perlive-palacinky-priprava-recept-tipy",
+    "status": "accepted",
+    "title": "Znáte perlivé palačinky? Jsou tenké, lehké a hodí se nasladko i naslano. Stačí jen přidat správnou ingredienci",
+    "source_name": "Apetit",
+    "language": "cs",
+    "section": "vareni",
+    "first_seen_at": "2026-12-07T14:51:18.585Z",
+    "score": 65,
+    "summary": "Perlivé palačinky jsou velmi tenké a jemné, na povrchu mají spoustu drobných dírek. Jejich lehkost a krajkovou strukturu zajišťuje jedna neobvyklá přísada v těstu.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.apetitonline.cz/sites/default/files/styles/seznam_teaser/public/musaka14-815.jpg.webp",
+    "article_published_at": "2026-12-07T12:30:03.000Z"
+  },
+  {
+    "url": "https://www.xataka.com/magnet/1968-francia-perdio-submarino-52-hombres-51-anos-despues-pista-para-encontrarlo-tenian-delante-primer-dia",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:51:33.197Z"
+  },
+  {
+    "url": "https://www.genbeta.com/pensiones/cambio-oficial-pensiones-trabajadores-nacidos-1961-1965-deberan-prestar-atencion-a-su-edad-jubilacion",
+    "status": "accepted",
+    "title": "Cambio oficial en las pensiones: los trabajadores nacidos entre 1961 y 1965 deberán prestar atención a su edad de jubilación",
+    "source_name": "Genbeta",
+    "language": "es",
+    "section": "ai",
+    "first_seen_at": "2026-12-07T14:51:33.197Z",
+    "score": 60,
+    "summary": "Si naciste entre 1961 y 1965, tu año de nacimiento ya no determinará tu edad de jubilación. A partir del 1 de enero de 2027 se cierra el calendario transitorio que retrasaba poco a poco la edad de retiro. Lo que decidirá si te jubilas a los 65 o a los 67 años será el tiempo que hayas cotizado.",
+    "summary_cs": "Pokud jste se narodili mezi lety 1961 a 1965, váš rok narození už nebude určovat věk odchodu do důchodu. Od 1. ledna 2027 končí přechodný kalendář, který od roku 2013 postupně odsouval věk odchodu do důchodu. O tom, zda odejdete v 65 nebo 67 letech, bude rozhodovat délka vašich odvodů.",
+    "b1_level": "B2",
+    "simplified": true,
+    "image_url": "",
+    "article_published_at": "2026-12-07T14:30:23.000Z"
+  },
+  {
+    "url": "https://www.xataka.com/seleccion/quieres-movil-que-haga-buenas-fotos-esta-seria-mi-eleccion-google-pixel-que-vuelve-oferta-black-friday",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:51:33.197Z"
+  },
+  {
+    "url": "https://www.20minutos.es/cultura/vandalismo-monumento-historico-asi-son-las-nuevas-polemicas-vidrieras-notre-dame_7070540_1.html",
+    "status": "accepted",
+    "title": "\"Vandalismo\", \"Monumento histórico\"...: Así son las nuevas y polémicas vidrieras de Notre Dame",
+    "source_name": "20minutos",
+    "language": "es",
+    "section": "novinky",
+    "first_seen_at": "2026-12-07T14:51:33.197Z",
+    "score": 70,
+    "summary": "La catedral de Notre Dame ha desvelado sus nuevas vidrieras contemporáneas, creadas por la artista francesa Claire Tabouret. La instalación sigue generando polémica entre los especialistas en patrimonio. Las nuevas piezas sustituyen a otras del siglo XIX que sobrevivieron al incendio del 15 de abril de 2019.",
+    "summary_cs": "Katedrála Notre Dame odhalila své nové současné vitráže, které vytvořila francouzská umělkyně Claire Tabouret. Instalace stále vyvolává spory mezi odborníky na památkovou péči. Nové vitráže nahrazují ty z 19. století, které přežily požár z 15. dubna 2019.",
+    "b1_level": "B1",
+    "simplified": false,
+    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/07/6b16ac1e6aab14-96553270.jpeg",
+    "article_published_at": "2026-12-07T14:01:30.000Z"
+  },
+  {
+    "url": "https://www.xataka.com/empresas-y-economia/amancio-ortega-supera-a-bernard-arnault-cierra-ano-mucho-que-celebrar-convertirse-mayor-fortuna-europa",
+    "status": "accepted",
+    "title": "Amancio Ortega supera a Bernard Arnault y cierra el año con mucho que celebrar: convertirse en la mayor fortuna de Europa",
+    "source_name": "Xataka",
+    "language": "es",
+    "section": "ai",
+    "first_seen_at": "2026-12-07T14:51:33.197Z",
+    "score": 45,
+    "summary": "Amancio Ortega termina 2026 como la persona más rica de Europa, tras superar al francés Bernard Arnault. Según la lista de Forbes, el millonario leonés es la séptima mayor fortuna del mundo, con 149.400 millones de dólares. Hasta hace poco, ese primer puesto europeo estaba en manos de Arnault.",
+    "summary_cs": "Amancio Ortega končí rok 2026 jako nejbohatší člověk Evropy, když předstihl Francouze Bernarda Arnaulta. Podle žebříčku Forbes je leonský podnikatel sedmým nejbohatším člověkem světa s majetkem 149,4 miliardy dolarů. Až donedávna toto první místo v Evropě patřilo Arnaultovi.",
+    "b1_level": "B1",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-07T14:00:29.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/cultura/banksy-reaparece-londres-con-un-grafiti-dedicado-actor-michael-caine-tras-su-muerte_7070553_0.html",
+    "status": "accepted",
+    "title": "Banksy reaparece en Londres con un grafiti dedicado al actor Michael Caine tras su muerte",
+    "source_name": "20minutos",
+    "language": "es",
+    "section": "novinky",
+    "first_seen_at": "2026-12-07T14:51:33.197Z",
+    "score": 50,
+    "summary": "Banksy ha reaparecido en Londres con un grafiti dedicado al actor Michael Caine, tras su muerte.",
+    "summary_cs": "Banksy se v Londýně znovu objevil s graffiti věnovaným herci Michaelu Caineovi po jeho smrti.",
+    "b1_level": "B1",
+    "simplified": false,
+    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/07/6b16baa818cab8-31308986.png",
+    "article_published_at": "2026-12-07T14:00:03.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/cataluna/barcelona/una-ruta-reivindica-ramon-cabau-restaurador-que-se-suicido-boqueria_7070552_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:51:33.197Z"
+  },
+  {
+    "url": "https://www.20minutos.es/madrid/huelga-profesores-entra-nueva-fase-ayuso-espera-mas-sosiego-tiende-mano-mientras-los-sindicatos-legitiman-exigencias_7070519_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:51:45.540Z"
+  },
+  {
+    "url": "https://www.20minutos.es/deportes/futbol/hansi-flick-sobre-lesion-pedri-nunca-obligaria-nadie-jugar-si-tiene-algun-problema-fisico_7070550_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:51:45.540Z"
+  },
+  {
+    "url": "https://www.20minutos.es/madrid/un-muerto-dos-heridos-graves-uno-ellos-con-las-piernas-amputadas-un-accidente-trafico-m-625_7070548_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:51:45.540Z"
+  },
+  {
+    "url": "https://www.20minutos.es/nacional/red-sito-minanco-ya-no-apunta-solo-colombia-detenidos-varios-traficantes-balcanicos-operacion-contra-narco_7070545_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:51:45.540Z"
+  },
+  {
+    "url": "https://www.xataka.com/seguridad/cni-descarta-riesgos-inmediatos-hallazgo-anthropic-cifrado-que-le-preocupa-calendario",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:51:45.540Z"
+  },
+  {
+    "url": "https://www.20minutos.es/gente/los-reyes-felicitan-barrendero-malaga-que-devolvio-mas-12-000-euros-encontrados-basura_7070535_0.html",
+    "status": "accepted",
+    "title": "Los Reyes felicitan al barrendero de Málaga que devolvió más de 12.000 euros hallados en la basura",
+    "source_name": "20minutos",
+    "language": "es",
+    "section": "novinky",
+    "first_seen_at": "2026-12-07T14:51:45.540Z",
+    "score": 85,
+    "summary": "Los Reyes felicitan al barrendero de Málaga que devolvió más de 12.000 euros encontrados en la basura. Es un gesto honesto que destaca por devolver una cantidad tan grande de dinero.",
+    "summary_cs": "Králové blahopřejí malažskému popeláři, který vrátil více než 12 000 eur nalezených v odpadcích. Je to poctivý čin, který vyniká tím, že vrátil tak velkou částku peněz.",
+    "b1_level": "A2",
+    "simplified": false,
+    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/07/6b16b1cb768956-99729073.webp",
+    "article_published_at": "2026-12-07T13:20:22.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/deportes/futbol/rodri-antes-barcelona-manchester-city-caer-error-pensar-que-ya-tienes-todo-hecho-seria-un-problema_7070534_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:51:45.540Z"
+  },
+  {
+    "url": "https://www.xataka.com/seleccion/esta-tele-miniled-enorme-85-pulgadas-esta-casi-a-mitad-precio-ideal-para-cine-gaming-su-panel-antirreflejos",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:51:54.775Z"
+  },
+  {
+    "url": "https://www.20minutos.es/madrid/ayuso-badenoch-se-reunen-westminster-exhiben-sintonia-migracion-burocracia-fiscalidad-entendimiento-ha-sido-total_7070517_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:51:54.775Z"
+  },
+  {
+    "url": "https://www.20minutos.es/nacional/consulta-texto-integro-con-las-93-peticiones-que-partido-popular-le-hace-gobierno-para-traspaso-poderes_7070520_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:51:54.775Z"
+  },
+  {
+    "url": "https://www.xataka.com/magnet/efecto-halo-votos-a-partidos-anti-inmigracion-no-aumentan-zonas-poblacion-migrante",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:51:54.775Z"
+  },
+  {
+    "url": "https://www.genbeta.com/energia/victor-martin-electricista-tenia-grifos-oro-banos-marmol-negro-querian-ahorrar-instalacion-electrica",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:51:54.775Z"
+  },
+  {
+    "url": "https://www.20minutos.es/tecnologia/moviles-dispositivos/que-hemos-preguntado-alexa-este-ano-como-hacer-lentejas-cuantos-anos-tiene-shakira_7070000_0.html",
+    "status": "accepted",
+    "title": "¿Qué hemos preguntado a Alexa este año? Desde cómo hacer unas lentejas hasta cuántos años tiene Shakira",
+    "source_name": "20minutos",
+    "language": "es",
+    "section": "novinky",
+    "first_seen_at": "2026-12-07T14:51:54.775Z",
+    "score": 55,
+    "summary": "Este año los usuarios han preguntado a Alexa desde cómo hacer unas lentejas hasta cuántos años tiene Shakira. Además de la comida y los famosos, el Mundial de fútbol fue uno de los grandes temas durante el verano. Las consultas muestran una mezcla de cocina, fútbol y celebridades.",
+    "summary_cs": "Letos se uživatelé Alexy ptali na vše od přípravy čoček až po to, kolik let je Shakiře. Kromě jídla a celebrit byl během léta jedním z hlavních témat fotbalový mistrovství světa. Dotazy tak ukazují směs vaření, fotbalu a slavných osobností.",
+    "b1_level": "B1",
+    "simplified": false,
+    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2025/12/18/6943f3135bae82-43999838.jpeg",
+    "article_published_at": "2026-12-07T13:00:00.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/ofertas-descuentos/comprar-philips-recortadora-todo-uno-series-3000-7-1-oferta_7070446_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:51:54.775Z"
+  },
+  {
+    "url": "https://www.20minutos.es/internacional/mundo-se-rearma-con-europa-cabeza-gasto-militar-marca-record-un-mercado-que-crece-ia-para-fines-belicos_7070490_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:51:59.719Z"
+  },
+  {
+    "url": "https://www.20minutos.es/tecnologia/moviles-dispositivos/comprar-movil-barato-es-mas-dificil-llegan-mercado-europeo-hasta-41-menos_7069147_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:51:59.719Z"
+  },
+  {
+    "url": "https://www.xataka.com/seleccion/estos-auriculares-sony-cuestan-89-euros-muy-comodos-nunca-han-estado-baratos",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:51:59.719Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-ai-surface-tension-droplets-faster.html",
+    "status": "accepted",
+    "title": "Researchers use AI to measure the surface tension of droplets 100 times faster than conventional methods",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-07T14:52:11.343Z",
+    "score": 75,
+    "summary": "University of Hawaiʻi at Mānoa researchers have built an AI tool that measures a key property of liquids more than 100 times faster than conventional methods.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/uh-mnoa-researchers-us.jpg",
+    "article_published_at": "2026-12-07T14:40:16.000Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-car-cells-hodgkin-lymphoma-effectively.html",
+    "status": "accepted",
+    "title": "Researchers are helping CAR T cells reach Hodgkin lymphoma more effectively",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-07T14:52:11.343Z",
+    "score": 70,
+    "summary": "UNC Lineberger Comprehensive Cancer Center researchers are working on how engineered CAR T-cells can better recognize and reach Hodgkin lymphoma, a blood cancer affecting the lymphatic system.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-are-helpin.jpg",
+    "article_published_at": "2026-12-07T14:40:12.000Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-protein-circuits-mutant-ras-cancer.html",
+    "status": "accepted",
+    "title": "Engineered protein circuits turn mutant RAS into a cancer-killing machine",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-07T14:52:11.343Z",
+    "score": 65,
+    "summary": "Engineered protein circuits can push mutant RAS genes, which drive cancer cells to keep dividing, toward a cancer-killing effect.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/engineered-protein-cir.jpg",
+    "article_published_at": "2026-12-07T14:40:08.000Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-hellish-venus-lightning-scientists-zap.html",
+    "status": "accepted",
+    "title": "Does hellish Venus have lightning? Scientists zap a 50-year-old theory",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-07T14:52:11.343Z",
+    "score": 60,
+    "summary": "Scientists have tested a 50-year-old theory about whether lightning exists on Venus, a planet the article describes as hellish.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/does-hellish-venus-hav.jpg",
+    "article_published_at": "2026-12-07T14:40:01.000Z"
+  },
+  {
+    "url": "https://www.theguardian.com/uk-news/2026/dec/07/england-goalkeeper-jordan-pickford-fined-for-careless-driving",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:52:11.343Z"
+  },
+  {
+    "url": "https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:52:11.343Z"
+  },
+  {
+    "url": "https://www.theguardian.com/us-news/2026/dec/07/supreme-court-trans-youth-washington",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:52:11.343Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-prescription-trends-adhd-unrecognized-years.html",
+    "status": "accepted",
+    "title": "Prescription trends suggest ADHD may go unrecognized for years in some women",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-07T14:52:11.343Z",
+    "score": 65,
+    "summary": "New research found that women's use of antidepressant, antianxiety and sleep medications drops quickly after an ADHD diagnosis, suggesting ADHD may go unrecognized for years in some women.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/stressed-woman.jpg",
+    "article_published_at": "2026-12-07T14:30:01.000Z"
+  },
+  {
+    "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+    "status": "accepted",
+    "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+    "source_name": "Ars Technica AI",
+    "language": "en",
+    "section": "ai",
+    "first_seen_at": "2026-12-07T14:52:11.343Z",
+    "score": 45,
+    "summary": "Tidal is removing 29 million AI-generated songs, though about 85,000 AI songs are uploaded daily and 96% never get a single listen.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tidal-1152x648.jpg",
+    "article_published_at": "2026-12-07T14:27:44.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6y801rvn7l1o?at_medium=RSS&at_campaign=rss",
+    "status": "accepted",
+    "title": "England to host Nations League finals if they beat Norway",
+    "source_name": "BBC News",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-07T14:52:11.343Z",
+    "score": 40,
+    "summary": "England will host next summer's Nations League finals only if the team beats Norway in their March quarter-final.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c4be/live/78830210-f216-11f1-aa37-a9310bdd8731.jpg",
+    "article_published_at": "2026-12-07T14:26:13.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:52:11.343Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-magnetism-mbius-bands-possibilities-3d.html",
+    "status": "accepted",
+    "title": "A twist in magnetism: Möbius bands open new possibilities for 3D data storage",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-07T14:52:11.343Z",
+    "score": 70,
+    "summary": "Möbius bands, a three-dimensional magnetic structure, open new possibilities for storing more data in smaller spaces as digital information keeps growing.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-twist-in-magnetism-m.jpg",
+    "article_published_at": "2026-12-07T14:20:06.000Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-fish-byproducts-valuable-marine-oil.html",
+    "status": "accepted",
+    "title": "Using waste heat to turn fish byproducts into valuable marine oil",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-07T14:52:11.343Z",
+    "score": 65,
+    "summary": "Researchers show that waste heat from a vessel's engine can be used to extract oil from fish offal, making better use of every part of the fish.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/using-waste-heat-to-tu.jpg",
+    "article_published_at": "2026-12-07T14:20:03.000Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-teens-hour-scrolling-wee-hours.html",
+    "status": "accepted",
+    "title": "Teens spend nearly an hour scrolling into the wee hours of school nights",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-07T14:52:11.343Z",
+    "score": 50,
+    "summary": "Teenagers spend nearly an hour on average scrolling on their smartphones late at night, a habit a new study links to poorer sleep on school nights.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/teen-smartphone-at-nig.jpg",
+    "article_published_at": "2026-12-07T14:20:01.000Z"
+  },
+  {
+    "url": "https://www.theguardian.com/us-news/2026/dec/07/los-angeles-sheriff-deputy-sentenced-drugs",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:52:11.343Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:52:11.343Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-otterly-remarkable-comeback-wales.html",
+    "status": "accepted",
+    "title": "Otterly remarkable comeback in Wales",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-07T14:52:11.343Z",
+    "score": 85,
+    "summary": "One of Wales' most elusive species, the otter, has become one of the country's greatest wildlife success stories.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/otterly-remarkable-com.jpg",
+    "article_published_at": "2026-12-07T14:00:36.000Z"
+  },
+  {
+    "url": "https://www.theguardian.com/australia-news/2026/dec/08/scott-reef-gas-decision-albanese-gov-woodside-browse-kimberley-wa-environment",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:52:11.343Z"
+  },
+  {
+    "url": "https://www.theguardian.com/australia-news/2026/dec/08/chevron-lng-pilbara-greenhouse-gas-footprint-methane-flaring-six-times-higher",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:52:11.343Z"
+  },
+  {
+    "url": "https://www.theguardian.com/commentisfree/2026/dec/07/expecting-a-baby-in-a-climate-crisis-jess-harwood",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:52:11.343Z"
+  },
+  {
+    "url": "https://www.statnews.com/pharmalot/2026/12/07/sanofi-is-lagging-glp1-telehealth-firms-cutting-corners/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:52:23.863Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-fish-consumption-depression.html",
+    "status": "accepted",
+    "title": "Fish consumption associated with lower depression risk",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-07T14:52:23.863Z",
+    "score": 68,
+    "summary": "A review by George Mason University researchers, published in Nutrition & Diabetes, examined existing evidence on meat consumption and anxiety and depression. The headline highlights that fish consumption is associated with a lower depression risk.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/eat-fish.jpg",
+    "article_published_at": "2026-12-07T14:00:06.000Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-stress-everyday-cold-resilient.html",
+    "status": "accepted",
+    "title": "Rocks 'remember' the stress of everyday heat and cold, and it makes them more resilient—up to a point",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-07T14:52:23.863Z",
+    "score": 78,
+    "summary": "A new study finds that mild outdoor heat and cold create tiny cracks in rocks, but these cracks make rocks more resilient to similar temperatures later. Rocks that have experienced a wider temperature range crack less readily in the future.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/rocks-remember-the-str.jpg",
+    "article_published_at": "2026-12-07T14:00:01.000Z"
+  },
+  {
+    "url": "https://www.sciencenews.org/article/ai-question-languages-energy-english",
+    "status": "accepted",
+    "title": "Ask AI the same question in another language and its energy use can soar",
+    "source_name": "Science News",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-07T14:52:23.863Z",
+    "score": 60,
+    "summary": "In some languages, AI used more than 100 times as much energy as in English for the same question. Those languages also tended to get more answers wrong.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120226_LB_AI-languages_main.jpg?w=800",
+    "article_published_at": "2026-12-07T14:00:00.000Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:52:23.863Z"
+  },
+  {
+    "url": "https://www.timeout.com/london/news/richmond-park-vine-road-recreation-ground-revamp-120726",
+    "status": "accepted",
+    "title": "This park in London’s happiest borough is getting a generational glow-up",
+    "source_name": "Time Out London",
+    "language": "en",
+    "section": "cestovani",
+    "first_seen_at": "2026-12-07T14:52:23.863Z",
+    "score": 72,
+    "summary": "Plans to completely redevelop Vine Road Recreation Ground in London have been approved. The park is in one of the city's happiest boroughs.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-07T13:59:26.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/ckz6q7ynyv2qo?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:52:23.863Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6pv9x1yzwlzo?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:52:23.863Z"
+  },
+  {
+    "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:52:23.863Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-ai-political-focus-group.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:52:23.863Z"
+  },
+  {
+    "url": "https://www.theguardian.com/business/2026/dec/07/uk-treasury-scrap-paper-shares-investors-certificates-markets",
+    "status": "accepted",
+    "title": "UK Treasury to scrap paper shares held by 1m investors",
+    "source_name": "The Guardian World",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-07T14:52:23.863Z",
+    "score": 45,
+    "summary": "Physical share certificates, used since 1856, will stop being legal tender in December 2027. The change is part of efforts to modernise the UK's financial markets.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://i.guim.co.uk/img/media/8ba5835b3449eac6318f0ec45c764e3d549602f2/995_0_4490_3592/master/4490.jpg?width=140&quality=85&auto=format&fit=max&s=b17b6945e14528b19ed5b76a663a504d",
+    "article_published_at": "2026-12-07T13:36:47.000Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-cool-hot-workers.html",
+    "status": "accepted",
+    "title": "Cool clothing for hot workers",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-07T14:52:23.863Z",
+    "score": 62,
+    "summary": "Protective clothing for workers in high-temperature environments could become lighter and more effective through a new design method. The method is discussed in the International Journal of Materials and Product Technology.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/cool-clothing-for-hot.jpg",
+    "article_published_at": "2026-12-07T13:20:01.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/boxing/articles/ck9d745vygd3o?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:52:23.863Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:52:23.863Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-grammar-life-ai-genetic.html",
+    "status": "accepted",
+    "title": "Grammar of life: How AI creates new genetic switches",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-07T14:52:23.863Z",
+    "score": 70,
+    "summary": "Genes are switched on and off by regulatory elements of DNA, which explain why cells with the same genetic information perform different tasks. The article covers how AI is being used to uncover new genetic switches.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2024/neuron.jpg",
+    "article_published_at": "2026-12-07T13:10:04.000Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-home-guesswork-obstructive-apnea-treatment.html",
+    "status": "accepted",
+    "title": "Home sleep studies could take guesswork out of obstructive sleep apnea treatment",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-07T14:52:23.863Z",
+    "score": 70,
+    "summary": "Research from Flinders University suggests home sleep studies could reveal what drives each person's obstructive sleep apnea. They might also estimate which treatments are most likely to work, paving the way for more personalised care.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2025/sleep-apnea-2.jpg",
+    "article_published_at": "2026-12-07T13:10:01.000Z"
+  },
+  {
+    "url": "https://www.statnews.com/2026/12/07/health-news-dea-limits-kratom-derivatives-nationally/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:52:23.863Z"
+  },
+  {
+    "url": "https://www.timeout.com/london/news/celine-dion-bst-hyde-park-ticket-prices-confirmed-120726",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:52:23.863Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:52:23.863Z"
+  },
+  {
+    "url": "https://www.theguardian.com/us-news/2026/dec/07/us-population-decline",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:52:23.863Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-muscle-enable-people-paralysis-cursor.html",
+    "status": "accepted",
+    "title": "Remaining muscle signals enable people with hand paralysis to guide a cursor",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-07T14:52:30.152Z",
+    "score": 85,
+    "summary": "Using a new noninvasive muscle-recording technology, a man who had lost the use of both hands can steer a cursor by trying to bend his thumb or straighten his little finger. Electrodes on his forearm pick up signals from two groups of muscle fibers, and a computer uses one group's firing rate to control the cursor.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/two-muscle-signals-ena.jpg",
+    "article_published_at": "2026-12-07T13:00:02.000Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:52:30.152Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:52:30.152Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:52:30.152Z"
+  },
+  {
+    "url": "https://thetravelhack.com/review-2/tavoxda-4-piece-suitcase-set-review/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:52:30.152Z"
+  },
+  {
+    "url": "https://www.theguardian.com/business/2026/dec/07/german-car-industry-orders-slump-mercedes-35-hour-week",
+    "status": "rejected",
+    "first_seen_at": "2026-12-07T14:52:30.152Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-disability-employment-covid-average.html",
+    "status": "accepted",
+    "title": "Disability employment holds above post-COVID average",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-07T14:52:30.152Z",
+    "score": 70,
+    "summary": "Despite a slight employment decline in November, people with disabilities remained strongly engaged in the labor force. The employment-to-population ratio stayed above the 2023 to 2025 post-COVID average of 37.4%, according to the nTIDE Jobs Report.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/disability-employment.jpg",
+    "article_published_at": "2026-12-07T12:40:02.000Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-human-gambling-sharper-focus.html",
+    "status": "accepted",
+    "title": "Research puts the extended human costs of gambling harm into sharper focus",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-07T14:52:30.152Z",
+    "score": 55,
+    "summary": "Researchers have developed and validated two complementary measures for assessing the harms associated with gambling and the impacts of a person's behavior. The article focuses on giving a sharper picture of the extended human costs of gambling harm.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/gambling-3.jpg",
+    "article_published_at": "2026-12-07T12:30:01.000Z"
   }
 ]
