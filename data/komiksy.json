@@ -10,7 +10,7 @@
     "obrazek_url": "https://imgs.xkcd.com/store_news/news_back.png",
     "popisek": "xkcd store news",
     "vydano": "2026-12-03T00:00:00.000Z",
-    "zkontrolovano_at": "2026-12-08T11:52:42.681Z"
+    "zkontrolovano_at": "2026-12-08T17:49:18.223Z"
   },
   {
     "klic": "smbc",
@@ -18,12 +18,12 @@
     "serie": "SMBC",
     "autor": "Zach Weinersmith",
     "archiv_url": "https://www.smbc-comics.com/",
-    "nazev": "Shared",
-    "odkaz": "https://www.smbc-comics.com/comic/shared",
-    "obrazek_url": "https://www.smbc-comics.com/comics/1796616253-20261207.webp",
-    "popisek": "The weird thing is when you can't tell if the left column is just a VR simulation or not.",
-    "vydano": "2026-12-07T16:20:00.000Z",
-    "zkontrolovano_at": "2026-12-08T11:52:42.681Z"
+    "nazev": "Mantis",
+    "odkaz": "https://www.smbc-comics.com/comic/mantis",
+    "obrazek_url": "https://www.smbc-comics.com/comics/1796699863-20261208.webp",
+    "popisek": "Every time Writing Zach leaves Drawing Zach a non-human creature to draw, they end up hating each other.",
+    "vydano": "2026-12-08T16:20:00.000Z",
+    "zkontrolovano_at": "2026-12-08T17:49:18.223Z"
   },
   {
     "klic": "avian",
@@ -36,6 +36,6 @@
     "obrazek_url": "https://www.peppercarrot.com/0_sources/miniFantasyTheater/low-res/en_081_miniFantasyTheater.jpg",
     "popisek": "",
     "vydano": "2026-12-02T18:30:00.000Z",
-    "zkontrolovano_at": "2026-12-08T11:52:42.681Z"
+    "zkontrolovano_at": "2026-12-08T17:49:18.223Z"
   }
 ]
