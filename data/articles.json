@@ -31838,5 +31838,1000 @@
     "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
     "status": "rejected",
     "first_seen_at": "2026-12-08T17:40:28.879Z"
+  },
+  {
+    "url": "https://www.denik.cz/svet/utok-krokodyla-cozumel-roland-marcotte-svedectvi-zachrana/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:07.307Z"
+  },
+  {
+    "url": "https://www.lupa.cz/aktuality/cra-chteji-z-play-cz-udelat-obdobu-oneplay-pro-radia-rozsiri-i-dab/",
+    "status": "accepted",
+    "title": "ČRa chtějí z Play.cz udělat obdobu Oneplay pro rádia. Rozšíří i DAB+",
+    "source_name": "Lupa.cz",
+    "language": "cs",
+    "section": "ai",
+    "first_seen_at": "2026-12-08T20:35:07.307Z",
+    "score": 40,
+    "summary": "České Radiokomunikace chtějí ze služby Play.cz vytvořit obdobu Oneplay pro rádia a rozšířit nabídku stanic na internetu. Službu chtějí také propojit s digitálním vysíláním DAB+.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://i.iinfo.cz/images/564/posluchacka-radio-dab-hudba-sluchatka-audio.jpg",
+    "article_published_at": "2026-12-08T20:25:20.000Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/cokoladovy-hrad-na-ceste-muzeum-rekordu-chysta-expozici-v-jindrichove-hradci_2612082121_dci",
+    "status": "accepted",
+    "title": "Čokoládový hrad na cestě. Muzeum rekordů chystá expozici v Jindřichově Hradci, část sbírky stěhuje",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-08T20:35:07.307Z",
+    "score": 70,
+    "summary": "Pelhřimovské Muzeum rekordů a kuriozit stěhuje část svých sbírek do Jindřichova Hradce, kde bude mít na jaře nové výstavní prostory. Dosavadní prostory opouští kvůli nevyhovujícím podmínkám.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/uploader/bez_nazvu_261208-164256_mkm.jpg?itok=KjhmsdkD",
+    "article_published_at": "2026-12-08T20:21:00.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/evropa/polak-chtel-pomahat-ruske-rozvedce-misto-toho-naletel-polskym-agentum/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:07.307Z"
+  },
+  {
+    "url": "https://www.denik.cz/svet/chatgpt-pomahal-kanadske-strelkyni-skryvat-plany-na-skolni-masakr/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:07.307Z"
+  },
+  {
+    "url": "https://liberecky.denik.cz/ostatni-sporty/tvrdy-trest-pro-libereckeho-kouce-pokuta-25-tisic-a-dlouhy-zakaz-cinnosti/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:07.307Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/70-milionu-si-pujcila-turnovska-radnice-na-dostavbu-bytoveho-domu-splacet-je_2612082037_dci",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:07.307Z"
+  },
+  {
+    "url": "https://www.denik.cz/ostatni-fotbal/vrazda-fotbalista-thnando-mngomeni-jar-jihoafricka-republika-policie-desivy-nalez-nestesti-tragedie/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:07.307Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/sport/ostatni-sporty/hazena-mistrovstvi-evropy-me-v-hazene-ceska-hazena_2612082016_ssi",
+    "status": "accepted",
+    "title": "Házenkářky zakončily ME v Brně výhrou 32:31 nad Rakouskem. Ze základní skupiny ale nepostoupily",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-08T20:35:07.307Z",
+    "score": 60,
+    "summary": "České házenkářky zakončily evropský šampionát v Brně výhrou 32:31 nad Rakouskem, ale ze základní skupiny D nepostoupily. Markéta Jeřábková se s 87 brankami stala nejlepší českou střelkyní v historii Eura a v turnaji vstřelila 11 gólů.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/uploader/profimedia-115827099_261208-202246_ssi.jpg?itok=PpMbhlOC",
+    "article_published_at": "2026-12-08T19:16:00.000Z"
+  },
+  {
+    "url": "https://mobilmania.zive.cz/clanky/toto-byly-legendy-nejlepsi-telefony-motorola--znacky-ktera-nastartovala-mobilni-svet-202612/sc-3-a-1365848/default.aspx",
+    "status": "accepted",
+    "title": "Toto byly legendy! Nejlepší telefony Motorola – značky, která nastartovala mobilní svět",
+    "source_name": "Živě.cz",
+    "language": "cs",
+    "section": "ai",
+    "first_seen_at": "2026-12-08T20:35:07.307Z",
+    "score": 60,
+    "summary": "Americká značka Motorola stále existuje a článek připomíná její legendární telefony. Značka dodala na trh první mobilní telefon, ale dvakrát musela změnit majitele.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-08T19:15:00.000Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-svet/sasko-anhaltsko-povede-siegmund-z-afd-jeho-vlada-ma-na-sve-sliby-hluboko-do_2612082013_jar",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:07.307Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/sport/fotbal/sk-slavia-praha-fc-bayern-mnichov-liga-mistru-fotbal-liga-mistru-uefa_2612082005_ssi",
+    "status": "accepted",
+    "title": "ŽIVĚ: Slavia hraje v Lize mistrů s favorizovaným Bayernem 1:1. Radiožurnál sport vysílá přímý přenos",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-08T20:35:07.307Z",
+    "score": 50,
+    "summary": "Fotbalisté Slavie remizovali s Bayernem Mnichov 1:1 v šestém kole základní fáze Ligy mistrů. Pražané v hlavní části soutěže nevyhráli už 24 zápasů po sobě.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/uploader/profimedia-115867234_261208-212230_ssi.jpg?itok=eqzeA8sQ",
+    "article_published_at": "2026-12-08T19:05:00.000Z"
+  },
+  {
+    "url": "https://cc.cz/nejrychleji-rostouci-firma-regionu-ted-propousti-jeji-rust-pohaneli-vymysleni-doktori-i-sporne-studie/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:07.307Z"
+  },
+  {
+    "url": "https://www.denik.cz/kultura/zemrel-frank-miller-komiks-batman-sin-city/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:07.307Z"
+  },
+  {
+    "url": "https://avmania.zive.cz/vyberte-sveho-favorita-na-ceskeho-lva-ve-hre-jsou-dve-vstupenky-na-slavnostni-vecer",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:07.307Z"
+  },
+  {
+    "url": "https://www.denik.cz/evropa/britska-policie-odhalila-stovky-online-siti-zamerenych-na-znasilnovani-zen/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:07.307Z"
+  },
+  {
+    "url": "https://www.denik.cz/ostatni-sporty/me-v-hazene-cesky-porazily-rakousko-na-ms-konci-mistrovstvi-sveta/",
+    "status": "accepted",
+    "title": "Házenkářky na závěr skupiny porazily Rakousko. Češky ale na MS končí",
+    "source_name": "Deník.cz",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-08T20:35:07.307Z",
+    "score": 55,
+    "summary": "České házenkářky zakončily účinkování na evropském šampionátu v Brně výhrou 32:31 nad Rakouskem. Do vyřazovacích bojů ale nepostoupily a Markéta Jeřábková se stala nejlepší českou střelkyní v historii Eura s 87 brankami.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.denik.cz/images/api/image/1366x768/998/998abc1f-b373-4ddc-8401-fa8e379f6559.jpeg",
+    "article_published_at": "2026-12-08T18:37:06.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/svet/netanjahu-vyzval-k-protestu-proti-nove-vlade-slibuje-tvrdou-opozici/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:07.307Z"
+  },
+  {
+    "url": "https://www.20minutos.es/internacional/carrera-alexandria-ocasio-cortez-senado-trastoca-via-los-progresistas-casa-blanca_7070906_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:14.012Z"
+  },
+  {
+    "url": "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis",
+    "status": "accepted",
+    "title": "Microsoft pide prohibir por ley los usos más peligrosos de la IA y alerta del riesgo de esperar a una crisis",
+    "source_name": "Xataka",
+    "language": "es",
+    "section": "ai",
+    "first_seen_at": "2026-12-08T20:35:14.012Z",
+    "score": 62,
+    "summary": "Microsoft pide que la ley prohíba los usos más peligrosos de la inteligencia artificial y advierte del riesgo de esperar a que ocurra una crisis. El artículo recuerda que ChatGPT llegó al público en noviembre de 2022. Desde entonces, la IA ha cambiado mucho la industria tecnológica en poco más de cuatro años. Nvidia se ha convertido en uno de los grandes protagonistas del sector.",
+    "summary_cs": "Microsoft žádá, aby zákon zakázal nejnebezpečnější využití umělé inteligence, a varuje před rizikem čekání na krizi. Článek připomíná, že ChatGPT se dostal k veřejnosti v listopadu 2022. Od té doby umělá inteligence výrazně změnila technologický průmysl za něco málo přes čtyři roky. Nvidia se stala jedním z velkých hráčů v oboru.",
+    "b1_level": "B2",
+    "simplified": true,
+    "image_url": "",
+    "article_published_at": "2026-12-08T20:00:26.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/melilla/riduan-moh-diputado-electo-psoe-por-melilla-niega-irregularidades-29n-no-son-votos-marroquies_7070904_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:14.012Z"
+  },
+  {
+    "url": "https://www.20minutos.es/internacional/detienen-un-hombre-tras-amenazar-con-prenderse-fuego-provocar-evacuacion-ministerio-exteriores-brasil_7070899_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:14.012Z"
+  },
+  {
+    "url": "https://muyinteresante.okdiario.com/bazar/xiaomi-vuelve-a-poner-en-jaque-el-mercado-de-las-smart-tv-de-gran-formato-tras-hundir-el-precio-de-su-xiaomi-tv-f-pro-de-75-pulgadas.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:14.012Z"
+  },
+  {
+    "url": "https://www.20minutos.es/internacional/eeuu-acusa-tres-personas-desviar-tecnologia-nvidia-china-traves-megaspeed_7070897_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:14.012Z"
+  },
+  {
+    "url": "https://www.20minutos.es/internacional/zelenski-responde-amenaza-trump-cortar-ayuda-ucrania-presionarnos-no-funciona_7070896_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:14.012Z"
+  },
+  {
+    "url": "https://www.genbeta.com/actualidad/dgt-confirma-vecino-ha-pintado-vado-su-vivienda-no-tiene-placa-oficial-puedes-apelar-al-articulo-139-rgc",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:27.960Z"
+  },
+  {
+    "url": "https://www.xataka.com/magnet/2016-suecia-traslado-toda-ciudad-lugar-cerrar-su-mina-literalmente-levanto-sus-edificios-para-colocarlos-a-tres-kilometros-distancia",
+    "status": "accepted",
+    "title": "En 2016, Suecia trasladó toda una ciudad en lugar de cerrar su mina. Literalmente, levantó sus edificios para colocarlos a tres kilómetros de distancia",
+    "source_name": "Xataka",
+    "language": "es",
+    "section": "ai",
+    "first_seen_at": "2026-12-08T20:35:27.960Z",
+    "score": 85,
+    "summary": "En 2016, Suecia decidió trasladar una ciudad entera en lugar de cerrar su mina. En Kiruna, una de las ciudades más al norte del país con cerca de 18.000 habitantes, los edificios se levantaron para colocarlos a tres kilómetros de distancia. Los vecinos llevan años viviendo una mudanza urbana casi completa.",
+    "summary_cs": "V roce 2016 se Švédsko rozhodlo přestěhovat celé město namísto uzavření svého dolu. V Kiruně, jednom z nejsevernějších měst země s přibližně 18 000 obyvateli, byly budovy zvednuty a postaveny tři kilometry daleko. Obyvatelé tak už roky žijí téměř kompletním stěhováním města.",
+    "b1_level": "B1",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-08T19:02:19.000Z"
+  },
+  {
+    "url": "https://www.directoalpaladar.com/limpieza-y-orden/sofia-espanola-que-trabaja-australia-gana-600-euros-semanales-dos-empleos-me-pagan-casa-no-tiempo",
+    "status": "accepted",
+    "title": "Sofía, una española que trabaja en Australia, gana más de 600 euros semanales con dos empleos: \"Me pagan por casa y no por tiempo\"",
+    "source_name": "Directo al Paladar",
+    "language": "es",
+    "section": "vareni",
+    "first_seen_at": "2026-12-08T20:35:27.960Z",
+    "score": 60,
+    "summary": "Sofía, una joven española que vive en Australia, gana más de 600 euros semanales con dos empleos. Según comparte en sus redes sociales, le pagan por casa y no por tiempo, así que algunas jornadas termina antes del mediodía. Aun así, tiene tiempo para ir a la playa.",
+    "summary_cs": "Sofie, Španělka žijící v Austrálii, si týdně vydělá přes 600 eur ve dvou zaměstnáních. Podle svých sociálních sítí jí platí za dům, nikoli za čas, takže některé směny končí před polednem. Zbývá jí čas i na pláž.",
+    "b1_level": "B1",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-08T19:00:23.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/motor/movilidad/guardia-civil-carga-contra-los-conductores-que-informan-controles-tu-crees-que-ayuda-pero-puede-tener-consecuencias-muy-graves_7069288_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:27.960Z"
+  },
+  {
+    "url": "https://www.20minutos.es/ofertas-descuentos/comprar-soporte-magnetico-movil-portatil_7070883_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:27.960Z"
+  },
+  {
+    "url": "https://www.20minutos.es/cataluna/l-hospitalet-recuerda-cristina-ultima-victima-violencia-machista_7070891_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:27.960Z"
+  },
+  {
+    "url": "https://www.20minutos.es/galicia/un-accidente-multiple-con-siete-vehiculos-52-pontevedra-deja-seis-heridos-leves_7070890_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:27.960Z"
+  },
+  {
+    "url": "https://www.20minutos.es/galicia/coruna/muere-un-motorista-tras-chocar-con-un-coche-boiro_7070887_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:34.209Z"
+  },
+  {
+    "url": "https://www.20minutos.es/internacional/adjudican-los-primeros-activos-ueno-bank-paraguay-para-devolver-dinero-ahorradores_7070885_0.html",
+    "status": "accepted",
+    "title": "Adjudican los primeros activos de Ueno Bank para devolver dinero a clientes",
+    "source_name": "20minutos",
+    "language": "es",
+    "section": "novinky",
+    "first_seen_at": "2026-12-08T20:35:34.209Z",
+    "score": 40,
+    "summary": "Se han adjudicado los primeros activos de Ueno Bank para devolver dinero a los clientes. La semana pasada, el Banco Central de Paraguay cifró el déficit del banco en 12 billones de guaraníes, unos 1.900 millones de dólares. Ese es el dato principal que aparece en la noticia.",
+    "summary_cs": "Byla přidělena první aktiva banky Ueno Bank, aby se klientům vrátily peníze. Minulý týden paraguayská centrální banka vyčíslila schodek banky na 12 bilionů guaraní, tedy přibližně 1 900 milionů dolarů. Toto je hlavní údaj, který zpráva uvádí.",
+    "b1_level": "B2",
+    "simplified": true,
+    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/12/6af5351dcd2a29-22350497.jpeg",
+    "article_published_at": "2026-12-08T18:20:17.000Z"
+  },
+  {
+    "url": "https://www.science.org/content/article/workhorse-quantum-computing-gets-long-overdue-makeover",
+    "status": "accepted",
+    "title": "A workhorse of quantum computing gets a long-overdue makeover",
+    "source_name": "Science (AAAS) News",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T20:35:46.211Z",
+    "score": 70,
+    "summary": "A new Josephson junction reportedly outperforms conventional versions in tests of superconducting qubits, the building blocks of quantum computers.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": ""
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+    "status": "accepted",
+    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+    "source_name": "TechCrunch AI",
+    "language": "en",
+    "section": "ai",
+    "first_seen_at": "2026-12-08T20:35:46.211Z",
+    "score": 40,
+    "summary": "Concept has raised $18M to develop AI agents that understand a company's mission, their goals, and their role within the business, which Kong calls a missing link in today's agents.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-08T20:32:13.000Z"
+  },
+  {
+    "url": "https://www.bonappetit.com/story/best-vodka-taste-test",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:46.211Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-mystery-gene-diagnosis-uncovered-rare.html",
+    "status": "accepted",
+    "title": "A mystery gene, a new diagnosis: How we uncovered a rare developmental disorder",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T20:35:46.211Z",
+    "score": 70,
+    "summary": "Researchers describe how a mystery gene led to a new diagnosis of a rare developmental disorder, a process that can be long and frustrating for families seeking answers.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/childs-head-made-of-pu.jpg",
+    "article_published_at": "2026-12-08T20:20:13.000Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-newborn-baby-hearts-key-heart.html",
+    "status": "accepted",
+    "title": "Newborn baby hearts could hold the key to repairing heart damage",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T20:35:46.211Z",
+    "score": 80,
+    "summary": "Inspired by the healing ability of newborn baby hearts, QIMR Berghofer researchers have uncovered a promising new pathway that could one day let damaged hearts repair themselves after heart failure.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/newborn-baby-hearts-co.jpg",
+    "article_published_at": "2026-12-08T20:20:11.000Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-large-uniaxial-strain-enables-properties.html",
+    "status": "accepted",
+    "title": "Large uniaxial strain enables control of transport properties in layered antiferromagnets",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T20:35:46.211Z",
+    "score": 50,
+    "summary": "Researchers report that large uniaxial strain can control transport properties in layered antiferromagnets, a van der Waals material that can be exfoliated into thin flakes with adhesive tape.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/large-uniaxial-strain.jpg",
+    "article_published_at": "2026-12-08T20:20:09.000Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-seafloor-mineralogy-saturn-icy-moon.html",
+    "status": "accepted",
+    "title": "How organic matter may shape the seafloor mineralogy of Saturn's icy moon Enceladus",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T20:35:46.211Z",
+    "score": 60,
+    "summary": "Scientists study how organic matter may shape the seafloor mineralogy of Enceladus, the icy Saturn moon whose plumes release water, salts, silica and organic compounds into space.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2018/enceladus.jpg",
+    "article_published_at": "2026-12-08T20:20:06.000Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-girl-dad-men-gender-equality.html",
+    "status": "accepted",
+    "title": "Does being a 'girl dad' make men more supportive of gender equality?",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T20:35:46.211Z",
+    "score": 45,
+    "summary": "Anecdotal accounts suggest men may see gender inequality most clearly when it directly affects their daughters, prompting the question of whether being a 'girl dad' makes men more supportive of gender equality.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/does-being-a-girl-dad.jpg",
+    "article_published_at": "2026-12-08T20:20:04.000Z"
+  },
+  {
+    "url": "https://www.theguardian.com/music/2026/dec/08/james-taylor-house-fire-massachusetts",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:46.211Z"
+  },
+  {
+    "url": "https://www.statnews.com/pharmalot/2026/12/08/swedish-agency-different-approach-than-uk-trump-mfn-policy-assessing-drugs/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:46.211Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:46.211Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/c6jd7pxmzzxno?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:46.211Z"
+  },
+  {
+    "url": "https://huggingface.co/blog/allenai/specter3",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:46.211Z"
+  },
+  {
+    "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:46.211Z"
+  },
+  {
+    "url": "https://www.theguardian.com/uk-news/2026/dec/08/fires-leaks-power-cuts-mice-westminster-awaits-revamp",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:46.211Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/c98r78ex2l11o?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:46.211Z"
+  },
+  {
+    "url": "https://www.theguardian.com/us-news/2026/dec/08/steven-cheung-resigns-trump-administration",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:46.211Z"
+  },
+  {
+    "url": "https://www.theguardian.com/society/2026/dec/08/louise-casey-report-adult-social-care-england-families-first",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:46.211Z"
+  },
+  {
+    "url": "https://www.theguardian.com/society/2026/dec/08/pms-plan-for-care-overhaul-in-england-will-not-fix-system-official-review-to-say",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:46.211Z"
+  },
+  {
+    "url": "https://www.theguardian.com/law/2026/dec/08/joint-enterprise-law-catalyst-for-injustice",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:46.211Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-highlights-antarctic-penguins-vulnerability-resilience.html",
+    "status": "accepted",
+    "title": "New research highlights Antarctic penguins' vulnerability and resilience to climate change",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T20:35:57.813Z",
+    "score": 70,
+    "summary": "New research led by MBARI and the University of California, Santa Cruz examines how Antarctic penguins are both vulnerable and resilient to climate change. Declining sea ice and retreating glaciers are shrinking the nesting and foraging grounds the penguins depend on.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-scientist-wearing-co.jpg",
+    "article_published_at": "2026-12-08T20:00:15.000Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-19thcentury-swill-modern-infant-formula.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:57.813Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-limited-sensitivity-climate-15c-40c.html",
+    "status": "accepted",
+    "title": "The public shows limited sensitivity to climate warming from 1.5°C to 4.0°C",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T20:35:57.813Z",
+    "score": 50,
+    "summary": "A survey published in PNAS Nexus finds that public concern about climate warming is only weakly linked to how much warming is projected, from 1.5°C to 4.0°C.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-public-shows-limit.jpg",
+    "article_published_at": "2026-12-08T20:00:10.000Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-tree-life-impossible-untangle.html",
+    "status": "accepted",
+    "title": "In the 'tree of life,' some branches might be impossible to untangle",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T20:35:57.813Z",
+    "score": 60,
+    "summary": "A new Yale study of vertebrate evolution suggests that some branches of the 'tree of life' may remain permanently unresolved. The study examines the ancestry of the world's vertebrate species.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/in-the-tree-of-life-so.jpg",
+    "article_published_at": "2026-12-08T20:00:07.000Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-human-fallopian-tube-chip-insights.html",
+    "status": "accepted",
+    "title": "Human fallopian tube chip offers new insights into fertility and nonhormonal contraception",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T20:35:57.813Z",
+    "score": 60,
+    "summary": "Researchers have built a human fallopian tube chip that allows them to observe directly how the tubes control fertilization. Such access is rare because the tubes are difficult to reach in living people.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2023/fallopian-tubes.jpg",
+    "article_published_at": "2026-12-08T20:00:01.000Z"
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:57.813Z"
+  },
+  {
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
+    "status": "accepted",
+    "title": "How CentralSquare builds and tests software with AI-driven development",
+    "source_name": "AWS Machine Learning",
+    "language": "en",
+    "section": "ai",
+    "first_seen_at": "2026-12-08T20:35:57.813Z",
+    "score": 40,
+    "summary": "CentralSquare Technologies applied an AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code on Amazon Bedrock. The article also covers where the approach did not fit.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-08T19:52:51.000Z"
+  },
+  {
+    "url": "https://www.theguardian.com/us-news/2026/dec/08/aoc-senate-democrats-president",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:57.813Z"
+  },
+  {
+    "url": "https://www.genengnews.com/multimedia/webinars/protein-proximity-networks-uncover-disease-specific-targets/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:57.813Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/c6lywpvvde47o?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:57.813Z"
+  },
+  {
+    "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:57.813Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "status": "accepted",
+    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "source_name": "TechCrunch AI",
+    "language": "en",
+    "section": "ai",
+    "first_seen_at": "2026-12-08T20:35:57.813Z",
+    "score": 40,
+    "summary": "Anthropic has introduced guardrails to stop Claude users from researching ways to break widely used encryption algorithms.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-08T19:45:07.000Z"
+  },
+  {
+    "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:57.813Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-largest-tropical-marine-forest-documented.html",
+    "status": "accepted",
+    "title": "Largest tropical marine forest documented off Brazil",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T20:35:57.813Z",
+    "score": 80,
+    "summary": "Brazilian researchers have documented what they say is the world's largest tropical marine forest, a vast algae ecosystem that plays an important role in the ocean's carbon cycle.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-forest-is-made-up.jpg",
+    "article_published_at": "2026-12-08T19:41:16.000Z"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:57.813Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-social-media-youth-protests-online.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:35:57.813Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-quantum-precise-additional.html",
+    "status": "accepted",
+    "title": "Making quantum calculations more precise—without additional steps",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T20:35:57.813Z",
+    "score": 55,
+    "summary": "The article uses a telephone-game analogy to explain how quantum calculations can lose precision as a quantum superposition state gets distorted. It introduces a method for making these calculations more precise without additional steps.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/making-quantum-calcula.jpg",
+    "article_published_at": "2026-12-08T19:40:10.000Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-greenland-sought-remedy-winter-depression.html",
+    "status": "accepted",
+    "title": "Greenland holds a sought-after remedy for winter depression—researchers aim to pave the way for local cultivation",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T20:35:57.813Z",
+    "score": 75,
+    "summary": "Researchers from the University of Copenhagen are working with Greenlandic partners to enable sustainable local cultivation of roseroot, an Arctic plant that can help alleviate depression symptoms.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/greenland-holds-a-soug.jpg",
+    "article_published_at": "2026-12-08T19:40:06.000Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-cancer-linked-protein-unexpected-immune.html",
+    "status": "accepted",
+    "title": "Activating a cancer-linked protein sets off an unexpected immune response against brain tumors",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T20:35:57.813Z",
+    "score": 65,
+    "summary": "A UT Southwestern study found that activating a cancer-linked protein triggered an immune response that made preclinical glioblastoma tumors more responsive to immunotherapy. The findings were published in Neuro-Oncology.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/glioblastoma.jpg",
+    "article_published_at": "2026-12-08T19:40:04.000Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-method-dye-adsorption-solar-fibers.html",
+    "status": "accepted",
+    "title": "New method cuts dye adsorption time for solar fibers from 16 hours to 30 minutes",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T20:35:57.813Z",
+    "score": 70,
+    "summary": "A research team developed a method that cuts dye adsorption time for fiber-shaped solar cells by about 97%, from 16 hours to 30 minutes. The power conversion efficiency remains close to that of conventional methods.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/from-16-hours-to-just.jpg",
+    "article_published_at": "2026-12-08T19:40:01.000Z"
+  },
+  {
+    "url": "https://www.goodnewsnetwork.org/nearly-200000-acorns-collected-to-rebuild-appalachian-forests-devastated-by-hurricane-helene/",
+    "status": "accepted",
+    "title": "Nearly 200,000 Acorns Collected to Rebuild Appalachian Forests Devastated by Hurricane Helene",
+    "source_name": "Good News Network",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-08T20:36:10.934Z",
+    "score": 85,
+    "summary": "193,664 acorns have been collected across the southern Appalachians to restore native oak woodlands destroyed by Hurricane Helene in 2024. Volunteers and the US Forest Service searched state forests, parks and private land during the October collection drive.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-08T19:30:55.000Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-aliens-yielded-blame-hostile-ai.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:36:10.934Z"
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:36:10.934Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-multiple-muscle-groups-session-hinder.html",
+    "status": "accepted",
+    "title": "Researchers find exercising multiple muscle groups in the same session does not hinder muscle growth",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T20:36:10.934Z",
+    "score": 75,
+    "summary": "Researchers at the University of Mississippi found that training multiple muscle groups in the same session does not hinder muscle growth. This challenges the common gym practice of working only one muscle group at a time.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-young-man-wearing-he.jpg",
+    "article_published_at": "2026-12-08T19:20:28.000Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-astronomers-galaxy-stars-billion-years.html",
+    "status": "accepted",
+    "title": "Astronomers find a galaxy that stopped making stars at least 12.5 billion years ago",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T20:36:10.934Z",
+    "score": 80,
+    "summary": "An international team of astronomers discovered a galaxy group from about 12.5 billion years ago that already contained a quiescent galaxy that had stopped forming stars. The team also found such galaxies are more common in densely populated galaxy regions, suggesting collisions may cause galaxies to stop forming stars.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/galaxy-groups-hasten-e.jpg",
+    "article_published_at": "2026-12-08T19:20:24.000Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-decoding-nobel-prize-physics-exploring.html",
+    "status": "accepted",
+    "title": "Decoding the 2026 Nobel Prize in Physics: Exploring the universe with 1 km³ of Antarctic ice",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T20:36:10.934Z",
+    "score": 80,
+    "summary": "Professor Francis Halzen of the University of Wisconsin–Madison was awarded the 2026 Nobel Prize in Physics. Professor Masahiro Kuze explains how Halzen's work, a massive observatory embedded in Antarctic ice, opened a new window on the universe.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/antarctica-1.jpg",
+    "article_published_at": "2026-12-08T19:20:10.000Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-medical-ai-real-world-reveals.html",
+    "status": "accepted",
+    "title": "Monitoring medical AI in the real world reveals problems developers hadn't spotted",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T20:36:10.934Z",
+    "score": 65,
+    "summary": "AI tools are rapidly becoming common in medicine, assisting with diagnoses, treatment plans, appointment scheduling and note-taking. The article highlights that scientists lack a good way to gather information on how these tools perform once they reach real-world use.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2024/medicine-and-ai.jpg",
+    "article_published_at": "2026-12-08T19:20:01.000Z"
+  },
+  {
+    "url": "https://www.bonappetit.com/story/naked-wines-december-sale",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:36:10.934Z"
+  },
+  {
+    "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+    "status": "accepted",
+    "title": "Quoting Anthropic",
+    "source_name": "Simon Willison",
+    "language": "en",
+    "section": "ai",
+    "first_seen_at": "2026-12-08T20:36:10.934Z",
+    "score": 50,
+    "summary": "Anthropic says its Usage Policy will now prohibit using Claude to develop novel or improved methods for breaking widely used cryptography or solving the mathematical problems its security relies on.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-08T19:17:25.000Z"
+  },
+  {
+    "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:36:10.934Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-quantum-qubit-clocks.html",
+    "status": "accepted",
+    "title": "Quantum correlations help qubit clocks to correct their own ticks",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T20:36:10.934Z",
+    "score": 75,
+    "summary": "Quantum correlations can help atomic and optical clocks correct their own ticks. The approach addresses the detection noise that limits clock precision at very short timescales.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/quantum-correlations-h.jpg",
+    "article_published_at": "2026-12-08T19:10:02.000Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-pigeons-predators-faster.html",
+    "status": "accepted",
+    "title": "Pigeons warn each other of danger with a glance",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T20:36:10.934Z",
+    "score": 80,
+    "summary": "Scientists showed that pigeons share information about a predator's location simply by looking at it. In experiments with foraging flocks, birds that spotted a simulated predator alerted their neighbours, who followed their gaze and noticed the threat faster.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/pigeons-warn-each-othe.jpg",
+    "article_published_at": "2026-12-08T19:00:17.000Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-brain-health-hacks-pinky-finger.html",
+    "status": "accepted",
+    "title": "Brain health hacks: Pinky finger exercises, cognitive training and staying sharp at 115",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T20:36:10.934Z",
+    "score": 45,
+    "summary": "Social media promotes brain-health exercises such as repeatedly touching the ring finger to the thumb while wiggling the pinky. Other suggestions include getting dressed in the dark or walking backward.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/senior-hand.jpg",
+    "article_published_at": "2026-12-08T19:00:14.000Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-animal-years-drugs-people.html",
+    "status": "accepted",
+    "title": "Animal testing may continue years after drugs are approved for people",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T20:36:10.934Z",
+    "score": 60,
+    "summary": "A new analysis suggests that for many diseases, drugs may continue to be studied in laboratory animals long after the US FDA has approved them for treating people. Benjamin Ineichen of the University of Bern and colleagues published these findings on Dec. 8 in PLOS Biology.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/many-drugs-may-still-b.jpg",
+    "article_published_at": "2026-12-08T19:00:12.000Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-pregnant-mother-blood-glucose-linked.html",
+    "status": "accepted",
+    "title": "Pregnant mother's blood glucose linked to placenta weight and risk of preeclampsia",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T20:36:10.934Z",
+    "score": 60,
+    "summary": "New research found that mothers with higher blood glucose may face a higher risk of preeclampsia because higher glucose causes the placenta to grow larger.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2019/11-pregnant.jpg",
+    "article_published_at": "2026-12-08T19:00:01.000Z"
+  },
+  {
+    "url": "https://www.atlasobscura.com/places/giant-novelty-adirondack-chairs-of-bar-harbor",
+    "status": "accepted",
+    "title": "Giant Novelty Adirondack Chairs in Bar Harbor, Maine",
+    "source_name": "Atlas Obscura",
+    "language": "en",
+    "section": "cestovani",
+    "first_seen_at": "2026-12-08T20:36:10.934Z",
+    "score": 55,
+    "summary": "Two giant Adirondack chairs stand on the grounds of a family and pet friendly hotel just outside Acadia National Park in Bar Harbor, Maine. The site is about 5 minutes from the park and sits on a scenic hilltop on a 14-acre property.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-08T19:00:00.000Z"
+  },
+  {
+    "url": "https://www.cntraveler.com/story/best-cities-in-the-us-for-shopping-readers-choice-awards",
+    "status": "accepted",
+    "title": "The 10 Best Shopping Cities in the US, According to Our Readers",
+    "source_name": "Condé Nast Traveler",
+    "language": "en",
+    "section": "cestovani",
+    "first_seen_at": "2026-12-08T20:36:10.934Z",
+    "score": 50,
+    "summary": "Readers have voted on the 10 best shopping cities in the US. Columbus, Boston, Minneapolis and Nashville join the list this year.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://media.cntraveler.com/photos/6b174a04592b45013aa54ed1/master/pass/CNT%20Lede%20Review.png",
+    "article_published_at": "2026-12-08T18:53:39.000Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-weight-50s-heart-health-years.html",
+    "status": "accepted",
+    "title": "Losing a little weight in your 50s could improve your heart health for years",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T20:36:10.934Z",
+    "score": 70,
+    "summary": "According to the article, at age 50 improving heart health may require less weight loss than people expect. Losing a little weight in your 50s could benefit heart health for years.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2024/weight-loss.jpg",
+    "article_published_at": "2026-12-08T18:40:04.000Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-flipping-metabolic-reverse-common-heart.html",
+    "status": "accepted",
+    "title": "Flipping the right metabolic switch could reverse the most common form of heart failure",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T20:36:10.934Z",
+    "score": 75,
+    "summary": "UCLA researchers identified a metabolic process and potential treatments that can help prevent and even reverse the most common form of heart failure in rodents. The condition is heart failure with preserved ejection fraction (HFpEF).",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-reverse-the-1.jpg",
+    "article_published_at": "2026-12-08T18:40:01.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cmlydpzl2d5go?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:36:10.934Z"
+  },
+  {
+    "url": "https://www.statnews.com/2026/12/08/democrats-health-care-ron-wyden-memo-drug-prices-aca-subsidies-medicare/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:36:16.438Z"
+  },
+  {
+    "url": "https://www.genengnews.com/multimedia/podcasts/gencast/from-complex-experiments-to-connected-insight/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:36:16.438Z"
+  },
+  {
+    "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:36:16.438Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/boxing/articles/cm5y1r66725no?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T20:36:16.438Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-ultrafast-chip-aggressive-cancer-cells.html",
+    "status": "accepted",
+    "title": "Ultrafast chip can pick out aggressive cancer cells by deformability",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T20:36:16.438Z",
+    "score": 90,
+    "summary": "Researchers at NUS have developed an ultrafast cell-sorting platform that quickly isolates the cancer cells most likely to spread. The tool offers new insight into cancer spread and is a promising option for precision oncology.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/softer-cell-deadlier-c.jpg",
+    "article_published_at": "2026-12-08T18:20:12.000Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-fathers-parental-colleagues.html",
+    "status": "accepted",
+    "title": "Fathers who take parental leave appear to influence their colleagues to do the same, study finds",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T20:36:16.438Z",
+    "score": 85,
+    "summary": "A new study of the 2006 introduction of the Quebec Parental Insurance Plan found that fathers are more likely to take parental leave if a colleague has already done so. The authors describe this as a peer effect.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-father-1.jpg",
+    "article_published_at": "2026-12-08T18:20:06.000Z"
   }
 ]
