@@ -4,6 +4,12 @@
     "name": "Kechlibar",
     "prispevky": [
       {
+        "nazev": "Ach, dostat tak státní hypotéku",
+        "odkaz": "https://kechlibar.net/2026/12/07/ach-dostat-tak-statni-hypoteku/",
+        "vydano": "2026-12-07T18:35:38.000Z",
+        "perex": "Když jsem si myslel, že letos už mě nic nepřekvapí (koneckonců zbývají jen tři týdny do Silvestra), otevřu si Echo24 a nestačím se divit: Babiš hovoří o myšlence založit státní banku, která by konkurovala těm komerčním…"
+      },
+      {
         "nazev": "I Jižní Afrika má v jistou chvíli dost",
         "odkaz": "https://kechlibar.net/2026/12/06/i-jizni-afrika-ma-v-jistou-chvili-dost/",
         "vydano": "2026-12-06T15:34:19.000Z",
@@ -14,15 +20,9 @@
         "odkaz": "https://kechlibar.net/2026/12/04/vanocni-sezona-2026/",
         "vydano": "2026-12-04T19:04:09.000Z",
         "perex": "Milí čtenáři, blíží se opět Vánoce, jejichž efektem je zvýšený zájem o knihy. Zde tedy máte několik základních informací: Nová kniha letos bohužel nevyšla, ale už na ní pracuji. Ze Zapomenutých příběhů 9 mám nyní…"
-      },
-      {
-        "nazev": "Když se kryptografie otřásá v základech",
-        "odkaz": "https://kechlibar.net/2026/12/03/kdyz-se-kryptografie-otrasa-v-zakladech/",
-        "vydano": "2026-12-03T10:31:10.000Z",
-        "perex": "Až dosud se dalo říci, že inovace plynoucí z nasazení AI měly jen okrajový dopad na praktický život populace. Jistě, úřady si stěžují na to, že je zavalila uměle vygenerovaná podání, a školáci všech stupňů podvádějí se…"
       }
     ],
-    "zkontrolovano_at": "2026-12-07T17:53:59.377Z"
+    "zkontrolovano_at": "2026-12-08T05:51:59.025Z"
   },
   {
     "poradi": 2,
@@ -47,7 +47,7 @@
         "perex": "A talk from a year ago, revisited the week the agent got a face"
       }
     ],
-    "zkontrolovano_at": "2026-12-07T17:53:59.377Z"
+    "zkontrolovano_at": "2026-12-08T05:51:59.025Z"
   },
   {
     "poradi": 3,
@@ -72,7 +72,7 @@
         "perex": "O komplimentech, které z cizího rozhodnutí dělají hrdinský příběh."
       }
     ],
-    "zkontrolovano_at": "2026-12-07T17:53:59.377Z"
+    "zkontrolovano_at": "2026-12-08T05:51:59.025Z"
   },
   {
     "poradi": 4,
@@ -97,7 +97,7 @@
         "perex": "I’m back on schizogram again."
       }
     ],
-    "zkontrolovano_at": "2026-12-07T17:53:59.377Z"
+    "zkontrolovano_at": "2026-12-08T05:51:59.025Z"
   },
   {
     "poradi": 5,
@@ -122,7 +122,7 @@
         "perex": "Notes on three fixed-lens camera lines"
       }
     ],
-    "zkontrolovano_at": "2026-12-07T17:53:59.377Z"
+    "zkontrolovano_at": "2026-12-08T05:51:59.025Z"
   },
   {
     "poradi": 6,
@@ -147,6 +147,6 @@
         "perex": "How competition and enforcement make each other stronger."
       }
     ],
-    "zkontrolovano_at": "2026-12-07T17:53:59.377Z"
+    "zkontrolovano_at": "2026-12-08T05:51:59.025Z"
   }
 ]
