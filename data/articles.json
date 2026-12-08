@@ -28787,5 +28787,989 @@
     "simplified": false,
     "image_url": "",
     "article_published_at": "2026-12-07T14:30:05.000Z"
+  },
+  {
+    "url": "https://www.toprecepty.cz/recept/88145-velkopavlovicky-kapr-a-domaci-specle/",
+    "status": "accepted",
+    "title": "Velkopavlovický kapr a domácí špecle",
+    "source_name": "TopRecepty.cz",
+    "language": "cs",
+    "section": "vareni",
+    "first_seen_at": "2026-12-08T11:42:44.831Z",
+    "score": 60,
+    "summary": "Recept na kapra s omáčkou pro 4 porce kombinuje sušené meruňky, mandle, rozinky, rum a meruňkovou zavařeninu s rybím vývarem a citronem.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-08T12:00:02.000Z"
+  },
+  {
+    "url": "https://www.apetitonline.cz/menu/crumble-ovocny-dezert-krupava-drobenka-15-receptu",
+    "status": "accepted",
+    "title": "Jablka nejsou jediná volba, zkuste 15 variací: Crumble s amarettem, švestkami či perníkem překvapí příjemnou chutí",
+    "source_name": "Apetit",
+    "language": "cs",
+    "section": "vareni",
+    "first_seen_at": "2026-12-08T11:42:44.831Z",
+    "score": 70,
+    "summary": "Článek představuje 15 variací na crumble, včetně verzí s amarettem, švestkami nebo perníkem. Příprava nevyžaduje váleček, složité zdobení ani cukrářskou praxi, stačí běžné suroviny.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.apetitonline.cz/sites/default/files/styles/seznam_teaser/public/foodtruck_carousel_2.jpg.webp",
+    "article_published_at": "2026-12-08T11:30:04.000Z"
+  },
+  {
+    "url": "https://www.lupa.cz/aktuality/student-z-brna-vytvoril-cip-na-odhaleni-rakoviny-vyrobil-ho-u-nejvetsiho-producenta-planety/",
+    "status": "accepted",
+    "title": "Student z Brna vytvořil čip na odhalení rakoviny. Vyrobil ho u největšího producenta planety",
+    "source_name": "Lupa.cz",
+    "language": "cs",
+    "section": "ai",
+    "first_seen_at": "2026-12-08T11:42:44.831Z",
+    "score": 90,
+    "summary": "Absolvent VUT v Brně Dmitrii Semenov navrhl čip pro diagnostiku rakoviny a za to získal Cenu profesora Daniela Mayera pro nejlepší studenty elektrotechnických fakult. Jeho vedoucí profesor Roman Šotner řekl, že takového studenta lze potkat jednou až dvakrát za kariéru.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://i.iinfo.cz/images/372/dmitrii-semenov.png",
+    "article_published_at": "2026-12-08T11:24:45.000Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-svet/primeri-na-ukrajine-i-navrat-unesenych-deti-melania-trumpova-rozviji-vlastni_2612081220_elev",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:42:44.831Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/vydrolena-krajnice-vymoly-a-vytluky-hlavni-tah-na-boskovice-kraj-po-letech_2612081210_tez",
+    "status": "accepted",
+    "title": "Vydrolená krajnice, výmoly a výtluky. Hlavní tah na Boskovice kraj po letech opraví, je v havarijním stavu",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-08T11:42:44.831Z",
+    "score": 45,
+    "summary": "Olomoucký kraj chystá opravu silnice druhé třídy mezi Ohrozimí a Vícovem, která je hlavním tahem na Boskovice. Část silnice u Stínavy už kraj letos opravil a do konce roku chce vypsat výběrové řízení na další úsek.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/uploader/profimedia-060022280_261208-091509_tez.jpg?itok=v7MZKMK8",
+    "article_published_at": "2026-12-08T11:10:00.000Z"
+  },
+  {
+    "url": "https://www.lupa.cz/aktuality/dulezity-statni-web-brzy-skonci-portal-zakladnich-registru-ma-novou-podobu-a-adresu/",
+    "status": "accepted",
+    "title": "Důležitý státní web brzy skončí. Portál základních registrů má novou podobu a adresu",
+    "source_name": "Lupa.cz",
+    "language": "cs",
+    "section": "ai",
+    "first_seen_at": "2026-12-08T11:42:44.831Z",
+    "score": 55,
+    "summary": "Digitální a informační agentura spustila nový web registry.gov.cz, který má být hlavním informačním místem pro základní registry v Česku. Jde o modernizaci a rozšíření dosavadních stránek szrcr.cz.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://i.iinfo.cz/images/201/strakova-akademie-vlada-cr-1.jpg",
+    "article_published_at": "2026-12-08T11:02:25.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/automagazin/slavne-filmove-porsche-917-je-opet-na-prodej-ocekava-se-za-nej-rekordni-castka/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:42:44.831Z"
+  },
+  {
+    "url": "https://www.toprecepty.cz/recept/88143-vanocni-polevka-z-kapra/",
+    "status": "accepted",
+    "title": "Vánoční polévka z kapra",
+    "source_name": "TopRecepty.cz",
+    "language": "cs",
+    "section": "vareni",
+    "first_seen_at": "2026-12-08T11:42:44.831Z",
+    "score": 55,
+    "summary": "Recept na vánoční polévku z kapra používá kapří hlavu, páteř, jikry a mlíčí, dále zeleninu, máslo, mouku a muškátový květ.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-08T11:00:02.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/svet/donald-trump-rozpocet-stazeni-vojsk-evropa-pomoc-ukrajina/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:42:44.831Z"
+  },
+  {
+    "url": "https://www.apetitonline.cz/vanoce-plne-chuti-darujte-brunch-s-vyhledem-na-vltavu",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:42:44.831Z"
+  },
+  {
+    "url": "https://vtm.zive.cz/clanky/po-12-letech-zustava-osud-letu-mh370-nadale-nejasny-nova-mise-miri-do-oblasti-s-nejvetsi-sanci-na-nalezeni-vraku/sc-870-a-244863/default.aspx",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:42:44.831Z"
+  },
+  {
+    "url": "https://www.denik.cz/krimi/capi-hnizdo-miri-k-nejvyssimu-soudu-europoslankyne-nagyova-podala-dovolani/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:42:44.831Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-svet/siegmundovi-z-afd-utekl-premiersky-post-v-sasku-anhaltsku-o-jeden-hlas-hlasovat_2612081140_ako",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:42:44.831Z"
+  },
+  {
+    "url": "https://www.denik.cz/florbal/ms-florbalistu-cesko-svedsko-tomas-jurco-najezdjichs/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:42:44.831Z"
+  },
+  {
+    "url": "https://www.apetitonline.cz/zajimavosti/vanocni-cukrovi-za-prvni-republiky",
+    "status": "accepted",
+    "title": "Cukroví za první republiky: Peklo se skromně, ale s elegancí. Rohlíčky milujeme dodnes, na mandlové párky jsme zapomněli",
+    "source_name": "Apetit",
+    "language": "cs",
+    "section": "vareni",
+    "first_seen_at": "2026-12-08T11:42:44.831Z",
+    "score": 60,
+    "summary": "Článek připomíná vánoční cukroví z dob první republiky, které se vyznačovalo vůní skořice, hřebíčku a vanilky. Rohlíčky lidé pečou dodnes, zatímco mandlové párky se téměř zapomněly.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.apetitonline.cz/sites/default/files/styles/seznam_teaser/public/musaka4-815.jpg.webp",
+    "article_published_at": "2026-12-08T10:35:04.000Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/zapalil-pritelkyni-omamil-jeji-sestru-a-mucil-zvirata-soud-muzi-udelil-vyjimecny_2612081135_tez",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:42:44.831Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/novy-poradce-pro-narodni-bezpecnost-landovsky-kvuli-soubehu-funkci-konci-na_2612081135_hrk",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:42:44.831Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/sport/hokej/euro-hockey-tour-hokej-zdenek-motak-ceska-hokejova-reprezentace-svycarske-hry_2612081132_ssi",
+    "status": "accepted",
+    "title": "Českou hokejovou reprezentaci čekají Švýcarské hry. ‚Klukům, co tu jsou, věřím,‘ řekl trenér Moták",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-08T11:42:44.831Z",
+    "score": 40,
+    "summary": "Čeští hokejisté se před turnajem Euro Hockey tour sešli v jiné sestavě, protože kvůli zranění nebo nemoci chybí sedm hráčů. Trenér Zdeněk Moták řekl, že věří hráčům, kteří jsou v týmu.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/uploader/profimedia-110016462_260520-110409_mim.jpg?itok=cILAVWkR",
+    "article_published_at": "2026-12-08T10:32:00.000Z"
+  },
+  {
+    "url": "https://prazsky.denik.cz/zpravy-region/klempir-odvolal-stehlika-kvuli-vyrokum-na-debate-milion-chvilek-svolava-protest/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:42:44.831Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/stehlik-deni-na-ministerstvu-poskozuje-obranyschopnost-ceska-prehodnocovat-nic_2612081129_ako",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:42:44.831Z"
+  },
+  {
+    "url": "https://cc.cz/bezos-pustil-do-vesmirne-firmy-nvidii-a-openai-k-obri-investici-pres-220-miliard-se-pripojili-i-cesi/",
+    "status": "accepted",
+    "title": "Bezos pustil do vesmírné firmy Nvidii a OpenAI. K obří investici přes 220 miliard se připojili i Češi",
+    "source_name": "CzechCrunch",
+    "language": "cs",
+    "section": "ai",
+    "first_seen_at": "2026-12-08T11:42:56.937Z",
+    "score": 60,
+    "summary": "Společnost Blue Origin oznámila financování, které zvýšilo její hodnotu na více než tři biliony korun. Do investice se zapojili i čeští investoři kolem Ondřeje Tomka.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-08T10:28:23.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/spolecnost/zpevak-ondrej-ruml-se-malem-stal-obeti-podvodu-slo-o-falesnou-sms-z-ppl/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:42:56.937Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/prehled-sluzeb-a-kontaktu-na-taborsku-spustili-stranku-na-pomoc-lidem-v_2612081105_tez",
+    "status": "accepted",
+    "title": "Přehled služeb a kontaktů. Na Táborsku spustili stránku na pomoc lidem v obtížných situacích",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-08T11:42:56.937Z",
+    "score": 75,
+    "summary": "Webový rozcestník PomocTaborsko.cz na Táborsku shromažďuje na jednom místě kontakty na odborníky, od paliativní péče po finanční poradenství.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/images/da2b826c2551ac9e1b743fc8a50a8f5a.jpg?itok=vkJCYAUS",
+    "article_published_at": "2026-12-08T10:05:00.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/automagazin/vanocni-kamion-je-zpet-vite-jake-trucky-se-skryvaji-za-slavnou-legendou/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:42:56.937Z"
+  },
+  {
+    "url": "https://plzensky.denik.cz/ostatni-fotbal/bournemouth-vyslovnost-viktoria-plzen-sparta-praha-evropska-liga-velvyslanec-matt-field/",
+    "status": "accepted",
+    "title": "Velvyslanec posílá vzkaz do Plzně. Jak si nezamotat jazyk u Bournemouthu",
+    "source_name": "Deník.cz",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-08T11:42:56.937Z",
+    "score": 40,
+    "summary": "Viktoria Plzeň se chystá na zápas Evropské ligy na hřišti Bournemouthu, který je v centru pozornosti kvůli výslovnosti názvu tohoto anglického klubu.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.denik.cz/images/api/image/1366x768/71d/71d80ade-d4ef-47ce-a675-c37dcd0f1883.jpeg",
+    "article_published_at": "2026-12-08T10:02:13.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/regiony/brusleni-led-lipno-nebezpeci/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:42:56.937Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/ekonomika/nezamestnanost-v-cesku-byla-paty-mesic-po-sobe-stejna-v-listopadu-zustala-na_2612081101_ako",
+    "status": "accepted",
+    "title": "Nezaměstnanost v Česku byla pátý měsíc po sobě stejná. V listopadu zůstala na pěti procentech",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-08T11:42:56.937Z",
+    "score": 50,
+    "summary": "Nezaměstnanost v Česku zůstala v listopadu pátý měsíc po sobě na pěti procentech. Úřady práce evidovaly 371 650 uchazečů a počet volných míst vzrostl o 1749 na 108 001.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/images/387c7cf551932b0f8d47157d38414412.jpg?itok=nKfxs3t_",
+    "article_published_at": "2026-12-08T10:01:00.000Z"
+  },
+  {
+    "url": "https://www.toprecepty.cz/recept/88141-bramborovy-salat-s-makrelou/",
+    "status": "accepted",
+    "title": "Bramborový salát s makrelou",
+    "source_name": "TopRecepty.cz",
+    "language": "cs",
+    "section": "vareni",
+    "first_seen_at": "2026-12-08T11:42:56.937Z",
+    "score": 70,
+    "summary": "Recept na bramborový salát s uzenou makrelou používá 6 středně velkých brambor, 550 g uzené makrely, 250 g cherry rajčat a zakysanou smetanu s bílým jogurtem.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-08T10:00:02.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/dum-a-byt/vetvicka-barborky-vanoce-kveteni/",
+    "status": "accepted",
+    "title": "Nestihli jste nařezat barborky? Díky jednoduchému triku do Vánoc ještě rozkvetou",
+    "source_name": "Deník.cz",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-08T11:42:56.937Z",
+    "score": 70,
+    "summary": "Barborky se podle tradice řežou 4. prosince, a pokud je někdo zapomněl nařezat, může je ještě stihnout nechat rozkvést do Vánoc správným výběrem větviček a péčí.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.denik.cz/images/api/image/1366x768/2bd/2bd7fbd5-94ee-4bf4-975d-cc7642122dae.jpeg",
+    "article_published_at": "2026-12-08T10:00:00.000Z"
+  },
+  {
+    "url": "https://plzensky.denik.cz/ostatni-fotbal/matej-vydra-se-vraci-anglie-vzpominky-ozivaji-bournemouth-evropska-liga/",
+    "status": "accepted",
+    "title": "Vydra se vrací do Anglie, vzpomínky ožívají. Ale nostalgii nečekejte",
+    "source_name": "Deník.cz",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-08T11:42:56.937Z",
+    "score": 45,
+    "summary": "Útočník Viktorie Plzeň Matěj Vydra, který strávil na Britských ostrovech deset sezon, se vrací na zápas Evropské ligy v Bournemouthu.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.denik.cz/images/api/image/1366x768/d34/d34fb470-1686-4070-9dbc-9519eafb1b84.jpeg",
+    "article_published_at": "2026-12-08T09:58:00.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/cesko/nezamestnanost-cesko-listopad-2026/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:42:56.937Z"
+  },
+  {
+    "url": "https://www.zive.cz/clanky/zemrel-autor-nejslavnejsi-tapety-sveta-jeho-bliss-videly-miliardy-lidi/sc-3-a-244871/default.aspx",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:42:56.937Z"
+  },
+  {
+    "url": "https://www.denik.cz/kultura/zemrel-martin-hampel-marcyn-skupina-buty-smrt-zdravotni-problemy/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:42:56.937Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/rychle-zasedani-pardubickeho-zastupitelstva-vedeni-predlozilo-vyhrady-k-upravam_2612081040_tez",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:42:56.937Z"
+  },
+  {
+    "url": "https://www.denik.cz/svet/nyt-musk-spacexsi-zaloba-vycvik-ai-clanky/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:42:56.937Z"
+  },
+  {
+    "url": "https://www.lupa.cz/aktuality/muz-ktery-do-ceska-vozil-cipy-od-nvidie-miri-do-statni-spravy-bude-zavadet-umelou-inteligenci/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:42:56.937Z"
+  },
+  {
+    "url": "https://www.apetitonline.cz/jak-na/vosi-hnizda-vceli-uly-recept-tipy-vyklapeni",
+    "status": "accepted",
+    "title": "Vosí hnízda drží a příprava se mění v boj? Za snadným vyklopením se skrývá několik překvapivě jednoduchých triků",
+    "source_name": "Apetit",
+    "language": "cs",
+    "section": "vareni",
+    "first_seen_at": "2026-12-08T11:42:56.937Z",
+    "score": 60,
+    "summary": "Vosí hnízda jsou klasický cukrářský zákusek, který kombinuje vláčné kakaové těsto, sametový máslový krém a křupavý piškotový základ.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.apetitonline.cz/sites/default/files/styles/seznam_teaser/public/musaka13-815.jpg.webp",
+    "article_published_at": "2026-12-08T09:30:04.000Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/sport/fotbal/sk-slavia-praha-fotbal-liga-mistru-fc-bayern-mnichov-liga-mistru-uefa_2612081030_ssi",
+    "status": "accepted",
+    "title": "Změny v sestavě Slavie na Bayern? ‚Myslím, že jsme šokovali už dost během podzimu,‘ smál se Trpišovský",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-08T11:42:56.937Z",
+    "score": 40,
+    "summary": "Fotbalová Slavia nastoupí v Lize mistrů proti Bayernu Mnichov a trenér Trpišovský na předzápasové otázky o změnách v sestavě reagoval s humorem.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/uploader/profimedia-115843640_261208-094631_ssi.jpg?itok=OY4iYuds",
+    "article_published_at": "2026-12-08T09:30:00.000Z"
+  },
+  {
+    "url": "https://www.genbeta.com/nuevo/pequenas-salas-madrid-se-suman-a-quejas-vecinales-chorreo-macroeventos-baja-facturacion",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:43:17.960Z"
+  },
+  {
+    "url": "https://www.xataka.com/telecomunicaciones/movistar-vodafone-orange-suben-precios-2027-este-mes-crucial-para-no-pagar-enero",
+    "status": "accepted",
+    "title": "Movistar, Vodafone y Orange suben precios en 2027: este mes es crucial para no pagar más en enero",
+    "source_name": "Xataka",
+    "language": "es",
+    "section": "ai",
+    "first_seen_at": "2026-12-08T11:43:17.960Z",
+    "score": 40,
+    "summary": "Movistar, Vodafone y Orange avisan a sus clientes de que subirán las tarifas en enero, como cada año. La subida media será menor que el IPC. Este mes es importante si quieres evitar pagar más en enero.",
+    "summary_cs": "Movistar, Vodafone a Orange upozorňují zákazníky, že v lednu zvednou tarify, jako každý rok. Průměrné zvýšení bude nižší než IPC. Tento měsíc je důležitý, pokud nechcete v lednu platit víc.",
+    "b1_level": "B2",
+    "simplified": true,
+    "image_url": "",
+    "article_published_at": "2026-12-08T11:30:24.000Z"
+  },
+  {
+    "url": "https://www.xataka.com/seleccion/partido-barcelona-manchester-city-excusa-para-probar-movistar-plus-no-tiene-permanencia-puedes-ver-partidazo",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:43:17.960Z"
+  },
+  {
+    "url": "https://www.20minutos.es/internacional/servicio-climatico-ue-confirma-abrupto-cierre-antartida-tercer-mayor-agujero-observado-capa-ozono_7070750_0.html",
+    "status": "accepted",
+    "title": "Confirman el \"abrupto\" cierre en la Antártida del tercer mayor agujero en la capa de ozono",
+    "source_name": "20minutos",
+    "language": "es",
+    "section": "novinky",
+    "first_seen_at": "2026-12-08T11:43:17.960Z",
+    "score": 60,
+    "summary": "Se confirmó el cierre rápido del tercer mayor agujero de la capa de ozono en la Antártida. El agujero alcanzó su mayor tamaño en septiembre de 2026. El cierre se confirmó el 5 de diciembre.",
+    "summary_cs": "Potvrdilo se rychlé uzavření třetí největší díry v ozonové vrstvě nad Antarktidou. Díra dosáhla svého největšího rozsahu v září 2026. Uzavření bylo potvrzeno 5. prosince.",
+    "b1_level": "B2",
+    "simplified": true,
+    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/08/6b17e21eef5c52-59442731.png",
+    "article_published_at": "2026-12-08T11:00:54.000Z"
+  },
+  {
+    "url": "https://www.directoalpaladar.com/recetas-de-legumbres/chana-dal-guiso-indio-garbanzos-partidos-especias",
+    "status": "accepted",
+    "title": "Chana dal, el guiso indio de garbanzos partidos con especias",
+    "source_name": "Directo al Paladar",
+    "language": "es",
+    "section": "vareni",
+    "first_seen_at": "2026-12-08T11:43:17.960Z",
+    "score": 70,
+    "summary": "La chana dal es un plato indio de cuchara hecho con garbanzos partidos y un sofrito de cebolla, tomate, ajo y jengibre. Se parece a unas lentejas guisadas, pero lleva comino, cúrcuma y cilantro en lugar de pimentón y chorizo. Es fácil confundirla con otros platos de nombre parecido. En India, dal es la legumbre seca partida y también el guiso que se hace con ella.",
+    "summary_cs": "Chana dal je indické dušené jídlo z rozpůlené cizrny s osmahnutou cibulí, rajčaty, česnekem a zázvorem. Připomíná dušené čočky, ale místo papriky a chorizo obsahuje kmín, kurkumu a koriandr. Lze ji snadno zaměnit za jiná jídla s podobným názvem. V Indii je dal rozpůlená sušená luštěnina, ale také pokrm, který se z ní vaří.",
+    "b1_level": "B1",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-08T11:00:22.000Z"
+  },
+  {
+    "url": "https://www.xataka.com/opinion/espana-unico-pais-europa-que-ha-acertado-coche-chino",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:43:17.960Z"
+  },
+  {
+    "url": "https://www.20minutos.es/salud/psicologia/ester-barranco-psicologa-que-tengas-pareja-te-guste-alguien-es-normal_7029893_0.html",
+    "status": "accepted",
+    "title": "Una psicóloga responde: ¿Es normal que tengas pareja y te guste alguien más?",
+    "source_name": "20minutos",
+    "language": "es",
+    "section": "novinky",
+    "first_seen_at": "2026-12-08T11:43:17.960Z",
+    "score": 55,
+    "summary": "Una psicóloga explica que sentir atracción por otra persona no equivale a ser infiel. Según la experta, tampoco implica automáticamente el deseo de dejar la relación. Es una respuesta útil para quien se pregunta si es normal sentirla.",
+    "summary_cs": "Psycholožka vysvětluje, že přitažlivost k jinému člověku neznamená nevěru. Podle odbornice automaticky také neznamená touhu opustit vztah. Je to užitečná odpověď pro ty, kdo si kladou otázku, zda je takový pocit normální.",
+    "b1_level": "B1",
+    "simplified": false,
+    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/08/28/6a91543f195833-92795424.jpeg",
+    "article_published_at": "2026-12-08T11:00:00.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/mujer/estar-bien/sara-ayuso-nutricionista-piel-no-puede-renovarse-correctamente-si-no-consumes-suficiente-proteina_7059950_0.html",
+    "status": "accepted",
+    "title": "Sara Ayuso, nutricionista: \"La piel no puede renovarse correctamente sin suficiente proteína\"",
+    "source_name": "20minutos",
+    "language": "es",
+    "section": "novinky",
+    "first_seen_at": "2026-12-08T11:43:30.648Z",
+    "score": 62,
+    "summary": "La nutricionista Sara Ayuso explica que la piel no puede renovarse correctamente sin suficiente proteína. Según el texto, cuando la alimentación no cubre las necesidades nutricionales básicas, algunos cambios en el aspecto de la piel pueden ser una señal de alerta.",
+    "summary_cs": "Nutriční specialistka Sara Ayuso vysvětluje, že pokožka se bez dostatku bílkovin nemůže správně obnovovat. Podle článku mohou být určité změny vzhledu pokožky varovným signálem, pokud strava nepokrývá základní nutriční potřeby.",
+    "b1_level": "B1",
+    "simplified": false,
+    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/11/6af4c48eada5d9-20048880.jpeg",
+    "article_published_at": "2026-12-08T11:00:00.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/viajes/destinos/pueblo-preferido-quevedo-esta-ciudad-real-un-refugio-perfecto-para-inspirarse_7054577_0.html",
+    "status": "accepted",
+    "title": "El pueblo preferido de Quevedo está en Ciudad Real: un refugio perfecto para inspirarse",
+    "source_name": "20minutos",
+    "language": "es",
+    "section": "novinky",
+    "first_seen_at": "2026-12-08T11:43:30.648Z",
+    "score": 70,
+    "summary": "El pueblo manchego de Ciudad Real que fue el preferido del escritor Quevedo es hoy un lugar de inspiración. La casa que fue suya es uno de los grandes reclamos de este pequeño pueblo, muy ligado a su vida y su obra.",
+    "summary_cs": "Mančegská obec Ciudad Real, která byla oblíbeným místem spisovatele Queveda, je dnes místem inspirace. Dům, ve kterém žil, patří k hlavním lákadlům této malé obce, jež je úzce spjata s jeho životem a dílem.",
+    "b1_level": "B1",
+    "simplified": false,
+    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/10/28/6ae210c3ae3e87-37364614.jpeg",
+    "article_published_at": "2026-12-08T11:00:00.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/motor/actualidad/dgt-no-renuncia-vigilancia-aerea-volara-mas-drones-para-sustituir-helicopteros-pegasus_7068844_0.html",
+    "status": "accepted",
+    "title": "La DGT no renuncia a la vigilancia aérea: más drones para sustituir a los Pegasus",
+    "source_name": "20minutos",
+    "language": "es",
+    "section": "novinky",
+    "first_seen_at": "2026-12-08T11:43:30.648Z",
+    "score": 40,
+    "summary": "La DGT mantendrá su vigilancia aérea y aumentará su flota de drones para sustituir a las 11 aeronaves Pegasus. Las Pegasus han sido aparcadas de forma indefinida por los problemas económicos de la empresa adjudicataria. Los drones servirán para detectar infracciones en la carretera desde el cielo.",
+    "summary_cs": "DGT nevzdává letecký dohled: aby nahradila letouny Pegasus, zvýší počet dronů. Jedenáct letounů Pegasus bylo kvůli finančním problémům firmy, které byla zakázka přidělena, odstaveno na dobu neurčitou. Drony mají z nebe odhalovat dopravní přestupky na silnicích.",
+    "b1_level": "B1",
+    "simplified": false,
+    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2023/11/27/como-funcionan-los-drones-de-la-dgt.png",
+    "article_published_at": "2026-12-08T11:00:00.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/ofertas-descuentos/esta-funda-para-tu-portatil-se-convierte-todo-que-necesitas-para-ponerte-funcionar-cualquier-parte_7070342_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:43:30.648Z"
+  },
+  {
+    "url": "https://www.traveler.es/galerias/mejores-peliculas-de-navidad",
+    "status": "accepted",
+    "title": "42 películas de Navidad para ponerse nostálgico",
+    "source_name": "Traveler.es",
+    "language": "es",
+    "section": "cestovani",
+    "first_seen_at": "2026-12-08T11:43:30.648Z",
+    "score": 55,
+    "summary": "El artículo presenta una lista de 42 películas navideñas para recordar con nostalgia las fiestas. Está dirigido a quienes ya han cruzado los 30 o alcanzado los 40 años. Según el texto, la lista pretende tocar el corazón navideño de los lectores.",
+    "summary_cs": "Článek přináší seznam 42 vánočních filmů, které vyvolají nostalgii. Je určen lidem, kteří už překročili třicítku nebo dosáhli čtyřicítky. Podle textu má seznam pohnout vánočním srdcem čtenářů.",
+    "b1_level": "B1",
+    "simplified": false,
+    "image_url": "https://media.traveler.es/photos/6b0ffe5c02209ec197095ef3/master/pass/navidad.jpg",
+    "article_published_at": "2026-12-08T11:00:00.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/deportes/futbol/florentino-perez-operado-una-rotura-tendon-aquiles_7070753_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:43:30.648Z"
+  },
+  {
+    "url": "https://www.xataka.com/seleccion/black-friday-estuvo-barata-esta-tablet-resolucion-2-8k-tratamiento-antirreflejos-teclado-lapiz",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:43:30.648Z"
+  },
+  {
+    "url": "https://www.20minutos.es/nacional/feijoo-busca-perfiles-tecnicos-con-experiencia-gestion-para-su-gobierno-los-que-no-pedira-carnet-afiliado-pp_7070749_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:43:40.033Z"
+  },
+  {
+    "url": "https://www.20minutos.es/salud/parte-las-fresas-que-siempre-tiramos-que-podria-ayudar-combatir-parkinson_7070747_0.html",
+    "status": "accepted",
+    "title": "La parte de las fresas que tiramos y que podría ayudar contra el párkinson",
+    "source_name": "20minutos",
+    "language": "es",
+    "section": "novinky",
+    "first_seen_at": "2026-12-08T11:43:40.033Z",
+    "score": 82,
+    "summary": "Un equipo de investigadores ha descubierto que el extracto de las hojas de las fresas podría ayudar a proteger las neuronas. Según el artículo, este extracto podría reducir el daño asociado al párkinson. Se trata de una parte de la fruta que normalmente se tira.",
+    "summary_cs": "Tým výzkumníků zjistil, že extrakt z listů jahod by mohl pomoci chránit neurony. Podle článku by mohl také snížit poškození spojené s Parkinsonovou nemocí. Jde o část plodiny, která se obvykle vyhazuje.",
+    "b1_level": "B1",
+    "simplified": false,
+    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/06/23/6a3a6a644b0d96-89606284.jpeg",
+    "article_published_at": "2026-12-08T10:40:50.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/gente/otra-relacion-polemica-quique-sanchez-flores-con-una-estrella-television-portuguesa-que-su-familia-no-acepto_7070626_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:43:40.033Z"
+  },
+  {
+    "url": "https://www.20minutos.es/television/rodrigo-vazquez-se-pone-frente-atrapame-si-puedes-ante-convalecencia-frank-blanco-esta-bien-volvera-pronto_7070745_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:43:40.033Z"
+  },
+  {
+    "url": "https://www.20minutos.es/cataluna/illa-reivindica-onu-catalan-erige-catalunya-como-faro-democracia_7070746_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:43:40.033Z"
+  },
+  {
+    "url": "https://www.20minutos.es/cataluna/caso-cachou-oso-envenenado-catalunya-que-llega-antes-television-que-los-tribunales_7070600_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:43:40.033Z"
+  },
+  {
+    "url": "https://www.xataka.com/legislacion-y-derechos/francia-ha-decidido-pasar-windows-a-linux-cuanto-ahorraria-espana-abrazara-software-libre-administracion",
+    "status": "accepted",
+    "title": "Francia ha decidido pasar de Windows a Linux: cuánto ahorraría España si abrazara el software libre en la administración",
+    "source_name": "Xataka",
+    "language": "es",
+    "section": "ai",
+    "first_seen_at": "2026-12-08T11:43:40.033Z",
+    "score": 65,
+    "summary": "El Gobierno de Francia ha decidido que la DINUM, la dirección de lo digital, dejará Windows y usará Linux. Además, cada ministerio debe presentar un plan antes del otoño para reducir su dependencia de tecnología de fuera de Europa. La DINUM tiene solo unos 250 puestos de trabajo, pero el plan es mucho más amplio. Es una decisión sobre el software libre en la administración pública.",
+    "summary_cs": "Francouzská vláda rozhodla, že DINUM, ústřední úřad pro digitální oblast, přestane používat Windows a přejde na Linux. Všechna ministerstva mají před podzimem předložit plán na snížení závislosti na technologiích mimo Evropu. DINUM má jen asi 250 pracovních míst, ale plán jde mnohem dál.",
+    "b1_level": "B2",
+    "simplified": true,
+    "image_url": "",
+    "article_published_at": "2026-12-08T10:30:19.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/trade-republic-cuenta-conjunta-2-53-tae-sin-limite-saldo_7070737_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:43:55.372Z"
+  },
+  {
+    "url": "https://www.20minutos.es/television/bronca-entre-alba-carrillo-gema-fernandez-mis-hijos-diran-ostras-ahora-resulta-que-mi-madre-es-franquista_7070742_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:43:55.372Z"
+  },
+  {
+    "url": "https://www.xataka.com/seleccion/nintendo-switch-2-a-precio-outlet-asi-puedes-conseguir-consola-350-euros",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:43:55.372Z"
+  },
+  {
+    "url": "https://www.directoalpaladar.com/navidad/plato-tipico-galicia-navidad-que-no-se-come-resto-espana-receton-tradicional-a-reivindicar-1",
+    "status": "accepted",
+    "title": "El plato típico de Galicia en Navidad que no se come en el resto de España es un recetón tradicional a reivindicar",
+    "source_name": "Directo al Paladar",
+    "language": "es",
+    "section": "vareni",
+    "first_seen_at": "2026-12-08T11:43:55.372Z",
+    "score": 65,
+    "summary": "El autor defiende que cada persona prepare el menú de Navidad que quiera, pero tiene debilidad por las tradiciones culinarias locales. Considera que abandonar las recetas de toda la vida nos hace perder un poco de nuestra identidad cultural. Según el texto, en Galicia hay un plato navideño típico que no se come en el resto de España y que merece reivindicarse. Además, asegura que algunos platos típicos son verdaderos manjares.",
+    "summary_cs": "Autor hájí právo každého připravit si vánoční menu podle svého, ale má slabost pro místní kulinářské tradice. Myslí si, že opouštění receptů „odjakživa“ nám trochu ubírá kulturní identitu. Podle textu existuje galicijský vánoční pokrm, který se v zbytku Španělska nejí, a stojí za to ho obhájit. Některá tradiční jídla jsou podle něj skutečné pochoutky.",
+    "b1_level": "B1",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-08T10:00:24.000Z"
+  },
+  {
+    "url": "https://www.xataka.com/robotica-e-ia/modelos-ia-buenos-que-ahora-hay-otro-detalle-que-importa-que-potencia-coste-tarea",
+    "status": "accepted",
+    "title": "Los modelos de IA son ya tan buenos que ahora hay otro detalle que importa más que la potencia: el coste por tarea",
+    "source_name": "Xataka",
+    "language": "es",
+    "section": "ai",
+    "first_seen_at": "2026-12-08T11:43:55.372Z",
+    "score": 55,
+    "summary": "En septiembre, Anthropic lanzó Claude Opus 5.5 a 4 dólares por millón de tokens de entrada, un 20 % menos que Opus 5. Ese mismo día, OpenAI sacó GPT-6 Sol y Luna a la mitad de precio o menos. En noviembre, los modelos principales Claude Fable 5.2 y GPT-6.2 Astra costaban lo mismo, unos 8 dólares de entrada. Por eso, el coste por tarea se vuelve más importante que la potencia.",
+    "summary_cs": "V září vydala společnost Anthropic model Claude Opus 5.5 za 4 dolary za milion vstupních tokenů, tedy o 20 % méně než Opus 5. Ten samý den OpenAI uvedla GPT-6 Sol a Luna za poloviční nebo nižší cenu než jejich předchůdci. V listopadu stály hlavní modely Claude Fable 5.2 a GPT-6.2 Astra stejně, přibližně 8 dolarů za vstup. Článek tvrdí, že nyní je důležitější cena za úkol než výkon.",
+    "b1_level": "C1",
+    "simplified": true,
+    "image_url": "",
+    "article_published_at": "2026-12-08T10:00:23.000Z"
+  },
+  {
+    "url": "https://www.genbeta.com/actualidad/comunidad-quiere-poner-ascensor-como-no-escalera-plantea-ocupar-parte-patio-vecino-justicia-avala",
+    "status": "accepted",
+    "title": "Una comunidad quiere poner un ascensor y, como no cabe en la escalera, plantea ocupar parte del patio de un vecino: la justicia lo avala",
+    "source_name": "Genbeta",
+    "language": "es",
+    "section": "ai",
+    "first_seen_at": "2026-12-08T11:43:55.372Z",
+    "score": 45,
+    "summary": "Una comunidad de vecinos de Madrid quiere instalar un ascensor, pero no cabe en la escalera. Por eso acordó ocupar parte de los patios de dos viviendas de la planta baja. Uno de los vecinos perdería 1,53 metros cuadrados de patio. Al principio, un juzgado anuló el acuerdo, pero, como indica el titular, la justicia acabó avalándolo.",
+    "summary_cs": "Společenství vlastníků v Madridu chce nainstalovat výtah, ale nevejde se do schodiště. Proto se dohodlo na zabrání části dvorů dvou bytů v přízemí. Jeden ze sousedů by ztratil 1,53 metru čtverečního dvora. Soud dohodu zpočátku zrušil, ale podle titulku ji nakonec soud schválil.",
+    "b1_level": "B2",
+    "simplified": true,
+    "image_url": "",
+    "article_published_at": "2026-12-08T10:00:23.000Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-dip-big-afterglow-reveals-giant.html",
+    "status": "accepted",
+    "title": "A dip in the Big Bang's afterglow reveals a giant pool of hot gas around a distant quasar pair",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T11:44:06.687Z",
+    "score": 70,
+    "summary": "Supermassive black holes can heat or expel the gas around them, which shapes how their host galaxies grow. A new study may shed light on this by measuring the effect around a distant quasar pair, where a dip in the Big Bang's afterglow reveals a giant pool of hot gas.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/astronomers-detect-gia.jpg",
+    "article_published_at": "2026-12-08T11:40:01.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cmvg2n81lqpzo?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:44:06.687Z"
+  },
+  {
+    "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:44:06.687Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/ckregpzn3572o?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:44:06.687Z"
+  },
+  {
+    "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
+    "status": "accepted",
+    "title": "FTSE 100 hits new all-time high; AI demand drives China trade surplus to record – business live",
+    "source_name": "The Guardian World",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-08T11:44:06.687Z",
+    "score": 40,
+    "summary": "The FTSE 100 hit a new all-time high this morning, and the pan-European Stoxx 600 rose 0.45%. China's trade surplus reached a record, driven by AI demand.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://i.guim.co.uk/img/media/d94b469c1981cebf947e7879da7b35be43372d0b/0_0_4873_3899/master/4873.jpg?width=140&quality=85&auto=format&fit=max&s=b44a4fd6525d6b8dbe3db3b4ba89b527",
+    "article_published_at": "2026-12-08T11:30:02.000Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-drug-combination-immune-evasion-aggressive.html",
+    "status": "accepted",
+    "title": "Drug combination may overcome immune evasion in aggressive leukemia",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T11:44:06.687Z",
+    "score": 75,
+    "summary": "A team led by Van Andel Institute scientists found how a rare, high-risk type of leukemia evades recognition by the immune system. They also identified a drug combination that counters this defense.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2022/acute-myeloid-leukemia.jpg",
+    "article_published_at": "2026-12-08T11:20:01.000Z"
+  },
+  {
+    "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:44:06.687Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/c9vg2zl8l1kko?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:44:06.687Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:44:06.687Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cq4gnd4p5vnzo?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:44:06.687Z"
+  },
+  {
+    "url": "https://www.theguardian.com/business/2026/dec/08/americans-congress-poll-quality-of-life",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:44:06.687Z"
+  },
+  {
+    "url": "https://www.theguardian.com/us-news/2026/dec/08/supreme-court-arizona-laws-voter-purges",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:44:06.687Z"
+  },
+  {
+    "url": "https://www.theguardian.com/environment/2026/dec/08/el-nino-brings-warm-weather-us-east-coast",
+    "status": "accepted",
+    "title": "Baby, it’s warm outside: El Niño brings weird weather to the US east coast",
+    "source_name": "The Guardian World",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-08T11:44:06.687Z",
+    "score": 45,
+    "summary": "Residents on the US east coast have been enjoying unseasonably warm, sunny weather in December, with people sitting outside in T-shirts. Experts say El Niño patterns and the climate crisis are fuelling this unexpectedly strong weather, though a white Christmas is unlikely.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://i.guim.co.uk/img/media/7131b2660a774ebf75217909c61360258662335f/1286_1770_2783_2226/master/2783.jpg?width=140&quality=85&auto=format&fit=max&s=8f6079a7ebfdcc9d6c36d87dc104611c",
+    "article_published_at": "2026-12-08T11:00:46.000Z"
+  },
+  {
+    "url": "https://www.theguardian.com/commentisfree/2026/dec/08/baaja-permitting-bill-democrats-betrayal",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:44:06.687Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-dozen-ecuadorians-deadly-el-nio.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:44:06.687Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-combination-pollution-responsible-thousands-deaths.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:44:06.687Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:44:06.687Z"
+  },
+  {
+    "url": "https://www.bonappetit.com/recipe/sheet-pan-sausage-greens-croutons",
+    "status": "accepted",
+    "title": "Sheet-Pan Sausage, Greens, and Croutons",
+    "source_name": "Bon Appétit",
+    "language": "en",
+    "section": "vareni",
+    "first_seen_at": "2026-12-08T11:44:06.687Z",
+    "score": 55,
+    "summary": "This sheet-pan recipe combines sausage, greens and croutons. The snippet suggests it will appeal to fans of Italian wedding soup.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://assets.bonappetit.com/photos/6aee2d85097fb3d5407d6681/master/pass/sheet-pan-sausage-croutons-greens_RECIPE_V1_110426_5534_VOG_final.jpg",
+    "article_published_at": "2026-12-08T11:00:00.000Z"
+  },
+  {
+    "url": "https://sallysbakingaddiction.com/gingerbread-smores-cookies/",
+    "status": "accepted",
+    "title": "Gingerbread S’mores Cookies",
+    "source_name": "Sally's Baking Addiction",
+    "language": "en",
+    "section": "vareni",
+    "first_seen_at": "2026-12-08T11:44:06.687Z",
+    "score": 60,
+    "summary": "These gingerbread s'mores cookies combine classic s'mores flavours with warm spices and a chewy molasses-style texture. They use graham cracker crumbs in the dough and are topped with homemade marshmallow meringue and melted chocolate.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-08T11:00:00.000Z"
+  },
+  {
+    "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:44:06.687Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-quarantine-indian-state-nipah-outbreak.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:44:16.570Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-central-tokyo-annual-rainfall.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:44:16.570Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cq36grz0z189o?at_medium=RSS&at_campaign=rss",
+    "status": "accepted",
+    "title": "'I felt like a rotten potato' - Crowley on injury",
+    "source_name": "BBC News",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-08T11:44:16.570Z",
+    "score": 45,
+    "summary": "Ireland and Munster fly-half Jack Crowley says there is no concrete timeline for his return to action. He describes feeling like a \"rotten potato\" while recovering from an unusual injury over the summer.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f50/live/d34fa470-f255-11f1-a7b6-7f8dac36caa4.jpg",
+    "article_published_at": "2026-12-08T10:37:54.000Z"
+  },
+  {
+    "url": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:44:16.570Z"
+  },
+  {
+    "url": "https://www.timeout.com/london/news/banksy-michael-caine-artwork-central-london-december-2026-120826",
+    "status": "accepted",
+    "title": "Banksy has revealed a new Michael Caine artwork in central London – location and meaning",
+    "source_name": "Time Out London",
+    "language": "en",
+    "section": "cestovani",
+    "first_seen_at": "2026-12-08T11:44:16.570Z",
+    "score": 70,
+    "summary": "Banksy has revealed a new artwork paying tribute to Michael Caine, a simple but 'genius' mural in Whitehall, central London.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-08T10:11:37.000Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-state-health-measles-deaths-disease.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:44:16.570Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-greenhouse-gases-dangerous-humid-india.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:44:16.570Z"
+  },
+  {
+    "url": "https://www.cntraveler.com/gallery/best-places-for-new-years-eve",
+    "status": "accepted",
+    "title": "21 Magical Places to Ring in the New Year and Start 2027 Off Right",
+    "source_name": "Condé Nast Traveler",
+    "language": "en",
+    "section": "cestovani",
+    "first_seen_at": "2026-12-08T11:44:16.570Z",
+    "score": 60,
+    "summary": "The article presents 21 magical places to ring in the New Year and start 2027, from up-all-night party scenes to serene escapes.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://media.cntraveler.com/photos/6b17135ad2cc27fd5ee0949b/master/pass/GettyImages-508707039.jpg",
+    "article_published_at": "2026-12-08T10:00:00.000Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-nasa-unveiling-roman-space-telescope.html",
+    "status": "accepted",
+    "title": "NASA is unveiling its Roman Space Telescope's first images soon—before that, they must be taken, processed and chosen",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T11:44:16.570Z",
+    "score": 70,
+    "summary": "NASA is scheduled to release the first images from its Nancy Grace Roman Space Telescope at 3:30 p.m. EST on December 7, 2026. Over a planned five-year mission, astronomers will use them to study dark matter and dark energy.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/an-illustration-of-the-2.jpg",
+    "article_published_at": "2026-12-08T09:55:32.000Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-pictures-nasa-roman-space-telescope.html",
+    "status": "accepted",
+    "title": "First pictures from NASA's Roman Space Telescope reveal the vast beauty of the universe",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T11:44:16.570Z",
+    "score": 85,
+    "summary": "NASA's newest space telescope has released its first pictures, revealing the grandeur and vastness of the universe like never before.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/nasa-roman-telescope.jpg",
+    "article_published_at": "2026-12-08T09:52:47.000Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-catalyst-hydrogen-fuel-cells-powerful.html",
+    "status": "accepted",
+    "title": "New catalyst could make hydrogen fuel cells more powerful and affordable",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T11:44:16.570Z",
+    "score": 70,
+    "summary": "Gasoline engines convert only 20% to 30% of their fuel's energy into useful power, and the rest is lost as heat. A new catalyst could make hydrogen fuel cells more powerful and affordable.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-catalyst-could-mak.jpg",
+    "article_published_at": "2026-12-08T09:47:33.000Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-dolphins-reveal-insights-loss.html",
+    "status": "accepted",
+    "title": "Two rescued dolphins reveal new insights about hearing loss",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T11:44:16.570Z",
+    "score": 75,
+    "summary": "Two dolphins rescued along the Gulf Coast helped researchers document a previously unreported link between bacterial infection and hearing loss. The findings could help veterinarians recognize this hard-to-diagnose illness in other stranded dolphins.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/two-rescued-dolphins-r.jpg",
+    "article_published_at": "2026-12-08T09:46:44.000Z"
+  },
+  {
+    "url": "https://www.theguardian.com/uk-news/2026/dec/08/girl-injured-southport-attack-george-cross-bravery",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:44:16.570Z"
+  },
+  {
+    "url": "https://www.statnews.com/2026/12/08/cancer-personalized-immunotherapy-treatment-patient-4095-clinical-trials/",
+    "status": "accepted",
+    "title": "Opinion: Ten years ago, my cancer treatment made headlines. It almost didn’t happen",
+    "source_name": "STAT News",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-08T11:44:16.570Z",
+    "score": 55,
+    "summary": "In a personal opinion piece, Celine Ryan (Patient 4095) writes that on July 1, 2015, her own 148 billion lymphocytes were returned to her as part of her cancer treatment.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_2268781716-1024x576.jpeg",
+    "article_published_at": "2026-12-08T09:30:00.000Z"
+  },
+  {
+    "url": "https://www.statnews.com/2026/12/08/genetically-modified-mosquitoes-ticks-public-health-trump-executive-order/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-08T11:44:16.570Z"
   }
 ]
