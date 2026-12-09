@@ -38325,5 +38325,1022 @@
     "simplified": false,
     "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/older-woman-walking-1.jpg",
     "article_published_at": "2026-12-09T10:16:19.000Z"
+  },
+  {
+    "url": "https://www.toprecepty.cz/recept/88170-cokoladove-precliky/",
+    "status": "accepted",
+    "title": "Čokoládové preclíky",
+    "source_name": "TopRecepty.cz",
+    "language": "cs",
+    "section": "vareni",
+    "first_seen_at": "2026-12-09T15:24:29.022Z",
+    "score": 60,
+    "summary": "Recept na 48 solených preclíků s 80 g bílé čokolády, volitelně s lyofilizovanými malinami. Plech se vykládá pečicím papírem a trouba se předehřívá na 150 °C.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-09T16:00:03.000Z"
+  },
+  {
+    "url": "https://www.lupa.cz/aktuality/vyvojari-v-eu-budou-rucit-za-skody-zpusobene-jejich-softwarem-poskozeni-ziskaji-narok-na-nahradu-skody/",
+    "status": "accepted",
+    "title": "Vývojáři v EU budou ručit za škody způsobené jejich softwarem. Poškození získají nárok na náhradu škody",
+    "source_name": "Lupa.cz",
+    "language": "cs",
+    "section": "ai",
+    "first_seen_at": "2026-12-09T15:24:29.022Z",
+    "score": 70,
+    "summary": "Nová evropská směrnice (EU) 2024/2853 o odpovědnosti za vadné výrobky za výrobek považuje i software. Od 9. prosince 2026 se bude vztahovat na výrobky uvedené na trh nebo do provozu v EU.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://i.iinfo.cz/images/561/odskodneni-za-software.png",
+    "article_published_at": "2026-12-09T15:23:26.000Z"
+  },
+  {
+    "url": "https://www.lupa.cz/aktuality/sportovni-kanaly-ct-a-primy-patri-k-nejvetsim-trendum-roku-na-ceskem-googlu/",
+    "status": "accepted",
+    "title": "Sportovní kanály ČT a Primy patří k největším trendům roku na českém Googlu",
+    "source_name": "Lupa.cz",
+    "language": "cs",
+    "section": "ai",
+    "first_seen_at": "2026-12-09T15:24:29.022Z",
+    "score": 45,
+    "summary": "Dotaz „ČT sport živě“ obsadil na českém Googlu v žebříčku trendů za rok 2026 třetí místo, hned za olympijským hokejem a starobním důchodem.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://i.iinfo.cz/images/437/studio-ct-sport-s-experty-pri-mistrovstvi-sveta-ve-fotbale-2026.jpg",
+    "article_published_at": "2026-12-09T15:21:52.000Z"
+  },
+  {
+    "url": "https://cc.cz/konec-krabic-na-patnact-let-podnikovy-system-ma-byt-kolega-s-ai-ktery-se-uci-rika-sef-abry/",
+    "status": "accepted",
+    "title": "Konec krabic na patnáct let. Podnikový systém má být kolega s AI, který se učí, říká šéf Abry",
+    "source_name": "CzechCrunch",
+    "language": "cs",
+    "section": "ai",
+    "first_seen_at": "2026-12-09T15:24:29.022Z",
+    "score": 45,
+    "summary": "Firma Abra Software přestává prodávat licence na patnáct let a do svého podnikového systému ERP zavádí AI. Šéf Petr Havelka popisuje, jak technologická revoluce ERP mění.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-09T15:20:25.000Z"
+  },
+  {
+    "url": "https://www.lupa.cz/aktuality/cesi-ziskali-prestizni-zakazku-budou-se-podilet-na-bezpecne-kvantove-komunikaci-ve-vesmiru/",
+    "status": "accepted",
+    "title": "Češi získali prestižní zakázku. Budou se podílet na bezpečné kvantové komunikaci ve vesmíru",
+    "source_name": "Lupa.cz",
+    "language": "cs",
+    "section": "ai",
+    "first_seen_at": "2026-12-09T15:24:29.022Z",
+    "score": 75,
+    "summary": "První český startup zaměřený na kvantové technologie, QuDef, získal prestižní zakázku a bude dodávat Evropské vesmírné agentuře (ESA). Půjde o technologii Quantum Security Verification Platform, jejíž vývoj vede italský Leonardo.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://i.iinfo.cz/images/260/kvantova-komunikace-esa-saga.png",
+    "article_published_at": "2026-12-09T15:19:25.000Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/vanocni-svetla-provedou-navstevniky-celou-trebici-svitici-vily-a-lesni-zvirata_2612091605_tez",
+    "status": "accepted",
+    "title": "Vánoční světla provedou návštěvníky celou Třebíčí. Svítící víly a lesní zvířata je dostanou až na Hrádek",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-09T15:24:29.022Z",
+    "score": 70,
+    "summary": "Stezka vánočních světel v Třebíči má 21 zastávek a svítí až do 6. ledna. Na světelném okruhu na Hrádku letos přibyly svítící víly, hvězdy a lesní zvířata.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/images/e4e8acc5810ac11c09e0d18ac473f447.JPG?itok=i7KGhroM",
+    "article_published_at": "2026-12-09T15:05:00.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/auto/prestavba-krizovatky-brno-jih-je-v-druhe-polovine-ridice-cekaji-dalsi-uzavirky/",
+    "status": "accepted",
+    "title": "Přestavba křižovatky Brno jih je v druhé polovině. Řidiče čekají další uzavírky",
+    "source_name": "Deník.cz",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-09T15:24:29.022Z",
+    "score": 50,
+    "summary": "Přestavba křižovatky dálnic D1 a D2 na jihu Brna vstoupila do druhé poloviny, doprava se koncem listopadu přesunula na novou polovinu D1. Práce si v prosinci a lednu vyžádají další uzavírky D2.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.denik.cz/images/api/image/1366x768/ac4/ac49481f-73c5-46ab-bb67-d09d16ce7118.jpeg",
+    "article_published_at": "2026-12-09T15:04:00.000Z"
+  },
+  {
+    "url": "https://www.lupa.cz/aktuality/cesko-odvratilo-mezinarodni-ostudu-kvantova-sit-odolna-proti-odposlechum-bude-dostavena/",
+    "status": "accepted",
+    "title": "Česko odvrátilo mezinárodní ostudu. Kvantová síť odolná proti odposlechům bude dostavěna",
+    "source_name": "Lupa.cz",
+    "language": "cs",
+    "section": "ai",
+    "first_seen_at": "2026-12-09T15:24:29.022Z",
+    "score": 55,
+    "summary": "Byly schváleny peníze na dokončení české kvantové sítě CZQCI, která byla loni v dubnu spuštěna mezi několika městy. Díky tomu se má podařit napojit ji na celoevropskou infrastrukturu EuroQCI.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://i.iinfo.cz/images/86/czqci-euroqci.png",
+    "article_published_at": "2026-12-09T15:02:05.000Z"
+  },
+  {
+    "url": "https://www.toprecepty.cz/recept/88162-pernickovy-liker/",
+    "status": "accepted",
+    "title": "Perníčkový likér",
+    "source_name": "TopRecepty.cz",
+    "language": "cs",
+    "section": "vareni",
+    "first_seen_at": "2026-12-09T15:24:29.022Z",
+    "score": 55,
+    "summary": "Recept na perníčkový likér vyžaduje 500 ml mléka, 250 až 500 ml rumu a plechovku slazeného kondenzovaného mléka Salko. Dále se přidává sáček karamelového pudinkového prášku a lžíce perníkového koření.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-09T15:00:02.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/skolstvi-a-vzdelavani/ministr-skolstvi-robert-plaga-prijimaci-testy-zakladni-skola/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:24:29.022Z"
+  },
+  {
+    "url": "https://www.denik.cz/chovatelstvi/fotosoutez-mazlicek-2026-12-4-kolo/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:24:29.022Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zivotni-styl/vareni-jidlo/vareny-brambor-jako-tajna-prisada-ve-vanocce-soutez-v-rakovniku-vyhral_2612091549_tez",
+    "status": "accepted",
+    "title": "Vařený brambor jako tajná přísada ve vánočce. Soutěž v Rakovníku vyhrál netradiční recept",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-09T15:24:29.022Z",
+    "score": 65,
+    "summary": "V Rakovníku soutěžili profesionální i amatérští pekaři o nejlepší vánočku, kterou pořádalo tamní Muzeum Tomáše Garrigua Masaryka. Vítězná vánočka obsahovala strouhané vařené brambory v těstě.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/uploader/16125142705_d6d34705_241224-122622_ako.jpg?itok=iVOqxvoW",
+    "article_published_at": "2026-12-09T14:49:00.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/florbal/ms-ve-florbale/",
+    "status": "accepted",
+    "title": "Delong uzemnil Slováky. Po zápase před nimi smeknul. Hráli dobře, poznamenal",
+    "source_name": "Deník.cz",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-09T15:24:29.022Z",
+    "score": 50,
+    "summary": "Čeští florbalisté zvládli derby se Slováky a vyhráli 3:1, před vyřazovacími boji na mistrovství světa dostanou dva dny volna. Gól Adama Delonga se ukázal jako vítězný.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.denik.cz/images/api/image/1366x768/f1e/f1e65d8c-5539-400e-9e74-a6413359e40d.jpeg",
+    "article_published_at": "2026-12-09T14:49:00.000Z"
+  },
+  {
+    "url": "https://vtm.zive.cz/clanky/zplodiny-z-elektrarny-pro-muskovo-datove-centrum-jsou-videt-i-z-vesmiru-jeho-odber-se-ma-pritom-zdvojnasobit/sc-870-a-244917/default.aspx",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:24:29.022Z"
+  },
+  {
+    "url": "https://www.denik.cz/spolecnost/petr-kolecko-o-manzelce-anete-vignerove-dokonale-ovlada-metodu-cukru-a-bice/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:24:29.022Z"
+  },
+  {
+    "url": "https://cc.cz/kez-by-je-zavedli-ve-vsech-kinech-ve-slovanskem-dome-maji-nove-specialni-sedacky-tak-jsme-je-vyzkouseli/",
+    "status": "accepted",
+    "title": "Kéž by je zavedli ve všech kinech. Ve Slovanském domě mají nové speciální sedačky, tak jsme je vyzkoušeli",
+    "source_name": "CzechCrunch",
+    "language": "cs",
+    "section": "ai",
+    "first_seen_at": "2026-12-09T15:24:29.022Z",
+    "score": 40,
+    "summary": "Multikino Cinema City Slovanský dům po rekonstrukci nabízí polohovatelné sedačky ve všech sálech, a také burgery, koktejly a lepší plátno.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-09T14:33:00.000Z"
+  },
+  {
+    "url": "https://www.apetitonline.cz/jak-na/zapomenute-venkovske-brambory-na-bouchacku-maji-krupavou-krustu-mekky-stred-pohlidejte-si",
+    "status": "accepted",
+    "title": "Zapomenuté venkovské brambory na bouchačku mají křupavou krustu a měkký střed. Pohlídejte si varný typ i teplotu",
+    "source_name": "Apetit",
+    "language": "cs",
+    "section": "vareni",
+    "first_seen_at": "2026-12-09T15:24:29.022Z",
+    "score": 60,
+    "summary": "Brambory na bouchačku mají uvnitř měkký a krémový střed a v troubě získají tenkou, zlatavou a křupavou krustu. Stačí několik základních surovin, plech a správná teplota.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.apetitonline.cz/sites/default/files/styles/seznam_teaser/public/img_8173.jpg.webp",
+    "article_published_at": "2026-12-09T14:30:03.000Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/pripravi-vsechny-sjezdovky-v-mladych-bukach-zacali-s-rozhrnovanim-hromady-snehu_2612091530_tez",
+    "status": "accepted",
+    "title": "Připraví všechny sjezdovky. V Mladých Bukách začali s rozhrnováním hromady sněhu z loňska",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-09T15:24:29.022Z",
+    "score": 75,
+    "summary": "Vlekaři v Mladých Bukách rozhrnují sníh uchovaný z loňské zimy pod izolační plachtou. Od pátku 18. prosince by měl být k dispozici celý areál, nejen hlavní sjezdovka.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/uploader/profimedia-115858397_261209-135329_med.jpg?itok=MQc948n3",
+    "article_published_at": "2026-12-09T14:30:00.000Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/cesko-ma-v-protivzdusne-obrane-co-dohanet-prohlasil-pavel-dulezite-je-podle-nej_2612091523_ako",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:24:29.022Z"
+  },
+  {
+    "url": "https://www.denik.cz/svet/v-cine-popravili-byvaleho-urednika-na-uplatcich-prijal-miliardy/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:24:29.022Z"
+  },
+  {
+    "url": "https://www.toprecepty.cz/recept/88164-lotus-linecke/",
+    "status": "accepted",
+    "title": "Lotus linecké",
+    "source_name": "TopRecepty.cz",
+    "language": "cs",
+    "section": "vareni",
+    "first_seen_at": "2026-12-09T15:24:36.908Z",
+    "score": 60,
+    "summary": "Recept na linecké cukroví z másla, sušenek Lotus, hladké mouky a moučkového cukru, s jemnou skořicí a pomazánkou Biscoff na promazání.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-09T14:00:02.000Z"
+  },
+  {
+    "url": "https://www.toprecepty.cz/recept/88155-vanocni-cokolada/",
+    "status": "accepted",
+    "title": "Vánoční čokoláda",
+    "source_name": "TopRecepty.cz",
+    "language": "cs",
+    "section": "vareni",
+    "first_seen_at": "2026-12-09T15:24:36.908Z",
+    "score": 55,
+    "summary": "Recept na vánoční čokoládu z 250 g 100% tuku, 250 g moučkového cukru a 80 g kakaa, která se připravuje rozpuštěním tuku ve vodní lázni.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-09T14:00:02.000Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-svet/nvidia-jako-nova-watergate-skandal-technologickeho-miliardare-muze-otrast-i_2612091500_ako",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:24:36.908Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/babis-ma-na-koalicni-partnery-upiri-efekt-mini-politolog-kubacek-motoriste-a-spd_2612091500_ako",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:24:36.908Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/veda-technologie/historie/1107-obeti-komunismu-tajne-pohrbenych-v-brne-odhalil-petilety-vyzkum-pripomina_2612091145_dci",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:24:36.908Z"
+  },
+  {
+    "url": "https://www.denik.cz/zdravi/petr-burda-stounman/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:24:36.908Z"
+  },
+  {
+    "url": "https://www.toprecepty.cz/recept/88163-drobenkovy-kolac-s-tvarohem-ovocem-a-vuni-perniku/",
+    "status": "accepted",
+    "title": "Drobenkový koláč s tvarohem, ovocem a vůní perníku",
+    "source_name": "TopRecepty.cz",
+    "language": "cs",
+    "section": "vareni",
+    "first_seen_at": "2026-12-09T15:24:36.908Z",
+    "score": 60,
+    "summary": "Recept na drobenkový koláč s ovesnými vločkami, mandlemi a perníkovým kořením, s náplní z tučného tvarohu.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-09T13:59:02.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/svet/indie-zoo-utekl-lidozravy-tygr/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:24:36.908Z"
+  },
+  {
+    "url": "https://prazsky.denik.cz/ostatni-fotbal/slavia-praha-bayern-mnichov-fanousci-rekord-allianz-arena-trpisovsky-nemecko/",
+    "status": "accepted",
+    "title": "Rekord. Slavia se do historie zapsala i jinak: Šok diváků a otužilci v Mnichově",
+    "source_name": "Deník.cz",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-09T15:24:36.908Z",
+    "score": 70,
+    "summary": "Slavia porazila Bayern v Mnichově a ukončila sérii bez triumfu v Lize mistrů, přičemž se do Mnichova sjelo bezprecedentní množství jejích fanoušků.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.denik.cz/images/api/image/1366x768/915/915dc565-7bea-4eab-830f-5b018be59772.jpeg",
+    "article_published_at": "2026-12-09T13:54:47.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/evropa/svycarsko-bude-mit-noveho-prezidenta-stane-se-jim-ignazio-cassis/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:24:36.908Z"
+  },
+  {
+    "url": "https://www.denik.cz/cesko/ceska-televize-zaluje-vaclava-moravce-porusil-pry-konkurencni-dolozku/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:24:36.908Z"
+  },
+  {
+    "url": "https://www.zive.cz/clanky/nejlevnejsi-rtx-5080-v-notebooku-gigabyte-gaming-a16-pro-dava-smysl-kdyz-chcete-grafickou-pamet/sc-3-a-244894/default.aspx",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:24:36.908Z"
+  },
+  {
+    "url": "https://www.denik.cz/svet/deti-zavrazdily-v-metru-v-new-yorku-kuchare-soud-vezeni/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:24:36.908Z"
+  },
+  {
+    "url": "https://www.20minutos.es/gente/nicky-hilton-se-defiende-las-criticas-por-despedir-ninera-que-le-pidio-ensalada-langosta-me-habia-robado_7071280_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:24:46.783Z"
+  },
+  {
+    "url": "https://www.20minutos.es/nacional/cgpj-estudia-si-expedienta-un-juez-que-pidio-marlaska-no-volver-judicatura_7071268_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:24:46.783Z"
+  },
+  {
+    "url": "https://www.xataka.com/seleccion/hoy-aldi-colchon-para-sofa-que-te-hace-masajes-ves-tele",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:24:46.783Z"
+  },
+  {
+    "url": "https://www.xataka.com/robotica-e-ia/como-tener-tu-dot-chatgpt-que-necesitas-todo-que-puedes-hacer-este-agente-ia",
+    "status": "accepted",
+    "title": "Cómo tener tu Dot en ChatGPT: qué necesitas y todo lo que puedes hacer con este agente de IA",
+    "source_name": "Xataka",
+    "language": "es",
+    "section": "ai",
+    "first_seen_at": "2026-12-09T15:24:46.783Z",
+    "score": 55,
+    "summary": "Los agentes de IA están haciéndose un hueco en la asistencia directa y pueden ser muy útiles por su insistencia en ejecutar tareas. Los Dots de ChatGPT son especialmente proactivos y están siempre funcionando, incluso si no se les pide algo. El artículo explica qué necesitas para tener tu Dot en ChatGPT y qué puedes hacer con este agente.",
+    "summary_cs": "AI agenti si postupně našli místo v přímé asistenci a mohou být velmi užiteční díky své vytrvalosti při plnění úkolů. Dots od ChatGPT jsou obzvlášť proaktivní a pracují neustále, i když o to nepožádáme. Článek vysvětluje, co potřebuješ, abys měl svůj Dot v ChatGPT, a co všechno s tímto agentem můžeš dělat.",
+    "b1_level": "B1",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-09T15:00:59.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/videojuegos/los-trabajadores-ubisoft-esconden-nuevo-rayman-un-critica-ia-jamas-alcanzara-mismo-nivel-alma-pasion_7071203_0.html",
+    "status": "accepted",
+    "title": "Los trabajadores de Ubisoft esconden en 'Rayman' un crítica a la IA: \"Jamás va a alcanzar el mismo nivel\"",
+    "source_name": "20minutos",
+    "language": "es",
+    "section": "novinky",
+    "first_seen_at": "2026-12-09T15:24:46.783Z",
+    "score": 60,
+    "summary": "Los trabajadores de Ubisoft habrían escondido una crítica a la IA en la narración de 'Rayman Legends: Retold'. Al introducir un código concreto con los botones, se escucha una aparente pulla a la empresa. La frase dice que la IA \"jamás va a alcanzar el mismo nivel\".",
+    "summary_cs": "Zaměstnanci Ubisoftu měli v popisném vyprávění hry 'Rayman Legends: Retold' ukrýt kritiku AI. Když se zadá konkrétní kód pomocí tlačítek, zazní zdánlivé popíchnutí společnosti. Věta říká, že AI \"nikdy nedosáhne stejné úrovně\".",
+    "b1_level": "B1",
+    "simplified": false,
+    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/09/6b1950a55d3fc0-04520343.jpeg",
+    "article_published_at": "2026-12-09T15:00:41.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/ofertas-descuentos/ahorra-cuotas-tramite-reservar-clases-maquina-pilates-completa-para-ejercitarte-casa_7070980_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:24:46.783Z"
+  },
+  {
+    "url": "https://www.20minutos.es/internacional/bruselas-propone-eliminar-las-jaulas-las-explotaciones-avicolas-ue-prohibir-sacrificio-algunas-especies_7071270_0.html",
+    "status": "accepted",
+    "title": "Bruselas propone eliminar jaulas en las explotaciones avícolas de la UE y prohibir el sacrificio de pollitos",
+    "source_name": "20minutos",
+    "language": "es",
+    "section": "novinky",
+    "first_seen_at": "2026-12-09T15:24:46.783Z",
+    "score": 70,
+    "summary": "Bruselas propone eliminar las jaulas en las granjas avícolas de la Unión Europea. También propone prohibir el sacrificio de pollitos. El nuevo marco incluirá indicadores comunes de bienestar animal basados en las condiciones y el estado de los propios animales.",
+    "summary_cs": "Brusel navrhuje zrušit klece na drůbežích farmách v Evropské unii a zakázat usmrcování kuřat. Nový rámec bude zahrnovat společné ukazatele dobrých životních podmínek zvířat, které vycházejí z podmínek a stavu samotných zvířat.",
+    "b1_level": "B2",
+    "simplified": true,
+    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2022/01/08/gripe-aviar.jpeg",
+    "article_published_at": "2026-12-09T14:52:34.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/gente/plex-anuncia-comienzo-su-carrera-musical-no-dejeis-para-luego-todo-aquello-que-quereis-hacer-ahora_7071267_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:24:58.464Z"
+  },
+  {
+    "url": "https://www.20minutos.es/theluxonomist/lujo/isabel-diaz-ayuso-apuesta-por-color-temporada-multitudinaria-presentacion-su-libro-todos-han-hablado-mi-vida-sin-conocerla-ahora-es-mi-turno_7071255_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:24:58.464Z"
+  },
+  {
+    "url": "https://www.20minutos.es/lainformacion/empresas/ford-anuncia-un-nuevo-erte-para-almussafes-que-afectara-4-200-trabajadores_7071265_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:24:58.464Z"
+  },
+  {
+    "url": "https://www.20minutos.es/madrid/cuarta-esclusa-canal-manzanares-sale-relucir-recuperaran-para-mostrar-sueno-carlos-iii-llegar-lisboa-por-rio_7071208_0.html",
+    "status": "accepted",
+    "title": "La cuarta esclusa del Canal del Manzanares sale a relucir y mostrará el plan de Carlos III de viajar a Lisboa por río",
+    "source_name": "20minutos",
+    "language": "es",
+    "section": "novinky",
+    "first_seen_at": "2026-12-09T15:24:58.464Z",
+    "score": 75,
+    "summary": "El Ayuntamiento prepara la musealización de los restos de una de las diez compuertas del antiguo Canal del Manzanares. Es un proyecto de Carlos III del siglo XVIII que quería conectar la capital con el Atlántico. El conjunto también restaurará una casa de peones y las huellas de un antiguo molino de papel.",
+    "summary_cs": "Městská rada připravuje zpřístupnění jako muzeum pro zbytky jedné z deseti stavidel starého kanálu. Jde o projekt Karla III. z 18. století, který chtěl spojit hlavní město s Atlantikem. Celek zrestauruje také domek pro dělníky a stopy po bývalém papírenském mlýnu.",
+    "b1_level": "B2",
+    "simplified": true,
+    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/09/6b195305f03042-08006321.jpeg",
+    "article_published_at": "2026-12-09T14:41:56.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/television/mediaset-relega-honesty-house-infinity-gh-vip-tendra-una-gala-semanal-mas_7071261_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:24:58.464Z"
+  },
+  {
+    "url": "https://www.20minutos.es/asturias/una-vecina-aviles-denuncia-una-agresion-grupal-porque-su-perra-molestaba-unos-ninos-una-terraza_7071251_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:24:58.464Z"
+  },
+  {
+    "url": "https://www.genbeta.com/actualidad/maruja-torres-escritora-vivo-como-fuera-soltera-que-que-soy-como-fuera-joven-que-que-no-soy-como-estuviera-alquiler-que-que-estoy",
+    "status": "accepted",
+    "title": "Maruja Torres, escritora: “Vivo como si fuera soltera, que es lo que soy. Como si fuera joven, que es lo que no soy. Y como si estuviera de alquiler, que es de lo que estoy”",
+    "source_name": "Genbeta",
+    "language": "es",
+    "section": "ai",
+    "first_seen_at": "2026-12-09T15:24:58.464Z",
+    "score": 65,
+    "summary": "Maruja Torres, escritora y periodista, ha viajado durante décadas por el mundo y ha cubierto guerras. Ahora tiene 83 años y vive en un piso de alquiler de 60 metros cuadrados en Madrid. Parece satisfecha con su forma de vivir.",
+    "summary_cs": "Maruja Torres, spisovatelka a novinářka, desítky let cestuje po světě a informovala také o válkách. Je jí 83 let a bydlí v pronajatém bytě o ploše 60 metrů čtverečních v Madridu. Zdá se, že je spokojená se svým způsobem života.",
+    "b1_level": "B2",
+    "simplified": true,
+    "image_url": "",
+    "article_published_at": "2026-12-09T14:30:58.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/internacional/ue-actualiza-las-medidas-emergencia-cinco-paises-frente-gripe-aviar_7071254_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:25:06.100Z"
+  },
+  {
+    "url": "https://www.20minutos.es/pais-vasco/alava/fiscalia-pide-28-anos-carcel-para-un-acusado-que-ofrecia-su-pareja-dormida-inconsciente-otros-hombres-para-violarla_7071214_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:25:06.100Z"
+  },
+  {
+    "url": "https://www.20minutos.es/gente/paula-echevarria-viaja-con-sus-hijos-su-novio-laponia-para-pedir-sus-deseos-papa-noel_7071241_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:25:06.100Z"
+  },
+  {
+    "url": "https://www.20minutos.es/nacional/felipe-gonzalez-acusa-psoe-sanchez-blanquear-bildu-durante-sus-legislaturas-estan-ganando-con-ayuda-los-mios_7071247_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:25:06.100Z"
+  },
+  {
+    "url": "https://www.xataka.com/seleccion/action-solucion-para-encender-apagar-luces-navidad-pequenos-electrodomesticos-9-euros",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:25:06.100Z"
+  },
+  {
+    "url": "https://www.xataka.com/robotica-e-ia/cia-crea-unidad-secreta-para-ayudar-a-anthropic-openai-google-meta-china",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:25:06.100Z"
+  },
+  {
+    "url": "https://www.directoalpaladar.com/huerto/como-construir-paso-a-paso-bancal-elevado-para-tu-huerto-urbano-usando-palets-otros-materiales-reciclados",
+    "status": "accepted",
+    "title": "Cómo construir paso a paso un bancal elevado para tu huerto urbano usando palets y otros materiales reciclados",
+    "source_name": "Directo al Paladar",
+    "language": "es",
+    "section": "vareni",
+    "first_seen_at": "2026-12-09T15:25:06.100Z",
+    "score": 78,
+    "summary": "Para empezar un huerto urbano no hace falta tener una finca, sino un poco de imaginación sostenible. El invierno, cuando la producción del huerto es menor, es la temporada ideal para diseñar el espacio. Los bancales elevados son de los favoritos de los horticultores urbanos, sobre todo si se construyen con materiales reciclados como palets.",
+    "summary_cs": "Na založení městské zahrady není potřeba pozemek, ale trochu udržitelné představivosti. Zima, kdy je úroda nejmenší, je ideální období pro navrhování zahrady. Vyvýšené záhony patří mezi oblíbené způsoby pěstování městských zahradníků, zvlášť pokud se staví z recyklovaných materiálů, jako jsou palety.",
+    "b1_level": "B1",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-09T14:00:53.000Z"
+  },
+  {
+    "url": "https://www.xataka.com/seleccion/a-precio-outlet-este-proyector-google-tv-altavoces-harman-kardon-bateria-para-ver-pelis-casa-fuera-ella",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:25:08.968Z"
+  },
+  {
+    "url": "https://www.xataka.com/magnet/espana-tenia-todo-preparado-para-presentar-submarino-que-no-tiene-nadie-todo-acuerdo-quienes-fabrican-quienes-reciben",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:25:08.968Z"
+  },
+  {
+    "url": "https://www.xataka.com/cine-y-tv/brad-pitt-ser-actor-muy-intenso-trabajamos-14-horas-al-dia-durante-meses-luego-podemos-relajarnos-poco",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:25:08.968Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-menopause-symptoms-earlier-women.html",
+    "status": "accepted",
+    "title": "Menopause symptoms could start earlier than most women think",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-09T15:25:20.878Z",
+    "score": 70,
+    "summary": "A new study explores menopause symptoms that begin in the late reproductive stage, challenging the long-held view that menstrual irregularity marks the start of the transition.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2023/tired-woman.jpg",
+    "article_published_at": "2026-12-09T15:20:22.000Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-life-thin-skin-oceans-artificial.html",
+    "status": "accepted",
+    "title": "Life in the thin skin of the oceans: An artificial sea helps reveal what happens where ocean meets air",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-09T15:25:20.878Z",
+    "score": 75,
+    "summary": "The surface microlayer where ocean meets air is only 0.05 to 1 millimeter thick, yet it is home to algae, bacteria, single-celled organisms and even animals, and it is where gases are exchanged.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/life-in-the-thin-skin.jpg",
+    "article_published_at": "2026-12-09T15:20:11.000Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-exploring-augmented-reality-young-math.html",
+    "status": "accepted",
+    "title": "Exploring augmented reality for young math learners",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-09T15:25:20.878Z",
+    "score": 65,
+    "summary": "Two middle school students in a Dallas community center lobby set out on their own to find the area of a six-sided floor tile, with no teacher asking them to.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/smu-researchers-explor.jpg",
+    "article_published_at": "2026-12-09T15:20:07.000Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-genetic-fast-babies-epilepsy.html",
+    "status": "accepted",
+    "title": "Genetic testing can provide fast answers for babies with epilepsy",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-09T15:25:20.878Z",
+    "score": 70,
+    "summary": "Rapid genetic testing identified the cause of seizures in about 45% of infants with epilepsy, according to research presented at the American Epilepsy Society annual meeting in Denver.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2025/baby-4.jpg",
+    "article_published_at": "2026-12-09T15:20:05.000Z"
+  },
+  {
+    "url": "https://www.statnews.com/2026/12/09/machine-learning-conferences-neurips-ml4h-ai-prognosis/",
+    "status": "accepted",
+    "title": "STAT+: The case for slowing down health AI, and other takeaways the Machine Learning for Health symposium",
+    "source_name": "STAT News",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-09T15:25:20.878Z",
+    "score": 45,
+    "summary": "This edition of the AI Prognosis newsletter gathers takeaways from the Machine Learning for Health symposium in Sydney, including a case for slowing down health AI.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/AIPrognosis_Wordpress_MLHC-1024x576.jpg",
+    "article_published_at": "2026-12-09T15:15:58.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:25:20.878Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/ck7v299nvee0o?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:25:20.878Z"
+  },
+  {
+    "url": "https://www.theguardian.com/us-news/2026/dec/09/suit-bribes-adelanto-california-cannabis-business",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:25:20.878Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-ultraprocessed-food-nutrition.html",
+    "status": "accepted",
+    "title": "What counts as ultraprocessed food? Even nutrition researchers agree it's not always clear",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-09T15:25:20.878Z",
+    "score": 60,
+    "summary": "Nutrition researchers note that the definition of ultraprocessed food is not always clear, as homemade french fries may not qualify while a can of zero-calorie sparkling water might.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/what-counts-as-ultrapr.jpg",
+    "article_published_at": "2026-12-09T15:00:09.000Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-links-ultraprocessed-foods-faster-aging.html",
+    "status": "accepted",
+    "title": "Study links some ultraprocessed foods to faster aging",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-09T15:25:20.878Z",
+    "score": 55,
+    "summary": "Studies link ultraprocessed foods to a range of health issues, and some types may speed up aging more than others.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/study-links-some-ultra.jpg",
+    "article_published_at": "2026-12-09T15:00:06.000Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-star-nursery-earth-astronomers-newborn.html",
+    "status": "accepted",
+    "title": "In a star nursery close to Earth, astronomers detect signs of three newborn moons",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-09T15:25:20.878Z",
+    "score": 85,
+    "summary": "Astronomers detected signs of three newborn moons in a star nursery close to Earth, a notable find since none of the nearly 6,500 confirmed planets beyond our sun has a confirmed moon.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/in-a-star-nursery-clos.jpg",
+    "article_published_at": "2026-12-09T15:00:04.000Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-dont-cell-surface-protein-contribute.html",
+    "status": "accepted",
+    "title": "'Don't eat me' signal from cell-surface protein can contribute to lung fibrosis",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-09T15:25:20.878Z",
+    "score": 65,
+    "summary": "A University of Alabama at Birmingham study suggests that excess 'don't eat me' signals can hinder breathing in idiopathic pulmonary fibrosis, and activating the AMPK protein helped clear the excess material in animal models.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/dont-eat-me-signal-fro.jpg",
+    "article_published_at": "2026-12-09T15:00:01.000Z"
+  },
+  {
+    "url": "https://www.atlasobscura.com/places/twin-champa-towers-thap-doi",
+    "status": "accepted",
+    "title": "Twin Champa Towers (Tháp Đôi) in Quy Nhon, Vietnam",
+    "source_name": "Atlas Obscura",
+    "language": "en",
+    "section": "cestovani",
+    "first_seen_at": "2026-12-09T15:25:20.878Z",
+    "score": 75,
+    "summary": "The Twin Champa Towers (Tháp Đôi) stand among modern blocks in central Quy Nhon, Vietnam, two brick sanctuaries built around the late twelfth to early thirteenth century, rising roughly 20 and 18 meters high.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-09T15:00:00.000Z"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+    "status": "accepted",
+    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+    "source_name": "MIT Technology Review AI",
+    "language": "en",
+    "section": "ai",
+    "first_seen_at": "2026-12-09T15:25:20.878Z",
+    "score": 40,
+    "summary": "A check of the AI Futures Project's April 2025 report 'AI 2027' examines whether its detailed predictions of how AI would develop are on track.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-09T14:54:05.000Z"
+  },
+  {
+    "url": "https://reasonstobecheerful.world/what-were-reading-future-without-factory-farms/",
+    "status": "accepted",
+    "title": "What We’re Reading: Can We End Factory Farming?",
+    "source_name": "Reasons to be Cheerful",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-09T15:25:20.878Z",
+    "score": 50,
+    "summary": "This weekly reading list from Reasons to Be Cheerful features a piece asking what it would take to change factory farming, given that most Americans already find its conditions unacceptable.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-09T14:50:35.000Z"
+  },
+  {
+    "url": "https://www.theguardian.com/us-news/2026/dec/09/douglas-carter-utah-murder-conviction-overturned",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:25:20.878Z"
+  },
+  {
+    "url": "https://www.theguardian.com/media/2026/dec/09/bbc-future-funding-licence-andy-burnham",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:25:20.878Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-reveals-medical-vr-investment-billion.html",
+    "status": "accepted",
+    "title": "New study reveals why a medical VR investment of about $1 billion struggled to scale",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-09T15:25:20.878Z",
+    "score": 50,
+    "summary": "A JMIR study examines why Penumbra Inc.'s REAL System, a medical VR investment of about $1 billion, was closed in 2024 without reaching mainstream adoption.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-study-in-jmir-xr-a.jpg",
+    "article_published_at": "2026-12-09T14:40:01.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cmx201pdjvevo?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:25:20.878Z"
+  },
+  {
+    "url": "https://www.theguardian.com/uk-news/2026/dec/09/datacentre-in-east-london-will-be-financed-using-crypto-firm-linked-to-donald-trump",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:25:20.878Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cxnv4ppp0z8lo?at_medium=RSS&at_campaign=rss",
+    "status": "accepted",
+    "title": "Boulder blown up above Rest and Be Thankful road",
+    "source_name": "BBC News",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-09T15:25:33.637Z",
+    "score": 55,
+    "summary": "Bear Scotland carried out a controlled blast to remove a boulder left in a \"perilous position\" after landslides above the Rest and Be Thankful road.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c8be/live/cdb7ec10-f3e1-11f1-8195-9b194497d3ab.jpg",
+    "article_published_at": "2026-12-09T14:31:41.000Z"
+  },
+  {
+    "url": "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:25:33.637Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-definition-ultraprocessed-foods-expert.html",
+    "status": "accepted",
+    "title": "What does the new definition of ultraprocessed foods mean? An expert explains",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-09T15:25:33.637Z",
+    "score": 65,
+    "summary": "The US federal government released a draft research definition of ultraprocessed foods, addressing the lack of an agreed-upon definition. Ultraprocessed foods have been linked to health problems including heart disease and type 2 diabetes.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2018/1-breakfastcer.jpg",
+    "article_published_at": "2026-12-09T14:30:01.000Z"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:25:33.637Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:25:33.637Z"
+  },
+  {
+    "url": "https://www.budgetbytes.com/homemade-pasta/",
+    "status": "accepted",
+    "title": "Homemade Pasta",
+    "source_name": "Budget Bytes",
+    "language": "en",
+    "section": "vareni",
+    "first_seen_at": "2026-12-09T15:25:33.637Z",
+    "score": 70,
+    "summary": "This easy homemade pasta recipe uses just 4 simple ingredients to make silky, tender fresh egg pasta. No mixer or pasta machine is needed.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.budgetbytes.com/wp-content/uploads/2026/12/Homemade-Pasta-Overhead.jpg",
+    "article_published_at": "2026-12-09T14:30:00.000Z"
+  },
+  {
+    "url": "https://www.statnews.com/pharmalot/2026/12/09/pbm-law-in-tennessee-swedish-pushback-against-trump-policy/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:25:33.637Z"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:25:33.637Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cj20q2y6qze5o?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:25:33.637Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/c3x291kjrwqpo?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:25:33.637Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-arab-gulf-university-students-symptoms.html",
+    "status": "accepted",
+    "title": "Nearly half of Arab Gulf university students report symptoms of depression, anxiety or stress",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-09T15:25:33.637Z",
+    "score": 45,
+    "summary": "New research finds that mental health challenges are widespread among university students across the Gulf Cooperation Council region, with nearly half reporting symptoms of depression, anxiety or stress.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/nearly-half-of-arab-gu-3.jpg",
+    "article_published_at": "2026-12-09T14:10:01.000Z"
+  },
+  {
+    "url": "https://www.timeout.com/london/news/city-of-london-2040-skyline-plan-120926",
+    "status": "accepted",
+    "title": "What the City of London’s skyline is set to look like in 2040",
+    "source_name": "Time Out London",
+    "language": "en",
+    "section": "cestovani",
+    "first_seen_at": "2026-12-09T15:25:33.637Z",
+    "score": 60,
+    "summary": "Several large skyscrapers are planned in the Square Mile over the next few years. City Plan 2040 aims to add more than 1.2 million square metres of office space.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-09T14:08:25.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:25:33.637Z"
+  },
+  {
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027",
+    "status": "accepted",
+    "title": "My Brilliant Career and Tenzing lead 2027 Aacta award nominations",
+    "source_name": "The Guardian World",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-09T15:25:33.637Z",
+    "score": 50,
+    "summary": "Netflix's miniseries adaptation of Miles Franklin's My Brilliant Career received 16 nominations at the 2027 Aacta awards, the most of any production.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://i.guim.co.uk/img/media/7c98790a315852b490961b307e4dc98137037362/453_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=91f80a8e22ed7dfd07517b952e553e80",
+    "article_published_at": "2026-12-09T14:01:40.000Z"
+  },
+  {
+    "url": "https://www.theguardian.com/uk-news/2026/dec/09/john-healey-pledges-cut-cost-multibillion-houses-of-parliament-repairs",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:25:33.637Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:25:33.637Z"
+  },
+  {
+    "url": "https://www.cntraveler.com/story/my-favorite-airbnb-the-charming-coastal-cottage-in-jamestown-rhode-island-where-i-got-engaged",
+    "status": "accepted",
+    "title": "My Favorite Airbnb: The Charming Coastal Cottage in Jamestown, Rhode Island, Where I Got Engaged",
+    "source_name": "Condé Nast Traveler",
+    "language": "en",
+    "section": "cestovani",
+    "first_seen_at": "2026-12-09T15:25:33.637Z",
+    "score": 50,
+    "summary": "A coastal cottage in Jamestown, Rhode Island, features a sun-drenched living space and a tranquil backyard, the setting where the writer got engaged.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://media.cntraveler.com/photos/6b186324273884831aea7fc0/master/pass/airbnb.jpg",
+    "article_published_at": "2026-12-09T14:00:00.000Z"
+  },
+  {
+    "url": "https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal",
+    "status": "accepted",
+    "title": "Italy strikes deal with Nasa to build first home for humans on the moon",
+    "source_name": "The Guardian World",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-09T15:25:33.637Z",
+    "score": 75,
+    "summary": "Italy and Nasa have agreed to develop a pressurised habitat on the lunar surface, which Italian Prime Minister Giorgia Meloni called a \"significant achievement\". The deal is described as the first big step toward a first home for humans on the moon.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://i.guim.co.uk/img/media/37965adb53ea81fd6bca74da8d3a3d7b3ecf72ec/82_0_1640_1312/master/1640.jpg?width=140&quality=85&auto=format&fit=max&s=938a0965d1d160885fbddd40f815245b",
+    "article_published_at": "2026-12-09T13:56:16.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/c6n90pp09jx0o?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:25:33.637Z"
+  },
+  {
+    "url": "https://www.theguardian.com/us-news/2026/dec/09/ohio-mother-shoots-dead-two-girls",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:25:33.637Z"
+  },
+  {
+    "url": "https://www.theguardian.com/business/2026/dec/09/uk-takeover-firm-melrose-receives-buyout-bid",
+    "status": "rejected",
+    "first_seen_at": "2026-12-09T15:25:37.256Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-local-brain-environments-sex-differences.html",
+    "status": "accepted",
+    "title": "Local brain environments, sex differences dictate where lasting damage takes hold during multiple sclerosis",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-09T15:25:37.256Z",
+    "score": 72,
+    "summary": "About 1 million people in the U.S. live with multiple sclerosis, a chronic immune-mediated disease affecting the brain and spinal cord. Loss of myelin, the protective insulation around nerve fibers, is a hallmark of the disease but not its only form of damage.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/local-brain-environmen-1.jpg",
+    "article_published_at": "2026-12-09T13:50:05.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss",
+    "status": "accepted",
+    "title": "Watch: Why rare twin tropical cyclones are spinning in opposite directions in the Indian Ocean",
+    "source_name": "BBC News",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-09T15:25:37.256Z",
+    "score": 60,
+    "summary": "Rare twin tropical cyclones have formed in the Indian Ocean and are spinning in opposite directions. Tomasz Schafernaker explains the phenomenon in this video.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ea9/live/63c73a10-f3e4-11f1-bdba-ebb1423ae681.jpg",
+    "article_published_at": "2026-12-09T13:41:24.000Z"
   }
 ]
