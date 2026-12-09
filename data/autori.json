@@ -22,7 +22,7 @@
         "perex": "Milí čtenáři, blíží se opět Vánoce, jejichž efektem je zvýšený zájem o knihy. Zde tedy máte několik základních informací: Nová kniha letos bohužel nevyšla, ale už na ní pracuji. Ze Zapomenutých příběhů 9 mám nyní…"
       }
     ],
-    "zkontrolovano_at": "2026-12-09T06:34:07.909Z"
+    "zkontrolovano_at": "2026-12-09T12:27:14.541Z"
   },
   {
     "poradi": 2,
@@ -47,7 +47,7 @@
         "perex": "A talk from a year ago, revisited the week the agent got a face"
       }
     ],
-    "zkontrolovano_at": "2026-12-09T06:34:07.909Z"
+    "zkontrolovano_at": "2026-12-09T12:27:14.541Z"
   },
   {
     "poradi": 3,
@@ -72,7 +72,7 @@
         "perex": "O komplimentech, které z cizího rozhodnutí dělají hrdinský příběh."
       }
     ],
-    "zkontrolovano_at": "2026-12-09T06:34:07.909Z"
+    "zkontrolovano_at": "2026-12-09T12:27:14.541Z"
   },
   {
     "poradi": 4,
@@ -97,7 +97,7 @@
         "perex": "I’m back on schizogram again."
       }
     ],
-    "zkontrolovano_at": "2026-12-09T06:34:07.909Z"
+    "zkontrolovano_at": "2026-12-09T12:27:14.541Z"
   },
   {
     "poradi": 5,
@@ -122,12 +122,18 @@
         "perex": "Notes on three fixed-lens camera lines"
       }
     ],
-    "zkontrolovano_at": "2026-12-09T06:34:07.909Z"
+    "zkontrolovano_at": "2026-12-09T12:27:14.541Z"
   },
   {
     "poradi": 6,
     "name": "Pluralistic (Cory Doctorow)",
     "prispevky": [
+      {
+        "nazev": "2027's public domain is a MONSTER",
+        "odkaz": "https://pluralistic.net/2026/12/09/drac-frank-jek/",
+        "vydano": "2026-12-09T10:24:35.000Z",
+        "perex": "This is what they took from you."
+      },
       {
         "nazev": "Ben Hatke's \"Home/World\"",
         "odkaz": "https://pluralistic.net/2026/12/07/phineas-fogged/",
@@ -139,14 +145,8 @@
         "odkaz": "https://pluralistic.net/2026/12/05/thank-you-come-again/",
         "vydano": "2026-12-05T14:24:20.000Z",
         "perex": "AI is what you use if you don't care whether the job is done well."
-      },
-      {
-        "nazev": "Regulating, fast and slow",
-        "odkaz": "https://pluralistic.net/2026/12/04/quick-fixes/",
-        "vydano": "2026-12-04T13:05:24.000Z",
-        "perex": "How competition and enforcement make each other stronger."
       }
     ],
-    "zkontrolovano_at": "2026-12-09T06:34:07.909Z"
+    "zkontrolovano_at": "2026-12-09T12:27:14.541Z"
   }
 ]
