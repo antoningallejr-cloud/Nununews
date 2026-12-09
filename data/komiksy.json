@@ -10,7 +10,7 @@
     "obrazek_url": "https://imgs.xkcd.com/store_news/news_back.png",
     "popisek": "xkcd store news",
     "vydano": "2026-12-03T00:00:00.000Z",
-    "zkontrolovano_at": "2026-12-09T12:27:14.541Z"
+    "zkontrolovano_at": "2026-12-09T18:14:57.041Z"
   },
   {
     "klic": "smbc",
@@ -18,12 +18,12 @@
     "serie": "SMBC",
     "autor": "Zach Weinersmith",
     "archiv_url": "https://www.smbc-comics.com/",
-    "nazev": "Mantis",
-    "odkaz": "https://www.smbc-comics.com/comic/mantis",
-    "obrazek_url": "https://www.smbc-comics.com/comics/1796699863-20261208.webp",
-    "popisek": "Every time Writing Zach leaves Drawing Zach a non-human creature to draw, they end up hating each other.",
-    "vydano": "2026-12-08T16:20:00.000Z",
-    "zkontrolovano_at": "2026-12-09T12:27:14.541Z"
+    "nazev": "Ray",
+    "odkaz": "https://www.smbc-comics.com/comic/ray",
+    "obrazek_url": "https://www.smbc-comics.com/comics/1796699901-20261209.webp",
+    "popisek": "My wife didn't think this was funny so I fired gamma rays in every direction.",
+    "vydano": "2026-12-09T16:20:00.000Z",
+    "zkontrolovano_at": "2026-12-09T18:14:57.041Z"
   },
   {
     "klic": "avian",
@@ -31,11 +31,11 @@
     "serie": "Avian Intelligence",
     "autor": "David Revoy",
     "archiv_url": "https://www.peppercarrot.com/en/webcomics/miniFantasyTheater__Avian-Intelligence.html",
-    "nazev": "81. The Illusion of Productivity",
-    "odkaz": "https://www.peppercarrot.com/en/miniFantasyTheater/081.html",
-    "obrazek_url": "https://www.peppercarrot.com/0_sources/miniFantasyTheater/low-res/en_081_miniFantasyTheater.jpg",
+    "nazev": "82. Problem solved",
+    "odkaz": "https://www.peppercarrot.com/en/miniFantasyTheater/082.html",
+    "obrazek_url": "https://www.peppercarrot.com/0_sources/miniFantasyTheater/low-res/en_082_miniFantasyTheater.jpg",
     "popisek": "",
-    "vydano": "2026-12-02T18:30:00.000Z",
-    "zkontrolovano_at": "2026-12-09T12:27:14.541Z"
+    "vydano": "2026-12-09T18:30:00.000Z",
+    "zkontrolovano_at": "2026-12-09T18:14:57.041Z"
   }
 ]
