@@ -4,6 +4,12 @@
     "name": "Kechlibar",
     "prispevky": [
       {
+        "nazev": "Mutanti 21. století",
+        "odkaz": "https://kechlibar.net/2026/12/10/mutanti-21-stoleti/",
+        "vydano": "2026-12-10T10:03:21.000Z",
+        "perex": "Levent Alpöge, onen mladý Turkoameričan, který ve spolupráci s AI vyřešil Riemannovu hypotézu, ohlásil další balík významných výsledků. Vlasteneckého Čecha mezi nimi může potěšit Vojtova domněnka, i když Paul Vojta…"
+      },
+      {
         "nazev": "Ach, dostat tak státní hypotéku",
         "odkaz": "https://kechlibar.net/2026/12/07/ach-dostat-tak-statni-hypoteku/",
         "vydano": "2026-12-07T18:35:38.000Z",
@@ -14,15 +20,9 @@
         "odkaz": "https://kechlibar.net/2026/12/06/i-jizni-afrika-ma-v-jistou-chvili-dost/",
         "vydano": "2026-12-06T15:34:19.000Z",
         "perex": "Každá kultura má svoje kultovní citáty, a to i ty politické. Špidlovo “Zdroje jsou” nebo Paroubkovo “Dámy a pánové, nechci se vás dotknout – kdo z vás to má?” jsou součástí folklóru českého národa. Zvlášť ta Špidlova…"
-      },
-      {
-        "nazev": "Vánoční sezóna 2026",
-        "odkaz": "https://kechlibar.net/2026/12/04/vanocni-sezona-2026/",
-        "vydano": "2026-12-04T19:04:09.000Z",
-        "perex": "Milí čtenáři, blíží se opět Vánoce, jejichž efektem je zvýšený zájem o knihy. Zde tedy máte několik základních informací: Nová kniha letos bohužel nevyšla, ale už na ní pracuji. Ze Zapomenutých příběhů 9 mám nyní…"
       }
     ],
-    "zkontrolovano_at": "2026-12-10T06:42:08.510Z"
+    "zkontrolovano_at": "2026-12-10T12:30:30.660Z"
   },
   {
     "poradi": 2,
@@ -47,7 +47,7 @@
         "perex": "A talk from a year ago, revisited the week the agent got a face"
       }
     ],
-    "zkontrolovano_at": "2026-12-10T06:42:08.510Z"
+    "zkontrolovano_at": "2026-12-10T12:30:30.660Z"
   },
   {
     "poradi": 3,
@@ -72,7 +72,7 @@
         "perex": "O komplimentech, které z cizího rozhodnutí dělají hrdinský příběh."
       }
     ],
-    "zkontrolovano_at": "2026-12-10T06:42:08.510Z"
+    "zkontrolovano_at": "2026-12-10T12:30:30.660Z"
   },
   {
     "poradi": 4,
@@ -97,7 +97,7 @@
         "perex": "I’m back on schizogram again."
       }
     ],
-    "zkontrolovano_at": "2026-12-10T06:42:08.510Z"
+    "zkontrolovano_at": "2026-12-10T12:30:30.660Z"
   },
   {
     "poradi": 5,
@@ -122,12 +122,18 @@
         "perex": "Notes on three fixed-lens camera lines"
       }
     ],
-    "zkontrolovano_at": "2026-12-10T06:42:08.510Z"
+    "zkontrolovano_at": "2026-12-10T12:30:30.660Z"
   },
   {
     "poradi": 6,
     "name": "Pluralistic (Cory Doctorow)",
     "prispevky": [
+      {
+        "nazev": "Swindle or scam",
+        "odkaz": "https://pluralistic.net/2026/12/10/wouldja-like-to-buy-an-o/",
+        "vydano": "2026-12-10T09:20:33.000Z",
+        "perex": "Sometimes, the spammers are the (unsympathetic) victims, too."
+      },
       {
         "nazev": "2027's public domain is a MONSTER",
         "odkaz": "https://pluralistic.net/2026/12/09/drac-frank-jek/",
@@ -139,14 +145,8 @@
         "odkaz": "https://pluralistic.net/2026/12/07/phineas-fogged/",
         "vydano": "2026-12-07T10:01:18.000Z",
         "perex": "A graphic memoir of a modern circumnavigation."
-      },
-      {
-        "nazev": "Californians have the legal right to bypass customer service chatbots",
-        "odkaz": "https://pluralistic.net/2026/12/05/thank-you-come-again/",
-        "vydano": "2026-12-05T14:24:20.000Z",
-        "perex": "AI is what you use if you don't care whether the job is done well."
       }
     ],
-    "zkontrolovano_at": "2026-12-10T06:42:08.510Z"
+    "zkontrolovano_at": "2026-12-10T12:30:30.660Z"
   }
 ]
