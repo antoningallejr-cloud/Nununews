@@ -5,12 +5,12 @@
     "serie": "XKCD",
     "autor": "Randall Munroe",
     "archiv_url": "https://xkcd.com/archive/",
-    "nazev": "Restrictions",
-    "odkaz": "https://xkcd.com/3335/",
-    "obrazek_url": "https://imgs.xkcd.com/comics/restrictions.png",
-    "popisek": "Making them do age verification is silly enough, but the real insult is giving them a CAPTCHA full of Earth objects that they barely remember.",
-    "vydano": "2026-12-09T00:00:00.000Z",
-    "zkontrolovano_at": "2026-12-10T18:33:52.230Z"
+    "nazev": "Christmas Shipping",
+    "odkaz": "https://store.xkcd.com/",
+    "obrazek_url": "https://imgs.xkcd.com/store_news/news_christmas_2026_2x.png",
+    "popisek": "xkcd store news",
+    "vydano": "2026-12-10T00:00:00.000Z",
+    "zkontrolovano_at": "2026-12-11T06:32:28.436Z"
   },
   {
     "klic": "smbc",
@@ -23,7 +23,7 @@
     "obrazek_url": "https://www.smbc-comics.com/comics/1796865360-20261210.webp",
     "popisek": "Later they wrap their arms and feed each other hot pockets.",
     "vydano": "2026-12-10T16:20:00.000Z",
-    "zkontrolovano_at": "2026-12-10T18:33:52.230Z"
+    "zkontrolovano_at": "2026-12-11T06:32:28.436Z"
   },
   {
     "klic": "avian",
@@ -36,6 +36,6 @@
     "obrazek_url": "https://www.peppercarrot.com/0_sources/miniFantasyTheater/low-res/en_082_miniFantasyTheater.jpg",
     "popisek": "",
     "vydano": "2026-12-09T18:30:00.000Z",
-    "zkontrolovano_at": "2026-12-10T18:33:52.230Z"
+    "zkontrolovano_at": "2026-12-11T06:32:28.436Z"
   }
 ]
