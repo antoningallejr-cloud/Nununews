@@ -67871,5 +67871,419 @@
     "url": "https://www.findingtheuniverse.com/best-camera-for-beginners/",
     "status": "rejected",
     "first_seen_at": "2026-12-13T03:27:04.205Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/za-rostouci-pocet-poskozenych-borovic-muze-sucho-v-pardubickem-lesoparku-jich_2612130600_aln",
+    "status": "accepted",
+    "title": "Za rostoucí počet poškozených borovic může sucho. V pardubickém lesoparku jich proto padne více než 150",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T06:52:09.710Z",
+    "score": 40,
+    "summary": "Město Pardubice plánuje v lesoparku na Dukle pokácet 155 až 160 borovic, které jsou suché nebo poškozené. Radnice je odstraní, aby neohrožovaly návštěvníky parku.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/uploader/f7f7qyfwcaazziw_231003-112508_ako.jpg?itok=mtQ0TxaJ",
+    "article_published_at": "2026-12-13T06:42:00.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/ekonomika/ctyri-z-peti-delniku-na-stavbe-jsou-cizinci-filipinci-me-prekvapili-rika-rys/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T06:52:09.710Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-svet/putin-se-pres-video-pripoji-k-summitu-g20-oznamil-trump-zelenskeho-ktery-se_2612130726_adn",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T06:52:09.710Z"
+  },
+  {
+    "url": "https://www.denik.cz/svet/putin-se-podle-trumpa-pripoji-k-summitu-g20-v-miami-zelenskyj-pozvanku-nedostal/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T06:52:09.710Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/bizon-prezident-na-motorce-a-panenky-z-gumotexu-manzele-maji-1500-betlemu-kvuli_2612130600_jor",
+    "status": "accepted",
+    "title": "Bizon, prezident na motorce a panenky z Gumotexu. Manželé mají 1500 betlémů, kvůli sbírce se stěhovali",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T06:52:09.710Z",
+    "score": 80,
+    "summary": "Manželé Kabátníkovi vystavují ve stodole v Kněžičkách u Českého Dubu přes 1500 betlémů, z nichž většina je z papíru a ten největší je sestavený z dětských panenek.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/uploader/5_261212-150634_jor.jpeg?itok=zjLxCbZS",
+    "article_published_at": "2026-12-13T06:18:00.000Z"
+  },
+  {
+    "url": "https://cc.cz/na-velkych-sportovnich-akcich-jde-vydelat-petinasobek-jenze-cesko-neni-pripravene-rika-tomas-petera/",
+    "status": "accepted",
+    "title": "Na velkých sportovních akcích jde vydělat pětinásobek, jenže Česko není připravené, říká Tomáš Petera",
+    "source_name": "CzechCrunch",
+    "language": "cs",
+    "section": "ai",
+    "first_seen_at": "2026-12-13T06:52:09.710Z",
+    "score": 50,
+    "summary": "Tomáš Petera by chtěl s basketbalovou Slavií do evropské NBA, ale Praha podle něj nemá halu, která by jí stačila. Říká také, že na velkých sportovních akcích lze vydělat pětinásobek, jenže Česko na ně není připravené.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-13T06:17:48.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/automagazin/polonez-je-uz-temer-zapomenut-prestoze-se-vyrabel-23-let/",
+    "status": "accepted",
+    "title": "Polonez je už téměř zapomenut. Přestože se vyráběl 23 let",
+    "source_name": "Deník.cz",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T06:52:09.710Z",
+    "score": 60,
+    "summary": "Automobil Polonez, který nahradil v Polsku Fiat 125 P, se vyráběl od roku 1978 a výroba skončila před čtvrtstoletím.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.denik.cz/images/api/image/1366x768/120/12044468-ff90-486b-9bd7-9f11b71e5e35.jpeg",
+    "article_published_at": "2026-12-13T06:02:00.000Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/kultura/literatura/na-publikaci-o-cestovateli-fricovi-pracuje-50-let-koluji-o-nem-neuveritelne_2612130700_bva",
+    "status": "accepted",
+    "title": "Na publikaci o cestovateli Fričovi pracuje 50 let. ‚Kolují o něm neuvěřitelné legendy,‘ vypráví badatelka",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T06:52:09.710Z",
+    "score": 70,
+    "summary": "Yvonna Fričová se už padesát let zabývá životem cestovatele Alberta Vojtěcha Friče a připravila o něm několik knih, další chystá.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/uploader/profimedia-066834783_261211-140610_bva.jpg?itok=3rxP47pV",
+    "article_published_at": "2026-12-13T06:00:00.000Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/veda-technologie/technologie/sankcim-navzdory-americke-ai-cipy-proudi-do-ciny-pres-jihovychodni-asii_2612130647_elev",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T06:52:09.710Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/mariiny-emoce-i-josefuv-sen-lesni-vanocni-stezka-priblizuje-detem-pribeh-o_2612130600_jor",
+    "status": "accepted",
+    "title": "Mariiny emoce i Josefův sen, lesní vánoční stezka přibližuje dětem příběh o narození Ježíše",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T06:52:09.710Z",
+    "score": 85,
+    "summary": "V Lesní oáze Samechov u Chocerad na Benešovsku je až do 6. ledna připravena vánoční stezka Cesta do Betléma, na které děti poznávají příběh Josefa a Marie pomocí ilustrací, úkolů a šifer.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/uploader/whatsapp_image_2026-_261212-134938_jor.jpeg?itok=CTi9vtb3",
+    "article_published_at": "2026-12-13T05:45:00.000Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/komentare/cyril-svoboda-ve-vladnich-sluzbach_2612130629_cen",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T06:52:09.710Z"
+  },
+  {
+    "url": "https://www.denik.cz/spolecnost/stanislav-hlozek-hana-zagorova-sanitka/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T06:52:09.710Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/priveze-vanocni-atmosferu-odveze-odpadky-v-pelhrimove-ozdobili-popelarske-auto_2612130600_aln",
+    "status": "accepted",
+    "title": "Přiveze vánoční atmosféru, odveze odpadky. V Pelhřimově ozdobili popelářské auto",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T06:52:09.710Z",
+    "score": 75,
+    "summary": "Popelářské auto obsluhující centrum Pelhřimova bylo proměněno v pojízdnou vánoční dekoraci, takže přiváží vánoční atmosféru a zároveň odváží odpadky.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/uploader/rv0_6827_210916-121035_vlf.jpg?itok=1Jl56GgL",
+    "article_published_at": "2026-12-13T05:05:00.000Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/protikorupcni-organizace-ho-oznacily-za-rizikovy-krajska-opozice-zada-informace_2612130600_pik",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T06:52:09.710Z"
+  },
+  {
+    "url": "https://www.denik.cz/zdravi/streva-problem-signal/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T06:52:09.710Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/sport/zimni-sporty/krusne-hory-hlasi-zlepsujici-se-podminky-pro-lyzare-snowboardisty-i-bezkare_2612130535_mkm",
+    "status": "accepted",
+    "title": "Krušné hory hlásí zlepšující se podmínky pro lyžaře, snowboardisty i běžkaře",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T06:52:09.710Z",
+    "score": 60,
+    "summary": "Lyžařská střediska v Karlovarském kraji hlásí dostatek sněhu, většina lanovek a vleků je v provozu a upravené jsou i hlavní běžkařské trasy ve vyšších polohách Krušných hor.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/uploader/whatsapp_image_2026-_260205-172250_dci.jpeg?itok=252vsUod",
+    "article_published_at": "2026-12-13T04:35:00.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/vesmir/prosinec-meteoricky-roj-geminidy-jak-kdy-nejlepe-pozorovat-cesko/",
+    "status": "accepted",
+    "title": "Vrcholí meteorický roj Geminidy. Češi uvidí až 130 meteorů za hodinu",
+    "source_name": "Deník.cz",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T06:52:09.710Z",
+    "score": 80,
+    "summary": "Meteorický roj Geminidy nabídne Čechům až 130 meteorů za hodinu, i když počasí pravděpodobně omezí viditelnost. Na Štědrý den nastane úhlově největší úplněk roku.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.denik.cz/images/api/image/1366x768/f9c/f9c53b7c-da73-427d-af3e-634f0099e444.jpeg",
+    "article_published_at": "2026-12-13T04:20:00.000Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/dotace-100-milionu-zelena-louka-penam-promlceno-zavazna-metodika_2612130500_tec",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T06:52:09.710Z"
+  },
+  {
+    "url": "https://www.denik.cz/historie/nejvetsi-lavinova-katastrofa-v-dejinach-dolomity-1916-pres-pet-tisic-mrtvych-vojaku/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T06:52:09.710Z"
+  },
+  {
+    "url": "https://www.denik.cz/evropa/valka-na-ukrajine-elektratry-utok-rusko-hrozba-zima-mraz-co-generatory/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T06:52:09.710Z"
+  },
+  {
+    "url": "https://www.denik.cz/evropa/vybuch-srbsko-tovarna-prva-iskra-vybuch-nasledky/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T06:52:11.093Z"
+  },
+  {
+    "url": "https://www.apetitonline.cz/recept/orechove-mosnicky",
+    "status": "accepted",
+    "title": "Ořechové mošničky",
+    "source_name": "Apetit",
+    "language": "cs",
+    "section": "vareni",
+    "first_seen_at": "2026-12-13T06:52:11.093Z",
+    "score": 70,
+    "summary": "Ořechové mošničky mají křehké máslové těsto a náplň z vlašských ořechů s vanilkovým cukrovým obalem. Jsou snadné na přípravu a těsto je třeba nechat dostatečně odpočinout v lednici.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.apetitonline.cz/sites/default/files/styles/seznam_teaser/public/094_ape1409-3_0.jpg.webp",
+    "article_published_at": "2026-12-11T10:56:35.000Z"
+  },
+  {
+    "url": "https://www.xataka.com/ecologia-y-naturaleza/diciembre-1952-londres-se-desperto-niebla-que-no-era-niebla-cinco-dias-despues-habia-miles-muertos",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T06:52:19.817Z"
+  },
+  {
+    "url": "https://www.directoalpaladar.com/seleccion/tinto-navarro-93-puntos-parker-que-busca-reivindicar-grandeza-garnacha-a-precios-asequibles",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T06:52:19.817Z"
+  },
+  {
+    "url": "https://www.20minutos.es/viajes/destinos/precioso-pueblo-girona-oculto-pirineos-sant-llorenc-muga-increible-iglesia-romanica-milenaria_7057672_0.html",
+    "status": "accepted",
+    "title": "El precioso pueblo de Girona oculto en los Pirineos con una increíble iglesia románica milenaria",
+    "source_name": "20minutos Viajes",
+    "language": "es",
+    "section": "cestovani",
+    "first_seen_at": "2026-12-13T06:52:19.817Z",
+    "score": 78,
+    "summary": "Esta localidad de Girona, situada en los Pirineos, combina un patrimonio histórico excelente con una ubicación privilegiada. Su entorno natural es muy bonito y en el artículo se destaca una iglesia románica milenaria.",
+    "summary_cs": "Tato obec v provincii Girona v Pyrenejích spojuje výjimečné historické dědictví s výhodnou polohou. Její přírodní okolí je velmi krásné a článek zdůrazňuje tisícileté románské kostel.",
+    "b1_level": "B1",
+    "simplified": false,
+    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/05/6aec7a2c791ef7-33611990.jpeg",
+    "article_published_at": "2026-12-13T06:00:00.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/gastronomia/recetas/expertos-coinciden-sobre-callos-importante-reposo-porque-final-no-dejan-ser-guiso_7065472_0.html",
+    "status": "accepted",
+    "title": "Los expertos coinciden sobre los callos: \"Es bastante importante el reposo porque, al final, no dejan de ser un guiso\"",
+    "source_name": "20minutos Gastronomía",
+    "language": "es",
+    "section": "vareni",
+    "first_seen_at": "2026-12-13T06:52:19.817Z",
+    "score": 60,
+    "summary": "Según los expertos, el reposo es bastante importante al preparar callos, porque al final son un guiso. Los callos fascinan a cualquier amante de la casquería, y para hacerlos bien se recomienda seguir una serie de pautas.",
+    "summary_cs": "Podle odborníků je při přípravě dršťky důležitý odpočinek, protože jde v podstatě o dušené jídlo. Dršťky okouzlují každého milovníka vnitřností a pro dobrý výsledek se doporučuje dodržet několik zásad.",
+    "b1_level": "B1",
+    "simplified": false,
+    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2022/07/12/8-callos.jpeg",
+    "article_published_at": "2026-12-13T06:00:00.000Z"
+  },
+  {
+    "url": "https://www.directoalpaladar.com/ingredientes-y-alimentos/salmon-ahumado-gastar-esta-navidad-cuatro-alternativas-igual-festivas-mucho-baratas-que-triunfan-super",
+    "status": "accepted",
+    "title": "Ni salmón ahumado ni gastar de más esta Navidad: cuatro alternativas igual de festivas y mucho más baratas que triunfan en el súper",
+    "source_name": "Directo al Paladar",
+    "language": "es",
+    "section": "vareni",
+    "first_seen_at": "2026-12-13T06:52:19.817Z",
+    "score": 50,
+    "summary": "El artículo propone cuatro alternativas al salmón ahumado para las fiestas de Navidad, igual de festivas y mucho más baratas. El salmón ahumado es uno de los productos más habituales de los aperitivos navideños, aunque tiene un precio elevado.",
+    "summary_cs": "Článek navrhuje čtyři alternativy k uzenému lososovi na vánoční svátky, které jsou stejně slavnostní a mnohem levnější. Uzený losos patří mezi nejčastější vánoční předkrmy, ale má vysokou cenu.",
+    "b1_level": "B1",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-13T05:01:30.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/ofertas-descuentos/parece-una-moto-normal-pero-esta-scooter-es-electrica-cuesta-menos-3-000-euros-cargas-casa_7071987_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T06:52:19.817Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T06:52:28.146Z"
+  },
+  {
+    "url": "https://www.theguardian.com/business/2026/dec/13/can-europe-create-satellite-rival-to-elon-musk-starlink",
+    "status": "accepted",
+    "title": "Can Europe create a rival to Elon Musk’s Starlink?",
+    "source_name": "The Guardian World",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T06:52:28.146Z",
+    "score": 62,
+    "summary": "Brussels is working on a 'sovereign' rival to Elon Musk's Starlink for mobile and military communications, though it faces numerous obstacles. The article recalls that a Vodafone engineer made the first satellite video call using a standard smartphone from a snowy mountain in Wales.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://i.guim.co.uk/img/media/1491298b2d2c7d614f49b175b911e3f2debb131b/24_0_975_780/master/975.jpg?width=140&quality=85&auto=format&fit=max&s=0b3e6222b9a5f1b8cb2f787e48d4153e",
+    "article_published_at": "2026-12-13T06:00:05.000Z"
+  },
+  {
+    "url": "https://www.theguardian.com/global/2026/dec/13/the-four-key-items-in-andy-burnhams-bulging-in-tray",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T06:52:28.146Z"
+  },
+  {
+    "url": "https://www.theguardian.com/commentisfree/2026/dec/13/friends-more-fun-this-christmas-mathematical-explanation",
+    "status": "accepted",
+    "title": "Don’t feel glum if your friends are having more fun this Christmas – there’s a mathematical explanation | Zahaan Bharmal",
+    "source_name": "The Guardian Science",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-13T06:52:28.146Z",
+    "score": 70,
+    "summary": "The author notices that two of his best friends seem to have more friends and fuller calendars than he does. He argues this is simply a statistical inevitability, so there is no need to feel glum.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://i.guim.co.uk/img/media/82a2bd3cf852119e9f25e9ba9ffcbc2975948925/777_0_6140_4912/master/6140.jpg?width=140&quality=85&auto=format&fit=max&s=e6d7b303d364a8f77b92f45b9a229d4a",
+    "article_published_at": "2026-12-13T06:00:04.000Z"
+  },
+  {
+    "url": "https://www.theguardian.com/food/2026/dec/13/rum-babas-recipe-emily-roux-christmas",
+    "status": "accepted",
+    "title": "Emily Roux’s recipe for Christmas rum babas",
+    "source_name": "The Guardian Food",
+    "language": "en",
+    "section": "vareni",
+    "first_seen_at": "2026-12-13T06:52:28.146Z",
+    "score": 76,
+    "summary": "Emily Roux shares a festive version of the classic French bistro dessert, rum babas, made as little individual cakes for Christmas. She advises baking them a little darker than you might expect so the outer layer turns a golden colour.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://i.guim.co.uk/img/media/b2aa30b85f700409d363322661f1e18c83b1566e/138_903_4071_3254/master/4071.jpg?width=140&quality=85&auto=format&fit=max&s=1ab5253659441f1622feefef56bbb5aa",
+    "article_published_at": "2026-12-13T06:00:03.000Z"
+  },
+  {
+    "url": "https://www.theguardian.com/environment/2026/dec/13/conflict-bird-migration-nigeria-farmers-farms-crops-food-insecurity",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T06:52:28.146Z"
+  },
+  {
+    "url": "https://www.theguardian.com/environment/2026/dec/13/emu-dad-and-dozens-of-chicks-cross-the-road-remote-western-australia-town",
+    "status": "accepted",
+    "title": "Why did the emu dad and dozens of chicks cross the road in this remote Australian town?",
+    "source_name": "The Guardian World",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T06:52:28.146Z",
+    "score": 80,
+    "summary": "Residents of Denham in Western Australia watched around 37 emus, including a father and his chicks, walk out of the bushland and across the road. Resident Brittany McIntosh described it as unreal.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://i.guim.co.uk/img/media/ef22a088e9a8a8362e19aceefcdb649bd9ff7adf/3_0_2259_1808/master/2259.jpg?width=140&quality=85&auto=format&fit=max&s=d9dfd57543d4578bd71fe733979f6c99",
+    "article_published_at": "2026-12-13T05:28:50.000Z"
+  },
+  {
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+    "status": "accepted",
+    "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+    "source_name": "NASA",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-13T06:52:28.146Z",
+    "score": 74,
+    "summary": "NASA's Astronomy Picture of the Day for 13 December 2026 shows Geminid meteors streaking over the MAGIC telescopes. Each day it features a new image with an explanation by a professional astronomer.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-13T05:05:00.000Z"
+  },
+  {
+    "url": "https://www.theguardian.com/us-news/2026/dec/13/louisiana-house-midterm-runoff-elections",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T06:52:28.146Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T06:52:28.146Z"
+  },
+  {
+    "url": "https://www.theguardian.com/australia-news/2026/dec/13/finally-a-real-parmi-12-year-adventure-that-took-australian-around-the-world-without-flying",
+    "status": "accepted",
+    "title": "‘Finally, a real parmi’: the 12-year adventure that took Australian around the world without flying",
+    "source_name": "The Guardian World",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T06:52:28.146Z",
+    "score": 86,
+    "summary": "Tyral Dalitz, 39, left Australia by sailboat in 2014 and is set to become the first person to circumnavigate the globe without flying. He is returning home after 12 years at sea.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://i.guim.co.uk/img/media/8163c7adf96e8ba77869d03e97ebdeef36cf2904/131_0_3873_3100/master/3873.jpg?width=140&quality=85&auto=format&fit=max&s=b07930c97c22facd40bda2777cd887cf",
+    "article_published_at": "2026-12-13T04:11:27.000Z"
+  },
+  {
+    "url": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T06:52:28.146Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T06:52:28.146Z"
   }
 ]
