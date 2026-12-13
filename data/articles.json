@@ -67624,5 +67624,252 @@
     "simplified": false,
     "image_url": "",
     "article_published_at": "2026-12-12T08:00:00.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/spolecnost/tydenni-horoskop-od-14-prosince/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T03:26:48.845Z"
+  },
+  {
+    "url": "https://www.denik.cz/doprava/kamery-odhali-ridice-bez-dalnicni-znamky-pokuty-ale-nechodi-to-se-ma-zmenit/",
+    "status": "accepted",
+    "title": "Kamery odhalí řidiče bez dálniční známky, pokuty ale nechodí. To se má změnit",
+    "source_name": "Deník.cz",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T03:26:48.845Z",
+    "score": 55,
+    "summary": "Kamery na dálnicích čtou registrační značky, ale řidič za chybějící elektronickou dálniční známku pokutu poštou nedostane, sankci uloží jen hlídka na silnici. Ministerstvo dopravy proto zvažuje přechod na automatické pokuty podle zahraničních vzorů.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.denik.cz/images/api/image/1366x768/3e7/3e76a0b8-1a02-412c-83ef-bf6b3cc31042.jpeg",
+    "article_published_at": "2026-12-13T03:00:00.000Z"
+  },
+  {
+    "url": "https://muyinteresante.okdiario.com/uncategorized/de-263-a-642-kilometros-por-que-los-electricos-de-renault-llevan-baterias-tan-diferentes.html",
+    "status": "accepted",
+    "title": "De 263 a 642 kilómetros: por qué los eléctricos de Renault llevan baterías tan diferentes",
+    "source_name": "Muy Interesante",
+    "language": "es",
+    "section": "veda",
+    "first_seen_at": "2026-12-13T03:26:53.774Z",
+    "score": 60,
+    "summary": "Un coche que circula cada día por calles estrechas necesita cosas distintas que uno que viaja con cinco personas y el maletero lleno. Durante años, el debate sobre los coches eléctricos se centró casi solo en una cifra: cuántos kilómetros se pueden recorrer antes de recargar. El titular indica que los eléctricos de Renault tienen baterías muy distintas, con autonomías de entre 263 y 642 kilómetros.",
+    "summary_cs": "Auto, které denně jezdí po úzkých ulicích, potřebuje něco jiného než vůz, který vyráží s pěti cestujícími a plným kufrem. Léta se debata o elektromobilech točila téměř jen kolem jediného čísla: kolik kilometrů lze ujet před dobitím. Titulek uvádí, že elektromobily Renault mají velmi rozdílné baterie, s dojezdem od 263 do 642 kilometrů.",
+    "b1_level": "B2",
+    "simplified": true,
+    "image_url": "",
+    "article_published_at": "2026-12-12T23:00:00.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T03:27:04.205Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+    "status": "accepted",
+    "title": "Escaped tiger recaptured alive in India after a week on loose",
+    "source_name": "BBC News",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T03:27:04.205Z",
+    "score": 70,
+    "summary": "An escaped tiger was recaptured alive in India after a week on the loose, following an intensive search that used elephants, armed commandos, thermal drones and live goats.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/632f/live/8acd1ec0-f693-11f1-8f90-d52a49eac251.jpg",
+    "article_published_at": "2026-12-13T02:25:54.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cmr4gpre6pxxo?at_medium=RSS&at_campaign=rss",
+    "status": "accepted",
+    "title": "Pride and Prejudice fans fired-up over 'feminist' scene - how far is too far when reinventing a classic?",
+    "source_name": "BBC News",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T03:27:04.205Z",
+    "score": 40,
+    "summary": "The new Pride and Prejudice series has drawn fan debate over a 'feminist' scene and changes to some characters.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60d2/live/4a558560-f555-11f1-a177-cdd300155b36.jpg",
+    "article_published_at": "2026-12-13T02:21:28.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cq23j55pjzryo?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T03:27:04.205Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cqkgm3p4y5lvo?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T03:27:04.205Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
+    "status": "accepted",
+    "title": "How to keep your parcels safe from thieves ahead of Christmas",
+    "source_name": "BBC News",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T03:27:04.205Z",
+    "score": 60,
+    "summary": "Experts share practical tips on preventing doorstep parcel theft ahead of Christmas and explain what to do if a parcel is stolen.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a510/live/4295cdc0-f53d-11f1-9603-853cf5de6bc0.jpg",
+    "article_published_at": "2026-12-13T01:30:35.000Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-disinformation-delaying-climate-action-universities.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T03:27:04.205Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-doctors-urge-early-measles-shots.html",
+    "status": "accepted",
+    "title": "Doctors now urge early measles shots for more babies",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-13T03:27:04.205Z",
+    "score": 70,
+    "summary": "Under new American Academy of Pediatrics guidance, more babies and young children can get early measles shots as the disease spreads widely, instead of the usual first MMR shot at 12 to 15 months.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2018/toddler.jpg",
+    "article_published_at": "2026-12-13T01:30:01.000Z"
+  },
+  {
+    "url": "https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T03:27:04.205Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cqde1jzkkw5wo?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T03:27:04.205Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
+    "status": "accepted",
+    "title": "It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+    "source_name": "BBC World",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T03:27:04.205Z",
+    "score": 55,
+    "summary": "In a BBC interview, Karan Johar discusses Kabhi Khushi Kabhie Gham as the Bollywood family drama marks its 25th anniversary.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fad/live/7bfe9ab0-f63c-11f1-bbc1-63997c6f5d9c.jpg",
+    "article_published_at": "2026-12-13T00:33:20.000Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-doppelgnger-frogs-reveal-evolutionary.html",
+    "status": "accepted",
+    "title": "Doppelgänger frogs reveal separate evolutionary origins",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-13T03:27:04.205Z",
+    "score": 85,
+    "summary": "Researchers at the University of Hawaiʻi at Mānoa identified a new genus of tree-dwelling frogs that look nearly identical to related species, revealing a previously unrecognized branch of evolutionary history.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/look-alike-doppelgnger.jpg",
+    "article_published_at": "2026-12-13T00:30:01.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cj752gxznryxo?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T03:27:04.205Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T03:27:04.205Z"
+  },
+  {
+    "url": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-mosque-security-guard-killed",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T03:27:04.205Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
+    "status": "accepted",
+    "title": "Christmas rail travel and last day for post: Your essential guide to the festive period",
+    "source_name": "BBC News",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T03:27:04.205Z",
+    "score": 60,
+    "summary": "A practical guide covers roads, supermarkets, GPs, dentists, rail travel and the last day for post over the Christmas and New Year period.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c66/live/1c555c60-f485-11f1-aca7-67635249aad1.jpg",
+    "article_published_at": "2026-12-13T00:10:35.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
+    "status": "accepted",
+    "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+    "source_name": "BBC News",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T03:27:04.205Z",
+    "score": 55,
+    "summary": "A £22 pigeon cap illustrates how British museums have changed over the last 20 years, with more focus on parties, shops and experiences.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aeed/live/d527a440-f580-11f1-a11e-7d1d67700488.jpg",
+    "article_published_at": "2026-12-13T00:03:30.000Z"
+  },
+  {
+    "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+    "status": "accepted",
+    "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+    "source_name": "Simon Willison",
+    "language": "en",
+    "section": "ai",
+    "first_seen_at": "2026-12-13T03:27:04.205Z",
+    "score": 50,
+    "summary": "A video introduces the datasette-auth-atproto plugin, which lets users sign in to Datasette with Bluesky or another AT Protocol identity, and explains Datasette permissions.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-12T23:54:53.000Z"
+  },
+  {
+    "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+    "status": "accepted",
+    "title": "datasette-auth-atproto 0.1",
+    "source_name": "Simon Willison",
+    "language": "en",
+    "section": "ai",
+    "first_seen_at": "2026-12-13T03:27:04.205Z",
+    "score": 45,
+    "summary": "Version 0.1 of datasette-auth-atproto, a new authentication plugin, lets users sign in to any Datasette instance with a Bluesky account or other compatible AT Protocol identifier.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-12T23:35:39.000Z"
+  },
+  {
+    "url": "https://www.findingtheuniverse.com/best-camera-for-beginners/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T03:27:04.205Z"
   }
 ]
