@@ -22,7 +22,7 @@
         "perex": "Každá kultura má svoje kultovní citáty, a to i ty politické. Špidlovo “Zdroje jsou” nebo Paroubkovo “Dámy a pánové, nechci se vás dotknout – kdo z vás to má?” jsou součástí folklóru českého národa. Zvlášť ta Špidlova…"
       }
     ],
-    "zkontrolovano_at": "2026-12-12T17:54:04.327Z"
+    "zkontrolovano_at": "2026-12-13T07:02:12.171Z"
   },
   {
     "poradi": 2,
@@ -47,7 +47,7 @@
         "perex": "A talk from a year ago, revisited the week the agent got a face"
       }
     ],
-    "zkontrolovano_at": "2026-12-12T17:54:04.327Z"
+    "zkontrolovano_at": "2026-12-13T07:02:12.171Z"
   },
   {
     "poradi": 3,
@@ -72,7 +72,7 @@
         "perex": "O komplimentech, které z cizího rozhodnutí dělají hrdinský příběh."
       }
     ],
-    "zkontrolovano_at": "2026-12-12T17:54:04.327Z"
+    "zkontrolovano_at": "2026-12-13T07:02:12.171Z"
   },
   {
     "poradi": 4,
@@ -97,7 +97,7 @@
         "perex": "I’m back on schizogram again."
       }
     ],
-    "zkontrolovano_at": "2026-12-12T17:54:04.327Z"
+    "zkontrolovano_at": "2026-12-13T07:02:12.171Z"
   },
   {
     "poradi": 5,
@@ -122,12 +122,18 @@
         "perex": "Notes on three fixed-lens camera lines"
       }
     ],
-    "zkontrolovano_at": "2026-12-12T17:54:04.327Z"
+    "zkontrolovano_at": "2026-12-13T07:02:12.171Z"
   },
   {
     "poradi": 6,
     "name": "Pluralistic (Cory Doctorow)",
     "prispevky": [
+      {
+        "nazev": "The Darth Vader MBA enshittified Windows Solitaire",
+        "odkaz": "https://pluralistic.net/2026/12/12/vaderism/",
+        "vydano": "2026-12-12T19:01:54.000Z",
+        "perex": "Benevolent dictators don't exist."
+      },
       {
         "nazev": "Swindle or scam",
         "odkaz": "https://pluralistic.net/2026/12/10/wouldja-like-to-buy-an-o/",
@@ -139,14 +145,8 @@
         "odkaz": "https://pluralistic.net/2026/12/09/drac-frank-jek/",
         "vydano": "2026-12-09T10:24:35.000Z",
         "perex": "This is what they took from you."
-      },
-      {
-        "nazev": "Ben Hatke's \"Home/World\"",
-        "odkaz": "https://pluralistic.net/2026/12/07/phineas-fogged/",
-        "vydano": "2026-12-07T10:01:18.000Z",
-        "perex": "A graphic memoir of a modern circumnavigation."
       }
     ],
-    "zkontrolovano_at": "2026-12-12T17:54:04.327Z"
+    "zkontrolovano_at": "2026-12-13T07:02:12.171Z"
   }
 ]
