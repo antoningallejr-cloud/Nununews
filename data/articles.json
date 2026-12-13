@@ -72331,5 +72331,370 @@
     "url": "https://www.theguardian.com/politics/2026/dec/13/healey-indicates-uk-may-seek-to-redefine-defence-spending-to-meet-nato-target",
     "status": "rejected",
     "first_seen_at": "2026-12-13T20:39:18.005Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/kultura/film/kritika-nahoty-125-milionu-dolaru-a-rozdelena-spolecnost-jakou-dohru-ma-film_2612140010_cen",
+    "status": "accepted",
+    "title": "Kritika nahoty, 125 milionů dolarů a rozdělená společnost. Jakou dohru má film Uvidíš všechno?",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T23:40:27.521Z",
+    "score": 45,
+    "summary": "Dokumentární film Uvidíš všechno o zakladatelce Theranos Elizabeth Holmes vydělal v kinech po celém světě přes 125 milionů dolarů. Vyvolal také debatu o tom, nakolik může film odrážet skutečnost.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/uploader/uv_01_261105-101728_kro.png?itok=rX42y-2R",
+    "article_published_at": "2026-12-13T23:10:00.000Z"
+  },
+  {
+    "url": "https://www.idnes.cz/cestovani/po-cesku/kokorinsko-capska-palice-martinske-steny-kostelecke-bory.A261210_131503_po-cesku_misl",
+    "status": "accepted",
+    "title": "Kokořínsko v zimě odhaluje svá tajemství. Les ukrývá obří „bonsaje“ i sovy",
+    "source_name": "iDNES Cestování",
+    "language": "cs",
+    "section": "cestovani",
+    "first_seen_at": "2026-12-13T23:40:27.521Z",
+    "score": 85,
+    "summary": "Kokořínsko v zimě nabízí zasněžené borovice připomínající japonské bonsaje, opuštěné kempy pod skalními převisy a pěšiny, kde člověk hodiny nepotká živou duši. Článek doporučuje výlet do borových lesů kolem Kosteleckých borů, Martinských stěn a Čapské palice.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://1gr.cz/fotky/idnes/26/122/cl6/MIS70218a9781_KosteleckeBory_13.jpg",
+    "article_published_at": "2026-12-13T23:00:00.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/evropa/na-severu-nemecka-havaroval-autobus-dva-lide-zemreli-27-cestujicich-se-zranilo/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T23:40:27.521Z"
+  },
+  {
+    "url": "https://prazsky.denik.cz/fotbal-prvni-liga/fotbal-chance-liga-slavia-praha-liberec-eden-tomas-holes-jindrich-trpisovsky/",
+    "status": "accepted",
+    "title": "Pád z obláčku. Nemůžeme si myslet, že to půjde samo, uznal kapitán Slavie Holeš",
+    "source_name": "Deník.cz",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T23:40:27.521Z",
+    "score": 50,
+    "summary": "Slavia podlehla Liberci 1:2 v Edenu, což byla její první ligová porážka v sezoně. Kapitán Tomáš Holeš uznal, že bylo těžké přepnout zpátky.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.denik.cz/images/api/image/1366x768/bf2/bf2aab31-352d-41d1-a04a-f938aa566889.jpeg",
+    "article_published_at": "2026-12-13T21:04:55.000Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/sport/fotbal/fotbal-chance-liga-banik-ostrava-trener-skuhravy_2612132204_lbk",
+    "status": "accepted",
+    "title": "Musíme vyléčit hlavu, říká kouč Baníku Skuhravý před zimní pauzou. Velkou obměnu kádru neplánuje",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T23:40:27.521Z",
+    "score": 55,
+    "summary": "Baník Ostrava porazil Artis Brno 4:1 a otočil zápas po více než roce a půl, ale v tabulce je až třináctý. Kouč Roman Skuhravý se omluvil fanouškům, že nedokáže rychle doručit výsledky, které si zaslouží.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/uploader/profimedia-115702603_261213-212114_lbk.jpg?itok=tW-CzvoQ",
+    "article_published_at": "2026-12-13T21:04:00.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/fotbal-prvni-liga/jan-boril-navrat-do-edenu-slavia-buceni-slzy-emoce-vyhra-liberce/",
+    "status": "accepted",
+    "title": "Slavia ho odepsala, teď ji srazil. Emotivní návrat Bořila do Edenu: Slzy, bučení",
+    "source_name": "Deník.cz",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T23:40:27.521Z",
+    "score": 50,
+    "summary": "Jan Bořil se poprvé po odchodu ze Slavie vrátil do Edenu, kde s Libercem zvítězil 2:1 a ukončil neporazitelnost úřadujících mistrů. Zkušený obránce se při zápase neubránil slzám.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.denik.cz/images/api/image/1366x768/dda/dda93a7c-8800-4855-b0c8-636c2e86899f.jpeg",
+    "article_published_at": "2026-12-13T20:52:53.000Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/sluzby-omezene-kvuli-kyberutoku-mely-od-pondeli-fungovat-bez-problemu-uvedlo_2612132131_elv",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T23:40:27.521Z"
+  },
+  {
+    "url": "https://www.20minutos.es/cataluna/vida-pasqual-maragall-fotos_7072921_1.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T23:40:33.611Z"
+  },
+  {
+    "url": "https://www.20minutos.es/cataluna/barcelona/salvador-illa-lamenta-muerte-maragall-nos-enseno-creer-nosotros-nuestra-capacidad-como-pais_7072919_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T23:40:33.611Z"
+  },
+  {
+    "url": "https://www.20minutos.es/cataluna/barcelona/cataluna-pierde-pasqual-maragall-alcalde-barcelona-olimpica-padre-estatut_7072920_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T23:40:33.611Z"
+  },
+  {
+    "url": "https://www.20minutos.es/cataluna/muere-anos-pasqual-maragall-expresidente-generalitat-exalcalde-barcelona_7072916_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T23:40:33.611Z"
+  },
+  {
+    "url": "https://www.20minutos.es/gente/reina-letizia-sonsoles-onega-juntas-acto-ingreso-alex-grijelmo-nuevo-academico-rae_7072915_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T23:40:33.611Z"
+  },
+  {
+    "url": "https://www.20minutos.es/nacional/acertante-bonoloto-gana-bote-millones-euros_7072914_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T23:40:33.611Z"
+  },
+  {
+    "url": "https://www.20minutos.es/internacional/donald-trump-reunira-gadi-eisenkot-nuevo-primer-ministro-israel-semana-proxima-estados-unidos_7072913_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T23:40:33.611Z"
+  },
+  {
+    "url": "https://www.xataka.com/magnet/cia-creo-hace-decadas-guia-perfecta-para-sabotear-economias-hoy-leccion-para-cualquier-empresa-2",
+    "status": "accepted",
+    "title": "La CIA creó hace décadas la guía perfecta para sabotear economías. Hoy es una lección para cualquier empresa",
+    "source_name": "Xataka",
+    "language": "es",
+    "section": "ai",
+    "first_seen_at": "2026-12-13T23:40:43.903Z",
+    "score": 40,
+    "summary": "Un artículo recuerda que la CIA creó hace décadas una guía para sabotear economías. Según el texto, sus ideas sirven hoy como lección para las empresas. El texto empieza con preguntas sobre compañeros que retrasan su trabajo o lo hacen mal. También habla de reuniones de equipo que resultan aburridas y se centran en detalles poco importantes.",
+    "summary_cs": "Článek připomíná, že CIA před desetiletími vytvořila příručku pro sabotáž ekonomik a že její ponaučení platí dnes i pro firmy. Začíná otázkami na kolegy, kteří protahují práci nebo ji dělají pomalu a špatně. Zmiňuje také týmové porady, které bývají nudné a zaměřené spíše na detaily než na podstatu.",
+    "b1_level": "B2",
+    "simplified": true,
+    "image_url": "",
+    "article_published_at": "2026-12-13T21:01:19.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/gente/tu-horoscopo-diario-lunes-14-diciembre-2026_7072912_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T23:40:43.903Z"
+  },
+  {
+    "url": "https://www.20minutos.es/cataluna/puigdemont-illa-participan-marato-contra-enfermedades-neurodegenerativas-recauda-millones-euros_7072909_0.html",
+    "status": "accepted",
+    "title": "Puigdemont e Illa participan en la 'Marató' contra las enfermedades neurodegenerativas, que recauda más de 5 millones",
+    "source_name": "20minutos",
+    "language": "es",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T23:40:43.903Z",
+    "score": 70,
+    "summary": "La Marató de TV3 dedicada a las enfermedades neurodegenerativas ha recaudado más de 5 millones. TV3, Catalunya Ràdio y la plataforma 3Cat ofrecieron este domingo más de 17 horas de programación. El programa dio voz a profesionales sanitarios, pacientes y sus familiares. Puigdemont e Illa participaron en el evento.",
+    "summary_cs": "Maraton TV3 věnovaný neurodegenerativním onemocněním vybral přes 5 milionů. TV3, Catalunya Ràdio a platforma 3Cat v neděli nabídly více než 17 hodin programu. Program dal prostor zdravotnickým pracovníkům, pacientům a jejich rodinám. Účastnili se ho Puigdemont a Illa.",
+    "b1_level": "B1",
+    "simplified": false,
+    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/13/6b1f012abbe161-14946716.jpeg",
+    "article_published_at": "2026-12-13T20:50:19.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/television/sorny-nueva-superestrella-drag-espana-va-para-las-circas-resto-los-pronombres-vivos_7072889_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T23:40:43.903Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/iplayer/episode/m0035lq3?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T23:40:55.742Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html",
+    "status": "accepted",
+    "title": "Arctic saw record greening, worsening ocean acidification in 2026, with first extensively corrosive ocean basin",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-13T23:40:55.742Z",
+    "score": 40,
+    "summary": "The article reports that Earth's warming has accelerated in recent years, and that atmospheric greenhouse gas levels are higher than in more than a million years. It also covers record Arctic greening and worsening ocean acidification in 2026.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/arctic-saw-record-gree-1.jpg",
+    "article_published_at": "2026-12-13T23:30:01.000Z"
+  },
+  {
+    "url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T23:40:55.742Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T23:40:55.742Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmp86d7w44wpo?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T23:40:55.742Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T23:40:55.742Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-healthy-diet-ultra-foods-linked.html",
+    "status": "accepted",
+    "title": "Healthy diet, even with certain ultra-processed foods, linked to lower risk of heart disease",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-13T23:40:55.742Z",
+    "score": 80,
+    "summary": "A new study in the European Heart Journal links a healthy plant-based diet to a lower risk of heart disease, type 2 diabetes and death, even when it includes some ultra-processed foods such as whole grains and cold breakfast cereals.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/fresh-fruits-and-veget.jpg",
+    "article_published_at": "2026-12-13T23:00:02.000Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-scientists-capture-moments-electron-motion.html",
+    "status": "accepted",
+    "title": "Scientists capture the first moments of electron motion in liquids",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-13T23:40:55.742Z",
+    "score": 85,
+    "summary": "An international research team has found a way to track electrons moving through water and other liquids on a timescale of just a few billionths of a billionth of a second.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-capture-the.jpg",
+    "article_published_at": "2026-12-13T22:40:02.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/golf/articles/c8dx15nd75zko?at_medium=RSS&at_campaign=rss",
+    "status": "accepted",
+    "title": "England's Fitzpatrick and Woad win Grant Thornton Invitational",
+    "source_name": "BBC News",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T23:40:55.742Z",
+    "score": 50,
+    "summary": "English pair Alex Fitzpatrick and Lottie Woad won the 2026 Grant Thornton Invitational after finishing 28 under par.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/751b/live/13b44700-f742-11f1-9e3f-41890290fd3d.jpg",
+    "article_published_at": "2026-12-13T22:33:12.000Z"
+  },
+  {
+    "url": "https://www.theguardian.com/society/2026/dec/13/burnham-rules-out-scottish-style-model-for-english-social-care-system",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T23:40:55.742Z"
+  },
+  {
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "status": "accepted",
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "source_name": "Simon Willison",
+    "language": "en",
+    "section": "ai",
+    "first_seen_at": "2026-12-13T23:40:55.742Z",
+    "score": 45,
+    "summary": "OpenAI's new GPT-6.3 Astra has been generally available for about 48 hours and is noted for strong 2D and 3D animation and modeling.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-13T22:16:51.000Z"
+  },
+  {
+    "url": "https://www.theguardian.com/us-news/2026/dec/13/nithya-raman-los-angeles-mayor-swearing-in",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T23:40:55.742Z"
+  },
+  {
+    "url": "https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/",
+    "status": "accepted",
+    "title": "STAT+: ASH highlights: Incyte’s ‘989 shows promise, fecal transplants surprise, and Francis Collins speaks",
+    "source_name": "STAT News",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-13T23:40:55.742Z",
+    "score": 60,
+    "summary": "Highlights from a hematology meeting include data on Incyte's '989 for myelofibrosis, evidence of benefits from fecal transplants, and concerns about research funding.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/IMG_5634-1024x576.jpg",
+    "article_published_at": "2026-12-13T22:03:48.000Z"
+  },
+  {
+    "url": "https://www.theguardian.com/media/2026/dec/13/andy-burnham-rules-out-possibility-of-netflix-top-up-tax-to-fund-bbc",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T23:40:55.742Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-nasa-roman-captures-oddball-stars.html",
+    "status": "accepted",
+    "title": "NASA's Roman captures oddball stars blinking in Large Magellanic Cloud",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-13T23:40:55.742Z",
+    "score": 85,
+    "summary": "A new NASA Roman Space Telescope image shows more than 10 million tangerine stars in the bar of the Large Magellanic Cloud, a dwarf galaxy orbiting the Milky Way.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/nasas-roman-captures-o.jpg",
+    "article_published_at": "2026-12-13T22:00:04.000Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-images-nasa-roman-telescope-distant.html",
+    "status": "accepted",
+    "title": "First images from NASA's Roman telescope show the distant cosmos as we've never seen it before",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-13T23:40:55.742Z",
+    "score": 88,
+    "summary": "Newly released images from NASA's Nancy Grace Roman Space Telescope offer the best-ever wide-angle views of the distant universe.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/first-images-from-nasa.jpg",
+    "article_published_at": "2026-12-13T22:00:01.000Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T23:40:55.742Z"
+  },
+  {
+    "url": "https://www.genengnews.com/topics/translational-medicine/stockwatch-inventiva-shares-crater-as-readability-setback-pushes-back-timing-of-topline-data/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T23:40:55.742Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T23:40:55.742Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cry86zpj7vy5o?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T23:40:55.742Z"
+  },
+  {
+    "url": "https://www.theguardian.com/football/2026/dec/13/andy-burnham-discussed-football-regulator-manchester-city-executives-2023-meeting",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T23:40:57.305Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T23:40:57.305Z"
   }
 ]
