@@ -69158,5 +69158,632 @@
     "simplified": false,
     "image_url": "",
     "article_published_at": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "url": "https://www.toprecepty.cz/recept/88212-povidlove-tasticky-s-cukrem-a-makem/",
+    "status": "accepted",
+    "title": "Povidlové taštičky s mákem",
+    "source_name": "TopRecepty.cz",
+    "language": "cs",
+    "section": "vareni",
+    "first_seen_at": "2026-12-13T11:54:16.265Z",
+    "score": 70,
+    "summary": "Recept na povidlové taštičky z 600 g polohrubé mouky, 200–300 ml vody a jednoho vejce, plněné povidly a dochucené mákem a moučkovým cukrem.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-13T12:00:02.000Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/sport/fotbal/zive-olomouc-hosti-slovacko-v-jablonci-se-kvuli-snehu-nehraje-radiozurnal-sport_2612131247_mim",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:54:16.265Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/babis-zkritizoval-nukib-o-jeho-sefovi-kintrovi-rekl-ze-je-uplne-mimo-misu-a_2612131245_cen",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:54:16.265Z"
+  },
+  {
+    "url": "https://www.denik.cz/svet/pasmo-gazy-porod-zachrana-ditete/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:54:16.265Z"
+  },
+  {
+    "url": "https://www.denik.cz/zimni-sporty/tuz-byl-v-davosu-sesty-na-petce-s-hromadnym-startem-bauer-dobehl-patnacty/",
+    "status": "accepted",
+    "title": "Tuž byl v Davosu šestý na pětce s hromadným startem, Bauer doběhl patnáctý",
+    "source_name": "Deník.cz",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T11:54:16.265Z",
+    "score": 50,
+    "summary": "Jiří Tuž obsadil šesté místo v závodě Světového poháru na pět kilometrů s hromadným startem v Davosu, Matyáš Bauer skončil patnáctý. Premiérové vítězství v závodě vybojoval Antoine Cyr z Kanady.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.denik.cz/images/api/image/1366x768/759/75987334-67d4-4476-bcc6-52a9ae0e43dd.jpeg",
+    "article_published_at": "2026-12-13T11:38:25.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/cesko/babis-kritizuje-nukib-kvuli-kyberutokum-podle-nej-urad-neplni-svou-roli/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:54:16.265Z"
+  },
+  {
+    "url": "https://www.denik.cz/evropa/vybuch-tovarna-srbsko-svedci/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:54:16.265Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-svet/zachranari-nasli-v-troskach-u-tovarny-na-vybusniny-dve-tela-exploze-si-v-barici_2612131215_cen",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:54:16.265Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/stara-krestanska-legenda-o-dorote-ozije-ztvarni-ji-zaci-zakladni-umelecke-skoly_2612131205_aln",
+    "status": "accepted",
+    "title": "Stará křesťanská legenda o Dorotě ožije. Ztvární ji žáci základní umělecké školy v Holešově",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T11:54:16.265Z",
+    "score": 65,
+    "summary": "V kostele v Holešově se v neděli koná Adventní koledování se svatou Dorotou. Barokní hru se zpěvy připravili žáci Základní umělecké školy Františka Xavera Richtera podle staré křesťanské legendy.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/uploader/2_1_261213-091042_bva.jpeg?itok=bhx0-JxO",
+    "article_published_at": "2026-12-13T11:05:00.000Z"
+  },
+  {
+    "url": "https://www.toprecepty.cz/recept/88210-cukrove-preclicky/",
+    "status": "accepted",
+    "title": "Cukrové preclíčky",
+    "source_name": "TopRecepty.cz",
+    "language": "cs",
+    "section": "vareni",
+    "first_seen_at": "2026-12-13T11:54:16.265Z",
+    "score": 70,
+    "summary": "Recept na cukrové preclíčky z 420 g hladké mouky, 200 ml mléka, 100 g másla a 42 g čerstvého droždí, potřené vejcem a dochucené cukrem.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-13T11:00:02.000Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/babis-chce-poslat-do-bezpecnostni-rady-statu-dalsiho-cloveka-nove-v-ni-ma_2612131200_hrk",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:54:16.265Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/jak-lide-hodnoti-ministry-nejvic-podpory-ztratili-za-uplynuly-rok-klempir-a-zuna_2612131156_adn",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:54:16.265Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/sport/hokej/zive-cesti-hokejiste-bojuji-se-svedskem-o-celkovy-triumf-adiozurnal-sport-vysila_2612131154_mim",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:54:16.265Z"
+  },
+  {
+    "url": "https://vtm.zive.cz/clanky/kodak-vraci-do-hry-sto-let-starou-technologii-mikrofilm-ma-chranit-archivy-pred-ransomwarem-a-ztratou-dat/sc-870-a-244966/default.aspx",
+    "status": "accepted",
+    "title": "Kodak vrací do hry sto let starou technologii. Mikrofilm má chránit archivy před ransomwarem a ztrátou dat",
+    "source_name": "Živě.cz",
+    "language": "cs",
+    "section": "ai",
+    "first_seen_at": "2026-12-13T11:54:16.265Z",
+    "score": 70,
+    "summary": "Kodak příští rok uvede na světový trh osm nových mikrofilmů, které mají chránit archivy před ransomwarem a ztrátou dat. Správně skladované filmy podle článku vydrží jako záloha až pět století.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-13T10:45:00.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/evropa/vybuch-tovarny-v-srbsku-statni-smutek/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:54:16.265Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/lavinove-nebezpeci-v-krkonosich-stouplo-na-druhy-stupen-horsti-zachranari_2612131132_bva",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:54:16.265Z"
+  },
+  {
+    "url": "https://cc.cz/mesic-s-iphonem-duo-boost-produktivity-kompromisy-a-obava-ze-normalni-telefony-uz-budou-navzdy-divne/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:54:16.265Z"
+  },
+  {
+    "url": "https://cc.cz/vzhuru-do-rakouska-projdete-si-prstem-po-mape-tipy-na-prodlouzeny-vikend-i-cely-tyden-v-zimnich-alpach/",
+    "status": "accepted",
+    "title": "Vzhůru do Rakouska. Projděte si prstem po mapě tipy na prodloužený víkend i celý týden v zimních Alpách",
+    "source_name": "CzechCrunch",
+    "language": "cs",
+    "section": "ai",
+    "first_seen_at": "2026-12-13T11:54:16.265Z",
+    "score": 75,
+    "summary": "Článek nabízí tipy na zimní dovolenou v Rakousku, včetně Innsbrucku, Achensee, Ski Juwel, Gasteinu a Nassfeldu. U každého regionu jsou rady pro cestu autem i pro pobyt na prodloužený víkend nebo celý týden.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-13T10:07:42.000Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/stromecek-zaveseny-vzhuru-nohama-hrad-loket-poradal-vanocni-trhy_2612131106_aln",
+    "status": "accepted",
+    "title": "Zavěsit stromeček ke stropu má někdy logiku. Hrad Loket pořádal vánoční trhy, hosty vzal na cestu časem",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T11:54:16.265Z",
+    "score": 70,
+    "summary": "Hrad Loket o třetím adventním víkendu hostil krušnohorské vánoční trhy s výrobky regionálních řemeslníků, výstavou betlémů a tradiční vánoční výzdobou. Návštěvníci si mohli vybrat i z bohaté nabídky jídla a pití.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/uploader/profimedia-021439250_261212-203602_aln.jpg?itok=mAEfujRU",
+    "article_published_at": "2026-12-13T10:06:00.000Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-svet/zadosti-o-viza-macrona-i-kallasove-britanie-vysetruje-tvrzeni-vyzkumnika-ze_2612131104_adn",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:54:16.265Z"
+  },
+  {
+    "url": "https://prerovsky.denik.cz/ostatni-sporty/noskova-pri-vzpominkach-na-wimbledon-plakala-ceka-ji-konec-v-prerove/",
+    "status": "accepted",
+    "title": "Nosková při vzpomínkách na Wimbledon plakala. Čeká ji konec v Přerově?",
+    "source_name": "Deník.cz",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T11:54:22.545Z",
+    "score": 70,
+    "summary": "Linda Nosková v Přerově vzpomínala na emoce po wimbledonském triumfu, za který získala premiérového Zlatého kanára. Otázku svého dalšího působení v přerovském klubu zatím nechala otevřenou.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.denik.cz/images/api/image/1366x768/417/41738b7e-582d-403c-a539-4f4436cad09c.jpeg",
+    "article_published_at": "2026-12-13T10:02:13.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/svet/smrt-makaka-punche-pricina-podrobnosti-rozlouceni/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:54:22.545Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/porodnice-podle-premiera-babise-nelze-rusit-od-stolu-bez-debaty-s-hejtmany_2612131046_cen",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:54:22.545Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/tisice-lidi-na-rychnovsku-jsou-bez-pitne-vody-kontaminovala-ji-oprava-vodojemu-u_2612131040_bva",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:54:22.545Z"
+  },
+  {
+    "url": "https://www.denik.cz/kultura/vitezove-stardance-finale-vojtech-dyk-catharina-malek/",
+    "status": "accepted",
+    "title": "Milá ženo, zase letím zpátky. StarDance ovládli Vojtěch Dyk a Catharina Málek",
+    "source_name": "Deník.cz",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T11:54:22.545Z",
+    "score": 50,
+    "summary": "Vojtěch Dyk a Catharina Málek se stali vítězi StarDance. Druhé místo obsadili Tomas Sean Pšeničkan a Natálie Otáhalová a třetí skončili Luciana Tomášová s Robinem Ondráčkem.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.denik.cz/images/api/image/1366x768/f82/f82d8290-4d2f-476a-aa24-8643426f1208.jpeg",
+    "article_published_at": "2026-12-13T09:40:00.000Z"
+  },
+  {
+    "url": "https://teplicky.denik.cz/fotbal-prvni-liga/sparta-ostudy-teplice-pribehy-stinadla-repka-hrebik-grigar-fanousci/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:54:22.545Z"
+  },
+  {
+    "url": "http://www.osel.cz/15184-cina-predvedla-masivni-obranu-proti-utoku-roje-stovek-dronu.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:54:22.545Z"
+  },
+  {
+    "url": "http://www.osel.cz/15185-co2-k-obedu-umela-fotosynteza-s-plisni-vyrobi-ze-sklenikoveho-plynu-proteiny.html",
+    "status": "accepted",
+    "title": "CO2 k obědu: Umělá fotosyntéza s plísní vyrobí ze skleníkového plynu proteiny",
+    "source_name": "OSEL.cz",
+    "language": "cs",
+    "section": "veda",
+    "first_seen_at": "2026-12-13T11:54:22.545Z",
+    "score": 85,
+    "summary": "Vědci z Washington University in St. Louis vyvinuli technologii, která pomocí elektrokatalýzy přeměňuje oxid uhličitý na živnou půdu pro plíseň neurosporu. Výsledná biomasa obsahuje téměř 49 procent bílkovin a je hotová za týden.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-12T23:00:00.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/cataluna/barcelona/los-comuns-reprochan-puigdemont-su-defensa-declaracion-independencia-no-fue-ni-legal-ni-legitima_7072786_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:54:36.651Z"
+  },
+  {
+    "url": "https://www.20minutos.es/murcia/muere-un-hombre-45-anos-atropellado-por-un-camion-7-altura-santomera_7072784_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:54:36.651Z"
+  },
+  {
+    "url": "https://www.traveler.es/articulos/destinos-que-no-deberias-visitar-2027",
+    "status": "accepted",
+    "title": "Estos son los destinos que no deberías visitar en 2027",
+    "source_name": "Traveler.es",
+    "language": "es",
+    "section": "cestovani",
+    "first_seen_at": "2026-12-13T11:54:36.651Z",
+    "score": 45,
+    "summary": "Este artículo recomienda destinos que es mejor no visitar en 2027. Según el texto, la idea es evitar las aglomeraciones y los lugares más vistos. La lista propone varios destinos donde conviene no viajar este año.",
+    "summary_cs": "Článek doporučuje destinace, které se v roce 2027 raději nevyplatí navštívit. Důvodem je vyhnout se davům a nejnavštěvovanějším místům. Seznam uvádí několik míst, kam se letos nevyplatí cestovat.",
+    "b1_level": "A2",
+    "simplified": false,
+    "image_url": "https://media.traveler.es/photos/6b19400f473278a5110b61c1/master/pass/japon.jpg",
+    "article_published_at": "2026-12-13T11:38:41.000Z"
+  },
+  {
+    "url": "https://www.traveler.es/galerias/mejores-regalos-fitness-deportistas",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:54:36.651Z"
+  },
+  {
+    "url": "https://www.20minutos.es/deportes/futbol/joan-laporta-desvela-fichaje-frustrado-haaland-los-dos-queriamos-que-viniera-barca_7072777_0.html",
+    "status": "accepted",
+    "title": "Joan Laporta desvela del fichaje frustrado de Haaland: \"Los dos queríamos que viniera al Barça\"",
+    "source_name": "20minutos",
+    "language": "es",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T11:54:36.651Z",
+    "score": 40,
+    "summary": "Joan Laporta, presidente del FC Barcelona, ha contado que quiso fichar a Haaland. Según el título, él y otra persona querían que el jugador noruego llegara al club. Finalmente, el fichaje se frustró.",
+    "summary_cs": "Prezident FC Barcelony Joan Laporta prozradil, že se snažil přivést Haalanda. Podle titulku o tom chtěli oba, aby norský hráč přišel do klubu. Přestup nakonec ztroskotal.",
+    "b1_level": "B1",
+    "simplified": false,
+    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/09/6af1fbba630612-57124658.jpeg",
+    "article_published_at": "2026-12-13T11:35:18.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-convenios-firmados-este-ano-contemplan-una-subida-salarial-media-3-60-por-debajo-ipc_7072779_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:54:36.651Z"
+  },
+  {
+    "url": "https://www.xataka.com/medicina-y-salud/aurelio-rojas-cardiologo-quien-consume-chocolate-negro-vez-semana-tiene-8-riesgo-infarto",
+    "status": "accepted",
+    "title": "Aurelio Rojas, cardiólogo: \"Quien consume chocolate negro más de una vez por semana tiene un 8% menos riesgo de infarto\"",
+    "source_name": "Xataka",
+    "language": "es",
+    "section": "ai",
+    "first_seen_at": "2026-12-13T11:54:36.651Z",
+    "score": 80,
+    "summary": "Quien come chocolate negro más de una vez por semana tiene un 8 % menos de riesgo de sufrir una enfermedad arterial coronaria. Este dato procede de una revisión sistemática. El riesgo es menor que en quienes lo toman con menos frecuencia. El cardiólogo Aurelio Rojas comenta este resultado.",
+    "summary_cs": "Kdo jí hořkou čokoládu víckrát než jednou týdně, má o 8 % nižší riziko onemocnění koronárních tepen než ti, kdo ji jedí méně často. Údaj pochází ze systematického přehledu studií. Kardiolog Aurelio Rojas tento výsledek komentuje.",
+    "b1_level": "B2",
+    "simplified": true,
+    "image_url": "",
+    "article_published_at": "2026-12-13T11:31:20.000Z"
+  },
+  {
+    "url": "https://www.genbeta.com/espana/casa-park-guell-dos-cuentas-total-casi-3-000-pesetas-herencia-patrimonial-gaudi",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:54:49.482Z"
+  },
+  {
+    "url": "https://www.20minutos.es/tecnologia/actualidad/vuelta-analogico-kodak-volvera-fabricar-microfilms-para-conservar-informacion-prueba-ciberataques_7072772_0.html",
+    "status": "accepted",
+    "title": "Vuelta a lo analógico: Kodak volverá a los microfilms para conservar información a prueba de ciberataques",
+    "source_name": "20minutos",
+    "language": "es",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T11:54:49.482Z",
+    "score": 62,
+    "summary": "Kodak volverá a fabricar microfilms, un producto analógico que se ofrece a gobiernos, universidades, bibliotecas y museos. Se presenta como una forma segura de proteger su información contra los piratas informáticos.",
+    "summary_cs": "Kodak znovu začne vyrábět mikrofilmy, analogové médium, které nabízí vládám, univerzitám, knihovnám a muzeím. Má sloužit jako bezpečný způsob ochrany informací před hackery.",
+    "b1_level": "B1",
+    "simplified": false,
+    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/13/6b1e79e3293314-93469282.jpeg",
+    "article_published_at": "2026-12-13T11:21:56.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/nacional/pp-no-pondra-trabas-que-pnv-cc-formen-grupo-congreso-por-sus-vinculos-con-partido-clavijo_7072778_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:54:49.482Z"
+  },
+  {
+    "url": "https://www.20minutos.es/gente/investigan-exprincipe-andres-por-su-presunta-mediacion-entre-epstein-gadafi_7072774_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:54:49.482Z"
+  },
+  {
+    "url": "https://www.20minutos.es/andalucia/cordoba/adif-preve-inspeccionar-este-lunes-los-vagones-mas-afectados-tren-iryo-siniestrado-adamuz_7072770_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:54:49.482Z"
+  },
+  {
+    "url": "https://www.directoalpaladar.com/recetas-de-pescados-y-mariscos/vieiras-crema-marisco-entrante-toques-asiaticos-para-triunfar-mesa-navidad",
+    "status": "accepted",
+    "title": "Vieiras con crema de marisco: un entrante con toques asiáticos para triunfar en la mesa de Navidad",
+    "source_name": "Directo al Paladar",
+    "language": "es",
+    "section": "vareni",
+    "first_seen_at": "2026-12-13T11:54:49.482Z",
+    "score": 72,
+    "summary": "Las vieiras a la plancha, bien doradas, se sirven sobre una crema de marisco y parecen un plato de restaurante. La receta funciona con una bisque de langostinos o con una crema de marisco normal. El toque asiático viene de ingredientes típicos del sudeste de Asia, que se usan en currys y sopas de Tailandia, Malasia y Singapur.",
+    "summary_cs": "Opečené mořské hřebenatky podávané na krému z mořských plodů vypadají jako jídlo z restaurace. Recept funguje s krémovou polévkou z langustin i s běžnou krémovou polévkou z mořských plodů. Asijský nádech dodávají typické ingredience jihovýchodní Asie, které se používají v kari a polévkách z Thajska, Malajsie a Singapuru.",
+    "b1_level": "B1",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-13T11:01:23.000Z"
+  },
+  {
+    "url": "https://www.xataka.com/telecomunicaciones/eeuu-alucinan-fibra-10-gbps-espana-puedes-tenerla-25-euros-al-mes-hace-anos",
+    "status": "accepted",
+    "title": "Mientras en EEUU alucinan con la fibra de 10 Gbps, en España puedes tenerla por 25 euros al mes desde hace años",
+    "source_name": "Xataka",
+    "language": "es",
+    "section": "ai",
+    "first_seen_at": "2026-12-13T11:54:49.482Z",
+    "score": 50,
+    "summary": "El youtuber estadounidense Marques Brownlee se mostró sorprendido por una conexión de 10 Gbps, que permite subir y bajar archivos pesados en segundos. En Estados Unidos es un lujo. En España, en cambio, esta fibra se puede tener desde hace años por 25 euros al mes. Los operadores españoles están desplegando la tecnología XGS-PON.",
+    "summary_cs": "Americký youtuber Marques Brownlee byl nadšený z připojení 10 Gbps, díky kterému se těžké soubory nahrávají i stahují během sekund. V USA je to luxus. Ve Španělsku lze podle článku takové připojení mít už roky za 25 eur měsíčně. Tamní operátoři zavádějí technologii XGS-PON.",
+    "b1_level": "B2",
+    "simplified": true,
+    "image_url": "",
+    "article_published_at": "2026-12-13T11:01:22.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/internacional/capturan-vivo-tigre-que-se-escapo-un-zoo-india-tras-ocho-dias-intensa-busqueda-con-drones-elefantes_7072765_0.html",
+    "status": "accepted",
+    "title": "Capturan vivo al tigre que se escapó de un zoo tras ocho días de intensa búsqueda con drones y elefantes",
+    "source_name": "20minutos",
+    "language": "es",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T11:55:03.799Z",
+    "score": 70,
+    "summary": "Tras ocho días de búsqueda intensa con drones y elefantes, el tigre que se escapó de un zoo fue capturado vivo. Es un macho de 12 años y fue inmovilizado de forma segura con un arma de dardos tranquilizantes. Ahora se encuentra bajo observación veterinaria.",
+    "summary_cs": "Po osmi dnech intenzivního pátrání pomocí dronů a slonů byl tygr, který utekl ze zoo, chycen živý. Je to samec ve věku 12 let, který byl bezpečně znehybněn šipkou s uspávacím dartem. Nyní je pod veterinárním dohledem.",
+    "b1_level": "B1",
+    "simplified": false,
+    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/13/6b1e737f9550d3-99482580.jpeg",
+    "article_published_at": "2026-12-13T11:00:25.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/ofertas-descuentos/correr-plegar-olvidar-esta-cinta-para-andar-correr-cabe-un-rincon-elimina-excusas-para-hacer-ejercicio_7072442_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:55:03.799Z"
+  },
+  {
+    "url": "https://www.20minutos.es/viajes/rutas/extraordinaria-ruta-cana-cabarrus-hora-madrid-pasa-canal-siglo-xviii-plena-sierra_7052392_0.html",
+    "status": "accepted",
+    "title": "La extraordinaria ruta a una hora de Madrid que pasa por un canal del siglo XVIII en plena sierra",
+    "source_name": "20minutos Viajes",
+    "language": "es",
+    "section": "cestovani",
+    "first_seen_at": "2026-12-13T11:55:03.799Z",
+    "score": 80,
+    "summary": "Existe una ruta ideal para escapar del bullicio de Madrid, a solo una hora de la capital. El camino atraviesa un canal hidráulico de 300 años de antigüedad. La ruta se encuentra en pleno sistema montañoso.",
+    "summary_cs": "Existuje ideální trasa, jak uniknout ruchu Madridu, jen hodinu od hlavního města. Vede přes vodohospodářský kanál starý 300 let. Trasa se nachází uprostřed horského pásma.",
+    "b1_level": "B2",
+    "simplified": true,
+    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/10/23/6adaf48e0397a5-10003995.jpeg",
+    "article_published_at": "2026-12-13T11:00:00.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/viajes/destinos/mercadillo-navideno-austria-llega-funicular-ofrece-vistas-espectaculares_7072754_0.html",
+    "status": "accepted",
+    "title": "El mercadillo navideño de Austria al que se llega en funicular y ofrece unas vistas espectaculares",
+    "source_name": "20minutos",
+    "language": "es",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T11:55:03.799Z",
+    "score": 75,
+    "summary": "La ciudad de Innsbruck, en Austria, ofrece hasta siete mercadillos navideños. Se puede llegar a uno de ellos en funicular, y sus vistas son espectaculares. Son una buena forma de disfrutar de estas fechas.",
+    "summary_cs": "Rakouské město Innsbruck nabízí až sedm vánočních trhů. K jednomu z nich se lze dostat lanovkou a výhledy jsou úchvatné. Trhy jsou dobrým způsobem, jak si tyto svátky užít.",
+    "b1_level": "B1",
+    "simplified": false,
+    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/13/6b1e6e92deb7c0-66030602.png",
+    "article_published_at": "2026-12-13T10:58:11.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/internacional/putin-asegura-que-misil-intercontinental-sarmat-esta-operativo-desde-hace-un-par-meses_7072764_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:55:03.799Z"
+  },
+  {
+    "url": "https://www.20minutos.es/ciencia/nuevo-estudio-identificado-sistema-construyeron-piramides-egipcias-todo-gira-torno-rampas_7072759_0.html",
+    "status": "accepted",
+    "title": "Identificado el sistema con el que se construyeron las pirámides egipcias: \"Todo gira en torno a las rampas\"",
+    "source_name": "20minutos",
+    "language": "es",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T11:55:03.799Z",
+    "score": 85,
+    "summary": "Los autores explican cómo los antiguos egipcios levantaron enormes bloques de piedra. Usaron rampas en zigzag. Estas rampas estaban sostenidas por plataformas de piedra temporales.",
+    "summary_cs": "Autoři vysvětlují, jak staří Egypťané zvedali obrovské kamenné bloky. Používali cikcakovité rampy. Tyto rampy byly podepřeny dočasnými kamennými plošinami.",
+    "b1_level": "B2",
+    "simplified": true,
+    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/05/21/6a0f241b9c76c6-62525417.jpeg",
+    "article_published_at": "2026-12-13T10:51:28.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/castilla-y-leon/salamanca/vuelco-un-camion-portacoches-obliga-cortar-66-bejar_7072763_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:55:03.799Z"
+  },
+  {
+    "url": "https://muyinteresante.okdiario.com/bazar/la-television-oled-de-48-pulgadas-de-lg-estrena-una-rebaja-record-justo-antes-de-navidad.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:55:17.287Z"
+  },
+  {
+    "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bce-subira-los-tipos-interes-hasta-2-75-su-reunion-este-jueves-segun-los-analistas_7072762_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:55:17.287Z"
+  },
+  {
+    "url": "https://www.xataka.com/movilidad/sandra-gomez-directora-producto-renault-clave-no-tamano-bateria-disenar-tamano-adecuado-para-cada-tipo-coche",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:55:17.287Z"
+  },
+  {
+    "url": "https://www.xataka.com/empresas-y-economia/europa-sabe-como-sera-euro-digital-ahora-falta-que-explique-querremos",
+    "status": "accepted",
+    "title": "Europa ya sabe cómo será el euro digital. Ahora falta que explique para qué lo querremos",
+    "source_name": "Xataka",
+    "language": "es",
+    "section": "ai",
+    "first_seen_at": "2026-12-13T11:55:17.287Z",
+    "score": 55,
+    "summary": "Europa ya ha decidido cómo será el euro digital. Un acuerdo de esta semana establece que su aceptación será obligatoria en casi todos los comercios. Sus servicios básicos serán gratuitos. Lo que falta es explicar para qué lo necesitaremos.",
+    "summary_cs": "Evropa už ví, jak bude vypadat digitální euro. Dohoda z tohoto týdne stanoví, že ho bude muset přijímat téměř každý obchod. Základní služby budou zdarma. Zbývá vysvětlit, k čemu ho budeme potřebovat.",
+    "b1_level": "B2",
+    "simplified": true,
+    "image_url": "",
+    "article_published_at": "2026-12-13T10:01:24.000Z"
+  },
+  {
+    "url": "https://www.genbeta.com/internacional/enterraron-coche-nuevo-capsula-tiempo-1975-medio-siglo-despues-rescataron-han-conseguido-arrancarlo",
+    "status": "accepted",
+    "title": "Enterraron un coche nuevo en una cápsula del tiempo en 1975. Medio siglo después lo rescataron y han conseguido arrancarlo",
+    "source_name": "Genbeta",
+    "language": "es",
+    "section": "ai",
+    "first_seen_at": "2026-12-13T11:55:17.287Z",
+    "score": 80,
+    "summary": "Un Chevrolet Vega amarillo de 1975 fue levantado con una grúa en Seward (Nebraska) tras medio siglo enterrado. El coche estaba en una bóveda de hormigón junto a una moto Kawasaki y cartas de los vecinos para leerlas dentro de cincuenta años. El comerciante local Harold Davisson impulsó la cápsula, y el coche ha conseguido arrancar.",
+    "summary_cs": "Žlutý Chevrolet Vega z roku 1975 byl jeřábem vytažen v Seward (Nebraska) po půl století zakopaný. Auto leželo v betonové klenbě spolu s motorkou Kawasaki a dopisy, které měli místní obyvatelé přečíst za padesát let. Místní obchodník Harold Davisson kapsli prosadil a podařilo se auto nastartovat.",
+    "b1_level": "B1",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-13T10:01:24.000Z"
+  },
+  {
+    "url": "https://muyinteresante.okdiario.com/ciencia/descubren-ave-jurasico-dientes-dinosaurio-150-millones-anos.html",
+    "status": "accepted",
+    "title": "Un fósil del Jurásico revela que algunas de las primeras aves eran depredadores terrestres con dientes aserrados como los del Velociraptor",
+    "source_name": "Muy Interesante",
+    "language": "es",
+    "section": "veda",
+    "first_seen_at": "2026-12-13T11:55:17.287Z",
+    "score": 85,
+    "summary": "Un fósil del Jurásico muestra un ave carnívora pequeña con dientes aserrados. Sus patas estaban adaptadas para correr. El hallazgo, comparable a los dientes del Velociraptor, cuestiona las teorías sobre el origen del vuelo.",
+    "summary_cs": "Fosilie z jury ukazuje malého masožravého ptáka s pilovitými zuby. Jeho nohy byly přizpůsobeny běhu. Nález, srovnatelný se zuby velociraptora, zpochybňuje teorie o původu letu.",
+    "b1_level": "B2",
+    "simplified": true,
+    "image_url": "",
+    "article_published_at": "2026-12-13T09:59:00.000Z"
+  },
+  {
+    "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:55:23.600Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:55:23.600Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/c84gnwg5nzgxo?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:55:23.600Z"
+  },
+  {
+    "url": "https://www.theguardian.com/uk-news/2026/dec/13/richer-areas-asylum-seekers-andy-burnham-plan-hmo-britain",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:55:23.600Z"
+  },
+  {
+    "url": "https://www.bonappetit.com/story/easy-dinners-our-editors-make-with-marinara",
+    "status": "accepted",
+    "title": "5 Easy Ways Our Editors Turn a Jar of Marinara Into Dinner",
+    "source_name": "Bon Appétit",
+    "language": "en",
+    "section": "vareni",
+    "first_seen_at": "2026-12-13T11:55:23.600Z",
+    "score": 55,
+    "summary": "The editors share five shortcut ideas for turning a jar of marinara sauce into a quick dinner, including a weeknight ragù and a gochujang chicken parm.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://assets.bonappetit.com/photos/6b19c0dcc2b69ec58a3348e1/master/pass/WellStocked_Marinara.gif",
+    "article_published_at": "2026-12-13T11:00:00.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:55:23.600Z"
+  },
+  {
+    "url": "https://www.theguardian.com/science/2026/dec/13/weight-loss-drug-patients-mounjaro-surgery-ozempic-breast",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:55:23.600Z"
+  },
+  {
+    "url": "https://www.cntraveler.com/story/the-8-biggest-wellness-travel-trends-of-2027",
+    "status": "accepted",
+    "title": "The 8 Biggest Wellness Travel Trends of 2027",
+    "source_name": "Condé Nast Traveler",
+    "language": "en",
+    "section": "cestovani",
+    "first_seen_at": "2026-12-13T11:55:23.600Z",
+    "score": 60,
+    "summary": "The article presents eight wellness travel trends for 2027, including nervous system recovery retreats and scholarly symposiums focused on mind-body balance.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://media.cntraveler.com/photos/6b1af7b6c9a2528d2bbc78a7/master/pass/CHS%20Final-0044.jpeg",
+    "article_published_at": "2026-12-13T10:00:00.000Z"
+  },
+  {
+    "url": "https://www.cntraveler.com/story/the-best-restaurants-in-sao-paulo-south-americas-ever-changing-food-city",
+    "status": "accepted",
+    "title": "The Best Restaurants in São Paulo—South America’s Ever-Changing Food City",
+    "source_name": "Condé Nast Traveler",
+    "language": "en",
+    "section": "cestovani",
+    "first_seen_at": "2026-12-13T11:55:23.600Z",
+    "score": 65,
+    "summary": "São Paulo is described as South America's ever-changing food city, with restaurants serving elevated Brazilian classics and fusion dishes that celebrate the city's diasporas.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://media.cntraveler.com/photos/6b1c6663473b1109b15aa5c8/master/pass/Untitled%20Design%20(20).png",
+    "article_published_at": "2026-12-13T10:00:00.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cqkg5xx2w82zo?at_medium=RSS&at_campaign=rss",
+    "status": "accepted",
+    "title": "Folic acid's addition to white flour may now save lives, says dad of boy with spina bifida",
+    "source_name": "BBC News",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-13T11:55:23.600Z",
+    "score": 75,
+    "summary": "Food producers must now add folic acid to non-wholemeal flour after experts recommended the move, which a father of a boy with spina bifida says may save lives.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9456/live/f03dbeb0-f6c3-11f1-a0d7-0f0244e4c0d4.jpg",
+    "article_published_at": "2026-12-13T06:27:44.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-13T11:55:23.600Z"
   }
 ]
