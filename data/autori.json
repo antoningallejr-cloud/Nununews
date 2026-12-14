@@ -22,7 +22,7 @@
         "perex": "Když jsem si myslel, že letos už mě nic nepřekvapí (koneckonců zbývají jen tři týdny do Silvestra), otevřu si Echo24 a nestačím se divit: Babiš hovoří o myšlence založit státní banku, která by konkurovala těm komerčním…"
       }
     ],
-    "zkontrolovano_at": "2026-12-14T12:32:52.448Z"
+    "zkontrolovano_at": "2026-12-14T18:14:52.111Z"
   },
   {
     "poradi": 2,
@@ -47,7 +47,7 @@
         "perex": "A talk from a year ago, revisited the week the agent got a face"
       }
     ],
-    "zkontrolovano_at": "2026-12-14T12:32:52.448Z"
+    "zkontrolovano_at": "2026-12-14T18:14:52.111Z"
   },
   {
     "poradi": 3,
@@ -72,7 +72,7 @@
         "perex": "O komplimentech, které z cizího rozhodnutí dělají hrdinský příběh."
       }
     ],
-    "zkontrolovano_at": "2026-12-14T12:32:52.448Z"
+    "zkontrolovano_at": "2026-12-14T18:14:52.111Z"
   },
   {
     "poradi": 4,
@@ -97,7 +97,7 @@
         "perex": "I’m back on schizogram again."
       }
     ],
-    "zkontrolovano_at": "2026-12-14T12:32:52.448Z"
+    "zkontrolovano_at": "2026-12-14T18:14:52.111Z"
   },
   {
     "poradi": 5,
@@ -122,12 +122,18 @@
         "perex": "Notes on three fixed-lens camera lines"
       }
     ],
-    "zkontrolovano_at": "2026-12-14T12:32:52.448Z"
+    "zkontrolovano_at": "2026-12-14T18:14:52.111Z"
   },
   {
     "poradi": 6,
     "name": "Pluralistic (Cory Doctorow)",
     "prispevky": [
+      {
+        "nazev": "Daddy-Daughter podcast, 2026 edition",
+        "odkaz": "https://pluralistic.net/2026/12/14/filial-piety-2/",
+        "vydano": "2026-12-14T15:54:20.000Z",
+        "perex": "Daddy-daughter podcast, 2026 edition: A parenting time-series."
+      },
       {
         "nazev": "The Darth Vader MBA enshittified Windows Solitaire",
         "odkaz": "https://pluralistic.net/2026/12/12/vaderism/",
@@ -139,14 +145,8 @@
         "odkaz": "https://pluralistic.net/2026/12/10/wouldja-like-to-buy-an-o/",
         "vydano": "2026-12-10T09:20:33.000Z",
         "perex": "Sometimes, the spammers are the (unsympathetic) victims, too."
-      },
-      {
-        "nazev": "2027's public domain is a MONSTER",
-        "odkaz": "https://pluralistic.net/2026/12/09/drac-frank-jek/",
-        "vydano": "2026-12-09T10:24:35.000Z",
-        "perex": "This is what they took from you."
       }
     ],
-    "zkontrolovano_at": "2026-12-14T12:32:52.448Z"
+    "zkontrolovano_at": "2026-12-14T18:14:52.111Z"
   }
 ]
