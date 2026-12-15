@@ -544,5 +544,75 @@
     "strana": 20,
     "polozek": 11,
     "zpracovano_at": "2026-12-15T09:56:50.218Z"
+  },
+  {
+    "letak_id": "3606754",
+    "slug": "51sm_akcni_letak",
+    "strana": 17,
+    "polozek": 15,
+    "zpracovano_at": "2026-12-15T11:38:36.834Z"
+  },
+  {
+    "letak_id": "3606754",
+    "slug": "51sm_akcni_letak",
+    "strana": 18,
+    "polozek": 0,
+    "zpracovano_at": "2026-12-15T11:38:36.834Z"
+  },
+  {
+    "letak_id": "3606754",
+    "slug": "51sm_akcni_letak",
+    "strana": 21,
+    "polozek": 12,
+    "zpracovano_at": "2026-12-15T11:38:36.834Z"
+  },
+  {
+    "letak_id": "3606754",
+    "slug": "51sm_akcni_letak",
+    "strana": 22,
+    "polozek": 0,
+    "zpracovano_at": "2026-12-15T11:38:36.834Z"
+  },
+  {
+    "letak_id": "3606754",
+    "slug": "51sm_akcni_letak",
+    "strana": 23,
+    "polozek": 3,
+    "zpracovano_at": "2026-12-15T11:38:36.834Z"
+  },
+  {
+    "letak_id": "3606754",
+    "slug": "51sm_akcni_letak",
+    "strana": 24,
+    "polozek": 15,
+    "zpracovano_at": "2026-12-15T11:38:36.834Z"
+  },
+  {
+    "letak_id": "3606754",
+    "slug": "51sm_akcni_letak",
+    "strana": 25,
+    "polozek": 18,
+    "zpracovano_at": "2026-12-15T11:38:36.834Z"
+  },
+  {
+    "letak_id": "3606754",
+    "slug": "51sm_akcni_letak",
+    "strana": 26,
+    "polozek": 16,
+    "zpracovano_at": "2026-12-15T11:38:36.834Z"
+  },
+  {
+    "letak_id": "3606754",
+    "slug": "51sm_akcni_letak",
+    "strana": 27,
+    "polozek": 13,
+    "zpracovano_at": "2026-12-15T11:38:36.834Z"
+  },
+  {
+    "letak_id": "3606754",
+    "slug": "51sm_akcni_letak",
+    "strana": 28,
+    "polozek": 17,
+    "zpracovano_at": "2026-12-15T11:38:36.834Z"
   }
 ]
