@@ -22,7 +22,7 @@
         "perex": "Když jsem si myslel, že letos už mě nic nepřekvapí (koneckonců zbývají jen tři týdny do Silvestra), otevřu si Echo24 a nestačím se divit: Babiš hovoří o myšlence založit státní banku, která by konkurovala těm komerčním…"
       }
     ],
-    "zkontrolovano_at": "2026-12-15T18:24:37.240Z"
+    "zkontrolovano_at": "2026-12-16T05:35:00.770Z"
   },
   {
     "poradi": 2,
@@ -47,7 +47,7 @@
         "perex": "A talk from a year ago, revisited the week the agent got a face"
       }
     ],
-    "zkontrolovano_at": "2026-12-15T18:24:37.240Z"
+    "zkontrolovano_at": "2026-12-16T05:35:00.770Z"
   },
   {
     "poradi": 3,
@@ -72,7 +72,7 @@
         "perex": "O komplimentech, které z cizího rozhodnutí dělají hrdinský příběh."
       }
     ],
-    "zkontrolovano_at": "2026-12-15T18:24:37.240Z"
+    "zkontrolovano_at": "2026-12-16T05:35:00.770Z"
   },
   {
     "poradi": 4,
@@ -97,7 +97,7 @@
         "perex": "I’m back on schizogram again."
       }
     ],
-    "zkontrolovano_at": "2026-12-15T18:24:37.240Z"
+    "zkontrolovano_at": "2026-12-16T05:35:00.770Z"
   },
   {
     "poradi": 5,
@@ -122,12 +122,18 @@
         "perex": "Notes on three fixed-lens camera lines"
       }
     ],
-    "zkontrolovano_at": "2026-12-15T18:24:37.240Z"
+    "zkontrolovano_at": "2026-12-16T05:35:00.770Z"
   },
   {
     "poradi": 6,
     "name": "Pluralistic (Cory Doctorow)",
     "prispevky": [
+      {
+        "nazev": "Fixing the world without being a buzzkill",
+        "odkaz": "https://pluralistic.net/2026/12/15/hoa/",
+        "vydano": "2026-12-15T21:31:16.000Z",
+        "perex": "If I can't dance…"
+      },
       {
         "nazev": "Daddy-Daughter podcast, 2026 edition",
         "odkaz": "https://pluralistic.net/2026/12/14/filial-piety-2/",
@@ -139,14 +145,8 @@
         "odkaz": "https://pluralistic.net/2026/12/12/vaderism/",
         "vydano": "2026-12-12T19:01:54.000Z",
         "perex": "Benevolent dictators don't exist."
-      },
-      {
-        "nazev": "Swindle or scam",
-        "odkaz": "https://pluralistic.net/2026/12/10/wouldja-like-to-buy-an-o/",
-        "vydano": "2026-12-10T09:20:33.000Z",
-        "perex": "Sometimes, the spammers are the (unsympathetic) victims, too."
       }
     ],
-    "zkontrolovano_at": "2026-12-15T18:24:37.240Z"
+    "zkontrolovano_at": "2026-12-16T05:35:00.770Z"
   }
 ]
