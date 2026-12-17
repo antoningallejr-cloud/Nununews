@@ -5,12 +5,12 @@
     "serie": "XKCD",
     "autor": "Randall Munroe",
     "archiv_url": "https://xkcd.com/archive/",
-    "nazev": "Christmas Shipping",
-    "odkaz": "https://store.xkcd.com/",
-    "obrazek_url": "https://imgs.xkcd.com/store_news/news_christmas_2026_2x.png",
-    "popisek": "xkcd store news",
-    "vydano": "2026-12-10T00:00:00.000Z",
-    "zkontrolovano_at": "2026-12-16T11:39:06.658Z"
+    "nazev": "Internet Friends",
+    "odkaz": "https://xkcd.com/3338/",
+    "obrazek_url": "https://imgs.xkcd.com/comics/internet_friends.png",
+    "popisek": "Hello, internet friends.",
+    "vydano": "2026-12-16T00:00:00.000Z",
+    "zkontrolovano_at": "2026-12-17T05:38:05.425Z"
   },
   {
     "klic": "smbc",
@@ -18,12 +18,12 @@
     "serie": "SMBC",
     "autor": "Zach Weinersmith",
     "archiv_url": "https://www.smbc-comics.com/",
-    "nazev": "AAA",
-    "odkaz": "https://www.smbc-comics.com/comic/aaa-2",
-    "obrazek_url": "https://www.smbc-comics.com/comics/1797299037-20261215.webp",
-    "popisek": "He also starts yelling about how he's flying whenever he gets on a plane.",
-    "vydano": "2026-12-15T16:20:00.000Z",
-    "zkontrolovano_at": "2026-12-16T11:39:06.658Z"
+    "nazev": "Hook",
+    "odkaz": "https://www.smbc-comics.com/comic/hook-2",
+    "obrazek_url": "https://www.smbc-comics.com/comics/1797388294-20261216.webp",
+    "popisek": "The monster is appalled.",
+    "vydano": "2026-12-16T16:30:00.000Z",
+    "zkontrolovano_at": "2026-12-17T05:38:05.425Z"
   },
   {
     "klic": "avian",
@@ -31,11 +31,11 @@
     "serie": "Avian Intelligence",
     "autor": "David Revoy",
     "archiv_url": "https://www.peppercarrot.com/en/webcomics/miniFantasyTheater__Avian-Intelligence.html",
-    "nazev": "82. Problem solved",
-    "odkaz": "https://www.peppercarrot.com/en/miniFantasyTheater/082.html",
-    "obrazek_url": "https://www.peppercarrot.com/0_sources/miniFantasyTheater/low-res/en_082_miniFantasyTheater.jpg",
+    "nazev": "83. Rogue Avian Intelligence",
+    "odkaz": "https://www.peppercarrot.com/en/miniFantasyTheater/083.html",
+    "obrazek_url": "https://www.peppercarrot.com/0_sources/miniFantasyTheater/low-res/en_083_miniFantasyTheater.jpg",
     "popisek": "",
-    "vydano": "2026-12-09T18:30:00.000Z",
-    "zkontrolovano_at": "2026-12-16T11:39:06.658Z"
+    "vydano": "2026-12-16T18:30:00.000Z",
+    "zkontrolovano_at": "2026-12-17T05:38:05.425Z"
   }
 ]

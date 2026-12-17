@@ -22,7 +22,7 @@
         "perex": "Levent Alpöge, onen mladý Turkoameričan, který ve spolupráci s AI vyřešil Riemannovu hypotézu, ohlásil další balík významných výsledků. Vlasteneckého Čecha mezi nimi může potěšit Vojtova domněnka, i když Paul Vojta…"
       }
     ],
-    "zkontrolovano_at": "2026-12-16T11:39:06.658Z"
+    "zkontrolovano_at": "2026-12-17T05:38:05.425Z"
   },
   {
     "poradi": 2,
@@ -47,7 +47,7 @@
         "perex": "A talk from a year ago, revisited the week the agent got a face"
       }
     ],
-    "zkontrolovano_at": "2026-12-16T11:39:06.658Z"
+    "zkontrolovano_at": "2026-12-17T05:38:05.425Z"
   },
   {
     "poradi": 3,
@@ -72,7 +72,7 @@
         "perex": "O komplimentech, které z cizího rozhodnutí dělají hrdinský příběh."
       }
     ],
-    "zkontrolovano_at": "2026-12-16T11:39:06.658Z"
+    "zkontrolovano_at": "2026-12-17T05:38:05.425Z"
   },
   {
     "poradi": 4,
@@ -97,7 +97,7 @@
         "perex": "I’m back on schizogram again."
       }
     ],
-    "zkontrolovano_at": "2026-12-16T11:39:06.658Z"
+    "zkontrolovano_at": "2026-12-17T05:38:05.425Z"
   },
   {
     "poradi": 5,
@@ -122,12 +122,18 @@
         "perex": "Notes on three fixed-lens camera lines"
       }
     ],
-    "zkontrolovano_at": "2026-12-16T11:39:06.658Z"
+    "zkontrolovano_at": "2026-12-17T05:38:05.425Z"
   },
   {
     "poradi": 6,
     "name": "Pluralistic (Cory Doctorow)",
     "prispevky": [
+      {
+        "nazev": "More of something worse",
+        "odkaz": "https://pluralistic.net/2026/12/16/see-you-in-2027/",
+        "vydano": "2026-12-16T22:54:32.000Z",
+        "perex": "Market power plus automation equals enshittification."
+      },
       {
         "nazev": "Fixing the world without being a buzzkill",
         "odkaz": "https://pluralistic.net/2026/12/15/hoa/",
@@ -139,14 +145,8 @@
         "odkaz": "https://pluralistic.net/2026/12/14/filial-piety-2/",
         "vydano": "2026-12-14T15:54:20.000Z",
         "perex": "Daddy-daughter podcast, 2026 edition: A parenting time-series."
-      },
-      {
-        "nazev": "The Darth Vader MBA enshittified Windows Solitaire",
-        "odkaz": "https://pluralistic.net/2026/12/12/vaderism/",
-        "vydano": "2026-12-12T19:01:54.000Z",
-        "perex": "Benevolent dictators don't exist."
       }
     ],
-    "zkontrolovano_at": "2026-12-16T11:39:06.658Z"
+    "zkontrolovano_at": "2026-12-17T05:38:05.425Z"
   }
 ]
