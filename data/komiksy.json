@@ -10,7 +10,7 @@
     "obrazek_url": "https://imgs.xkcd.com/comics/monthly.png",
     "popisek": "I don't see why they say to do a test restore from backup so often. A lot of the time it doesn't work and we lose everything!",
     "vydano": "2026-12-18T00:00:00.000Z",
-    "zkontrolovano_at": "2026-12-19T11:22:47.081Z"
+    "zkontrolovano_at": "2026-12-19T17:24:03.337Z"
   },
   {
     "klic": "smbc",
@@ -18,12 +18,12 @@
     "serie": "SMBC",
     "autor": "Zach Weinersmith",
     "archiv_url": "https://www.smbc-comics.com/",
-    "nazev": "Ethics",
-    "odkaz": "https://www.smbc-comics.com/comic/ethics-10",
-    "obrazek_url": "https://www.smbc-comics.com/comics/1797564336-20261218.webp",
-    "popisek": "Deontologists would make great kidnappers, but they're not allowed to :/",
-    "vydano": "2026-12-18T16:20:00.000Z",
-    "zkontrolovano_at": "2026-12-19T11:22:47.081Z"
+    "nazev": "Below",
+    "odkaz": "https://www.smbc-comics.com/comic/below-2",
+    "obrazek_url": "https://www.smbc-comics.com/comics/1797644705-20261219.webp",
+    "popisek": "Panel 4 is the greatest animal drawing of my career.",
+    "vydano": "2026-12-19T16:20:00.000Z",
+    "zkontrolovano_at": "2026-12-19T17:24:03.337Z"
   },
   {
     "klic": "avian",
@@ -36,6 +36,6 @@
     "obrazek_url": "https://www.peppercarrot.com/0_sources/miniFantasyTheater/low-res/en_083_miniFantasyTheater.jpg",
     "popisek": "",
     "vydano": "2026-12-16T18:30:00.000Z",
-    "zkontrolovano_at": "2026-12-19T11:22:47.081Z"
+    "zkontrolovano_at": "2026-12-19T17:24:03.337Z"
   }
 ]
