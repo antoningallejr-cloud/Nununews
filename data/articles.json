@@ -109406,5 +109406,623 @@
     "url": "https://www.nature.com/articles/s41598-026-85155-x",
     "status": "rejected",
     "first_seen_at": "2026-12-20T17:36:53.987Z"
+  },
+  {
+    "url": "https://prazsky.denik.cz/zpravy-region/policie-kvuli-podezrelemu-zavazadlu-vyklizi-hlavni-nadrazi-v-praze/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:19:38.880Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/sport/ostatni-sporty/hazena-mistrovstvi-evropy-v-hazene-me_2612202057_ssi",
+    "status": "accepted",
+    "title": "Na mistrovství Evropy triumfovaly podruhé v historii házenkářky Francie. Ve finále porazily Německo 28:18",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-20T20:19:38.880Z",
+    "score": 80,
+    "summary": "Házenkářky Francie vyhrály mistrovství Evropy podruhé v historii, když ve finále v Katovicích porazily Německo 28:18. Bronz získalo Maďarsko po vítězství 41:38 po prodloužení nad obhájkyněmi titulu Norkami.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/uploader/profimedia-116174215_261220-204950_ssi.jpg?itok=S2glheGb",
+    "article_published_at": "2026-12-20T20:07:00.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/zimni-sporty/velke-gesto-fair-play-lyzar-se-po-stihaci-jizde-vzdal-druheho-mista/",
+    "status": "accepted",
+    "title": "Velké gesto fair play. Lyžař se po stíhací jízdě vzdal druhého místa",
+    "source_name": "Deník.cz",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-20T20:19:38.880Z",
+    "score": 88,
+    "summary": "Francouzský lyžař Antoine Azzolin se dobrovolně vzdal druhého místa ve slalomu Světového poháru ve Val d'Isere poté, co záběry odhalily, že ve druhém kole minul branku. Jde o příklad férového jednání ve sportu.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.denik.cz/images/api/image/1366x768/d8a/d8aaaf70-fcb9-43d5-90c1-b5e182a84162.jpeg",
+    "article_published_at": "2026-12-20T20:05:52.000Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/o-kompetencni-zalobe-prezidenta-ustavni-soud-mohl-rozhodnout-v-lednu-rekl-baxa_2612202035_bod",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:19:38.880Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/ciste-vylohy-pro-exoticke-betlemy-v-merine-chystaji-jejich-vystavu-letos-se_2612202019_aln",
+    "status": "accepted",
+    "title": "Čisté výlohy pro exotické betlémy. V Měříně chystají jejich výstavu, letos se ukáže 105 kusů",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-20T20:19:38.880Z",
+    "score": 72,
+    "summary": "Ve výlohách v centru Měřína na Žďársku se opět představí exotické betlémy sběratelky Petry Zemánkové. Letos vystaví přes sto nových kusů a s přípravou jí pomohly kamarádky.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/uploader/whatsapp_image_2026-_261220-151210_aln_1.jpeg?itok=HZabKvDZ",
+    "article_published_at": "2026-12-20T19:19:00.000Z"
+  },
+  {
+    "url": "https://cc.cz/vyresi-splichani-ze-zachodu-i-nesrozumitelne-mumlani-internet-se-zblaznil-do-nove-modelu-od-openai/",
+    "status": "accepted",
+    "title": "Vyřeší šplíchání ze záchodu i nesrozumitelné mumlání. Internet se zbláznil do nového modelu od OpenAI",
+    "source_name": "CzechCrunch",
+    "language": "cs",
+    "section": "ai",
+    "first_seen_at": "2026-12-20T20:19:38.880Z",
+    "score": 45,
+    "summary": "OpenAI vydala model GPT-6.3 Astra, který jako první rozumí zvuku a videu a dokáže na úkolu pracovat přes den. Sítě ho podle článku testují po svém.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-20T19:00:12.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/cesko/podle-baxy-by-ustavni-soud-mohl-o-kompetencni-zalobe-rozhodnout-v-lednu/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:19:38.880Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/sport/hokej/bili-tygri-liberec-hc-vitkovice-hokej-tipsport-extraliga_2612201957_ssi",
+    "status": "accepted",
+    "title": "Hokejisté Liberce porazili na domácím ledě Vítkovice 4:2. Dva góly vstřelil útočník Rychlovský",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-20T20:19:38.880Z",
+    "score": 68,
+    "summary": "Hokejisté Liberce porazili na domácím ledě Vítkovice a vyhráli třetí z posledních čtyř zápasů extraligy. Útočník Rychlovský vstřelil dva góly a Bílí Tygři v druhé třetině skórovali čtyřikrát.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/uploader/profimedia-116125511_261220-194709_ssi.jpg?itok=aJaeNLQw",
+    "article_published_at": "2026-12-20T18:57:00.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/ostatni-fotbal/bundesliga-union-berlin-hoffenheim-vladimir-coufal-gol-ohlasy-adam-hlozek-robin-hranac/",
+    "status": "accepted",
+    "title": "Neuvěřitelný gól! Z Coufalovy trefy šílí po celém světě. K výhře pomohl i Hložek",
+    "source_name": "Deník.cz",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-20T20:19:38.880Z",
+    "score": 62,
+    "summary": "Vladimír Coufal vstřelil pozoruhodný gól, který pomohl Hoffenheimu k vítězství 5:1 na hřišti Unionu Berlín. K výhře přispěl i Adam Hložek.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.denik.cz/images/api/image/1366x768/e16/e1687dfc-f494-45d6-83cd-a0b21cb1cadf.jpeg",
+    "article_published_at": "2026-12-20T18:53:54.000Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/koprivnice-zachova-autobusove-spoje-do-okrajovych-casti-mesta-posili-linku-do_2612201952_aln",
+    "status": "accepted",
+    "title": "Kopřivnice zachová autobusové spoje do okrajových částí města, posílí linku do Lubiny",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-20T20:19:38.880Z",
+    "score": 70,
+    "summary": "Kopřivnická radnice bude i v příštím roce vypravovat autobusy do některých místních částí a posílí linku do Lubiny. Cílem je ulehčit dopravu například lidem ze sídlišť, protože ve městě nefunguje hromadná doprava.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/uploader/zuj_4131_250102-123853_zuj.jpg?itok=Gaf0X-pY",
+    "article_published_at": "2026-12-20T18:52:00.000Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-svet/francouzskym-obchodnikum-pred-vanocemi-klesaji-trzby-na-vine-jsou-protesty_2612201934_bod",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:19:38.880Z"
+  },
+  {
+    "url": "https://mobilmania.zive.cz/clanky/chatgpt-konecne-miri-na-apple-watch-klasicky-chat-chybi-na-zapesti-se-hlasi-agenti-dots/sc-3-a-1365921/default.aspx",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:19:38.880Z"
+  },
+  {
+    "url": "https://www.denik.cz/hokej/chicago-uctilo-pamatku-golmana-niemiho-za-umrti-muze-nestastna-nahoda/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:19:38.880Z"
+  },
+  {
+    "url": "https://www.denik.cz/kultura/helena-vondrackova-skoncila-v-nemocnici-koncert-v-lucerne-musela-odlozit/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:19:38.880Z"
+  },
+  {
+    "url": "https://avmania.zive.cz/nasli-jsme-nejlepsi-vanocni-filmy-vsechny-si-muzete-pustit-online-2026",
+    "status": "accepted",
+    "title": "32 nejlepších vánočních filmů online: Od Pelíšků až po Smrtonosnou past. Víme, kde si je můžete pustit",
+    "source_name": "Živě.cz",
+    "language": "cs",
+    "section": "ai",
+    "first_seen_at": "2026-12-20T20:19:38.880Z",
+    "score": 55,
+    "summary": "Článek nabízí přehled 32 nejlepších vánočních filmů, od Pelíšků až po Smrtonosnou past. U každého filmu uvádí, kde si ho lze pustit online.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-20T17:45:00.000Z"
+  },
+  {
+    "url": "https://prazsky.denik.cz/fotbal-prvni-liga/sparta-praha-chance-liga-podzim-hodnoceni-majitel-daniel-kretinsky-ronny-deila/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:19:38.880Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/novinky-na-vystave-betlemu-v-zatci-hackovany-z-mydla-nebo-vygenerovany-umelou_2612201835_lbl",
+    "status": "accepted",
+    "title": "Novinky na výstavě betlémů v Žatci. Háčkovaný, z mýdla nebo vygenerovaný umělou inteligencí",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-20T20:19:38.880Z",
+    "score": 75,
+    "summary": "Výstava v žateckém muzeu K. A. Polánka nese název Narodil se Ježíšek a představuje betlémy ze dřeva, papíru nebo mýdla. Novinkou jsou betlémy z plsti, háčkovaný betlém a také betlém vytvořený pomocí umělé inteligence.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/uploader/whatsapp_image_2026-_261220-141222_lbl.jpeg?itok=3hcuztFl",
+    "article_published_at": "2026-12-20T17:35:00.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/salud/por-que-caras-comunes-son-mas-atractivas-rasgos-marcados-segun-estudio-perciben-mas-saludables_7075934_0.html",
+    "status": "accepted",
+    "title": "Por qué las caras comunes son más atractivas que las de rasgos muy marcados, según un estudio: \"Se perciben como más saludables\"",
+    "source_name": "20minutos",
+    "language": "es",
+    "section": "novinky",
+    "first_seen_at": "2026-12-20T20:19:47.040Z",
+    "score": 70,
+    "summary": "Un estudio sugiere que las caras comunes resultan más atractivas que las de rasgos muy marcados. Según los autores, es posible que el cerebro procese más fácilmente los rostros que se parecen al promedio de las caras que hemos visto a lo largo de la vida. Además, estas caras se perciben como más saludables.",
+    "summary_cs": "Studie naznačuje, že běžné obličeje působí přitažlivěji než obličeje s výraznými rysy. Podle autorů může být pro náš mozek snazší zpracovat tváře, které se více podobají průměru tváří, jaké jsme v životě viděli. Takové tváře lidé navíc vnímají jako zdravější.",
+    "b1_level": "B1",
+    "simplified": false,
+    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/20/6b282fbae012a6-41358061.jpeg",
+    "article_published_at": "2026-12-20T20:03:35.000Z"
+  },
+  {
+    "url": "https://www.xataka.com/seguridad/alguien-ha-utilizado-tus-datos-para-pedir-prestamo-a-tu-nombre-aepd-nos-explica-que-hacer",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:19:47.040Z"
+  },
+  {
+    "url": "https://www.20minutos.es/television/pulla-cristina-pedroche-sus-rivales-las-campanadas-me-critican-pero-todas-se-tapan-con-capa-no-se-quitan-hasta_7075885_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:19:47.040Z"
+  },
+  {
+    "url": "https://www.20minutos.es/internacional/mono-punch-no-tuvo-ninguna-oportunidad-cientificos-dicen-muerte-previsible-desde-madre-rechazo_7075930_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:19:47.040Z"
+  },
+  {
+    "url": "https://www.20minutos.es/madrid/muere-un-montanero-27-anos-pedriza-caer-varios-metros-por-fuerte-viento_7075933_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:19:47.040Z"
+  },
+  {
+    "url": "https://www.20minutos.es/gente/comentado-despiste-javier-bardem-con-penelope-cruz-sus-hijos-los-forque-soy-inaguantable-muchas-ocasiones_7075910_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:19:47.040Z"
+  },
+  {
+    "url": "https://www.20minutos.es/ciencia/craneo-anos-revela-humanos-arrancaban-cabelleras-guardaban-cabezas-enemigos-trofeos_7075925_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:19:47.040Z"
+  },
+  {
+    "url": "https://www.xataka.com/medicina-y-salud/despertarse-golpe-calambre-gemelo-clasico-ciencia-tiene-malas-noticias-tomas-magnesio-para-evitarlo",
+    "status": "accepted",
+    "title": "Despertarse de golpe con un calambre en el gemelo es un clásico. La ciencia tiene malas noticias si tomas magnesio para evitarlo",
+    "source_name": "Xataka",
+    "language": "es",
+    "section": "ai",
+    "first_seen_at": "2026-12-20T20:19:58.732Z",
+    "score": 60,
+    "summary": "Despertarse con un calambre en el gemelo durante la noche es algo bastante común, según el texto. El dolor es punzante e incapacitante y obliga a incorporarse para buscar una postura que lo alivie. Al día siguiente, muchas personas piensan que les falta magnesio o potasio en la dieta. El artículo anuncia que la ciencia tiene malas noticias para quienes toman magnesio para evitarlo.",
+    "summary_cs": "Probuzení s křečí v lýtku během noci je podle textu docela běžné. Bolest je ostrá a vyřazuje ze hry, takže člověk musí vstát a hledat polohu, která ulevuje. Druhý den si mnozí myslí, že jim v jídelníčku chybí hořčík nebo draslík. Článek uvádí, že věda má špatné zprávy pro ty, kdo beru hořčík, aby tomu zabránili.",
+    "b1_level": "B1",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-20T19:01:13.000Z"
+  },
+  {
+    "url": "https://www.genbeta.com/actualidad/elle-fanning-se-compromete-gus-wenner-nina-prodigio-actuacion-se-casa-heredero-rolling-stone",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:19:58.732Z"
+  },
+  {
+    "url": "https://muyinteresante.okdiario.com/ciencia/biomaterial-favorece-crecimiento-comunicacion-neuronas.html",
+    "status": "accepted",
+    "title": "Desarrollan un biomaterial que favorece el crecimiento y la comunicación de las neuronas",
+    "source_name": "Muy Interesante",
+    "language": "es",
+    "section": "veda",
+    "first_seen_at": "2026-12-20T20:19:58.732Z",
+    "score": 70,
+    "summary": "Un nuevo biomaterial ayuda a las neuronas a crecer y a comunicarse entre sí. La investigación estudia qué papel tienen las partículas con carga eléctrica que rodean a las células nerviosas. Así se busca entender mejor cómo se establecen las conexiones del sistema nervioso.",
+    "summary_cs": "Nový biomateriál pomáhá nervovým buňkám růst a komunikovat mezi sebou. Výzkum zkoumá, jakou roli hrají elektricky nabité částice kolem nervových buněk. Cílem je lépe pochopit, jak se v nervové soustavě vytvářejí spojení.",
+    "b1_level": "B2",
+    "simplified": true,
+    "image_url": "",
+    "article_published_at": "2026-12-20T19:00:58.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/ofertas-descuentos/comprar-powerbank-azmuth-magnetica-10000mah_7075907_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:19:58.732Z"
+  },
+  {
+    "url": "https://www.20minutos.es/nacional/adif-empieza-publicar-informacion-concreta-aemet-tramos-via-con-mayor-riesgo-por-motivos-meteorologicos_7075921_0.html",
+    "status": "accepted",
+    "title": "Adif empieza a publicar la información concreta de la Aemet de tramos de vía con mayor riesgo por motivos meteorológicos",
+    "source_name": "20minutos",
+    "language": "es",
+    "section": "novinky",
+    "first_seen_at": "2026-12-20T20:19:58.732Z",
+    "score": 45,
+    "summary": "Adif ha empezado a publicar información sobre los tramos de la red ferroviaria con mayor riesgo por meteorología adversa, según lo acordado con los sindicatos. El tramo León-Gijón Cercanías fue el único en rojo este domingo. Esta publicación forma parte del acuerdo para desconvocar una de las jornadas de huelga del mes pasado.",
+    "summary_cs": "Adif začal zveřejňovat konkrétní informace o úsecích tratí s vyšším rizikem kvůli nepříznivému počasí, jak se dohodl s odbory. Úsek León–Gijón Cercanías byl v neděli jediný označený červeně. Dohoda také vedla ke zrušení jednoho dne stávky z minulého měsíce.",
+    "b1_level": "B1",
+    "simplified": false,
+    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/20/6b2819e67d2f50-25719748.png",
+    "article_published_at": "2026-12-20T18:52:40.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/musica/supersubmarina-traslada-su-dolor-por-los-insultos-mensajes-odio-recibidos-nada-justifica-esa-crueldad_7075923_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:19:58.732Z"
+  },
+  {
+    "url": "https://www.20minutos.es/nacional/pp-gobierno-chocan-por-traspaso-poder-genova-afea-moncloa-no-comunicar-su-decision-sobre-indulto-garcia-ortiz_7075912_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:19:58.732Z"
+  },
+  {
+    "url": "https://www.20minutos.es/deportes/futbol/deportivo-real-madrid-laliga-directo-ultima-hora-goles-resultado-jornada-17_7075704_6.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:20:09.508Z"
+  },
+  {
+    "url": "https://www.xataka.com/magnet/que-diablos-plato-romano-hace-casi-2-000-anos-tumba-japonesa-siglo-v",
+    "status": "accepted",
+    "title": "Qué diablos hacía un plato romano de hace casi 2.000 años en una tumba japonesa del siglo V",
+    "source_name": "Xataka",
+    "language": "es",
+    "section": "ai",
+    "first_seen_at": "2026-12-20T20:20:09.508Z",
+    "score": 82,
+    "summary": "Un plato de estilo romano, parecido a los de Duralex, apareció en una tumba japonesa del siglo V, lejos de donde estaba el antiguo Imperio Romano. El texto recuerda que este imperio llegó a cubrir tres continentes, desde Gran Bretaña hasta los Cárpatos.",
+    "summary_cs": "Římský talíř podobný výrobkům Duralex byl nalezen v japonském hrobě z 5. století, daleko od území bývalé Římské říše. Text připomíná, že tato říše zasahovala na tři kontinenty, od Velké Británie až po Karpaty.",
+    "b1_level": "B2",
+    "simplified": true,
+    "image_url": "",
+    "article_published_at": "2026-12-20T18:31:10.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/deportes/futbol/marcos-llorente-sobre-los-pitos-aficion-celta-balaidos-supongo-que-por-un-tema-politico-serian-gente-izquierdas_7075924_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:20:09.508Z"
+  },
+  {
+    "url": "https://www.20minutos.es/nacional/diez-comunidades-estaran-este-lunes-alerta-por-borrasca-diane-que-comenzara-alejarse-antes-navidad_7075916_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:20:09.508Z"
+  },
+  {
+    "url": "https://www.20minutos.es/gente/estalla-polemica-entre-marta-botia-marilia-andres-por-ella-baila-sola-su-uso-es-contrario-los-acuerdos-existentes_7075889_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:20:09.508Z"
+  },
+  {
+    "url": "https://www.20minutos.es/tecnologia/actualidad/rolex-revela-ciberataque-obtenido-direcciones-clientes-reaccionan-preocupados-ahora-saben-donde-vivo_7075909_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:20:09.508Z"
+  },
+  {
+    "url": "https://www.directoalpaladar.com/recetas-vegetarianas/como-resolver-cena-proteina-verduras-hoy-cuenco-arroz-espinacas-manana-version-taco",
+    "status": "accepted",
+    "title": "Cómo resolver la cena con una proteína y verduras: hoy en un cuenco con arroz y espinacas, y mañana en versión taco",
+    "source_name": "Directo al Paladar",
+    "language": "es",
+    "section": "vareni",
+    "first_seen_at": "2026-12-20T20:20:09.508Z",
+    "score": 70,
+    "summary": "Esta receta propone una cena con seitán, pimientos, cebolla y salsa de soja, servida sobre arroz caliente y espinacas. Todo se prepara en un solo recipiente, así que apenas se ensucia una sartén. La preparación empieza cortando las verduras en juliana. La misma base también puede servirse mañana en versión taco.",
+    "summary_cs": "Tento recept navrhuje večeři se seitanem, paprikou, cibulí a sójovou omáčkou, podávanou na teplé rýži se špenátem. Vše se připraví v jedné nádobě, takže se téměř nemusí mýt pánev. Příprava začíná nakrájením zeleniny na juliene. Stejný základ lze zítra podávat i jako tacos.",
+    "b1_level": "B2",
+    "simplified": true,
+    "image_url": "",
+    "article_published_at": "2026-12-20T18:01:11.000Z"
+  },
+  {
+    "url": "https://www.xataka.com/medicina-y-salud/desnutricion-enemigo-silencioso-cancer-equipo-espanol-quiere-usar-ia-tac-para-detectarla-cuanto-antes",
+    "status": "accepted",
+    "title": "La desnutrición es un enemigo silencioso del cáncer. Un equipo español quiere usar IA y los TAC para detectarla cuanto antes",
+    "source_name": "Xataka",
+    "language": "es",
+    "section": "ai",
+    "first_seen_at": "2026-12-20T20:20:18.979Z",
+    "score": 82,
+    "summary": "La desnutrición y la pérdida de músculo son enemigos silenciosos del cáncer. Afecta al 50 % de los pacientes con cáncer digestivo y al 46 % de los que tienen tumor en cabeza y cuello. Suele detectarse tarde. Un equipo español quiere usar inteligencia artificial y TAC para detectarla antes.",
+    "summary_cs": "Podvýživa a úbytek svalové hmoty jsou u rakoviny tiší nepřátelé. Podvýživa postihuje 50 % pacientů s nádorem trávicího ústrojí a 46 % s nádorem hlavy a krku. Obvykle se odhalí pozdě. Španělský tým chce k jejímu včasnému zachycení využít umělou inteligenci a CT vyšetření.",
+    "b1_level": "B2",
+    "simplified": true,
+    "image_url": "",
+    "article_published_at": "2026-12-20T18:01:10.000Z"
+  },
+  {
+    "url": "https://www.genbeta.com/celebrities/john-wayne-llego-1963-a-espana-a-bordo-su-yate-para-rodar-pelicula-se-paso-verano-disfrutando-nuestras-costas",
+    "status": "accepted",
+    "title": "John Wayne llegó en 1963 a España a bordo de su yate para rodar una película y se pasó el verano disfrutando de nuestras costas",
+    "source_name": "Genbeta",
+    "language": "es",
+    "section": "ai",
+    "first_seen_at": "2026-12-20T20:20:18.979Z",
+    "score": 55,
+    "summary": "En agosto de 1963, John Wayne llegó al puerto de Barcelona a bordo de su yate Wild Goose, procedente de Palma de Mallorca. Viajaba con su mujer, Pilar Pallete, dos de sus hijos y varios amigos, en un crucero por el Mediterráneo. Su hija Aissa Wayne cuenta en sus memorias que también hicieron escala en Montecarlo.",
+    "summary_cs": "V srpnu 1963 zavítal John Wayne do barcelonského přístavu na jachtě Wild Goose, která připlula z Palma de Mallorca. Cestoval se svou manželkou Pilar Pallete, dvěma syny a přáteli na plavbě po Středozemním moři. Jeho dcera Aissa Wayne ve svých pamětech uvádí, že zastavili také v Monte Carlu.",
+    "b1_level": "B1",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-20T18:01:10.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/viajes/destinos/brunico-mejores-mercadillos-navidenos-europa-esta-pequeno-pueblo-alpino-italia_7064115_0.html",
+    "status": "accepted",
+    "title": "Uno de los mejores mercadillos navideños de Europa está en este pequeño pueblo alpino de Italia",
+    "source_name": "20minutos Viajes",
+    "language": "es",
+    "section": "cestovani",
+    "first_seen_at": "2026-12-20T20:20:18.979Z",
+    "score": 70,
+    "summary": "En un pequeño pueblo alpino de Italia se instala uno de los mercadillos navideños más infravalorados de Europa.",
+    "summary_cs": "V malé alpské obci v Itálii se koná jeden z nejpodceňovanějších vánočních trhů v Evropě.",
+    "b1_level": "A2",
+    "simplified": false,
+    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/21/6b01d538aab808-84156598.jpeg",
+    "article_published_at": "2026-12-20T17:00:00.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:20:31.328Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+    "status": "accepted",
+    "title": "'Dunesday' helps smash US box office record with $465m weekend",
+    "source_name": "BBC News",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-20T20:20:31.328Z",
+    "score": 55,
+    "summary": "Avengers: Doomsday and Dune: Part Three together drove a massive US and Canada cinema weekend, reaching $465m, despite the Disney movie's poor reviews.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9bf/live/a3c98520-fcb1-11f1-be28-a1b0fc90eb15.jpg",
+    "article_published_at": "2026-12-20T20:05:13.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
+    "status": "accepted",
+    "title": "Arsenal edge out five-goal contest to leave Man Utd bottom at Christmas",
+    "source_name": "BBC News",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-20T20:20:31.328Z",
+    "score": 60,
+    "summary": "Arsenal beat Manchester United 3-2 in a five-goal match, restoring their six-point lead at the top of the Premier League and leaving United bottom at Christmas.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edb4/live/794d3630-fca6-11f1-b462-6bbda1ac84cb.jpg",
+    "article_published_at": "2026-12-20T20:03:21.000Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-marine-invertebrates-clues-fertility-aging.html",
+    "status": "accepted",
+    "title": "Marine invertebrates offer clues to fertility and aging",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-20T20:20:31.328Z",
+    "score": 75,
+    "summary": "Researchers note that people share close to 75% of their genes with Botryllus, a colony-forming marine invertebrate that reproduces both asexually and sexually and cycles quickly through generations. The article explores what these tunicates reveal about fertility and aging.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/marine-invertebrates-o.jpg",
+    "article_published_at": "2026-12-20T20:00:01.000Z"
+  },
+  {
+    "url": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:20:31.328Z"
+  },
+  {
+    "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:20:31.328Z"
+  },
+  {
+    "url": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:20:31.328Z"
+  },
+  {
+    "url": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/",
+    "status": "accepted",
+    "title": "Seasons Greetings, Earthlings! NASA Unveils Reindeer, Angel, and Christmas Tree Made of Stars",
+    "source_name": "Good News Network",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-20T20:20:31.328Z",
+    "score": 85,
+    "summary": "NASA's Chandra and other telescopes released a festive set of four star-forming regions that resemble a snow angel, a red-nosed reindeer and a Christmas tree. The seasonal images were published on Wednesday.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-20T19:26:50.000Z"
+  },
+  {
+    "url": "https://www.theguardian.com/society/2026/dec/20/fears-plan-force-retailers-sell-healthier-food-england-faces-axe",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:20:31.328Z"
+  },
+  {
+    "url": "https://www.theguardian.com/politics/2026/dec/20/can-andy-burnhams-house-of-lords-reforms-succeed-where-others-have-failed",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:20:31.328Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-shouldnt-resting-pregnant-women-struggle.html",
+    "status": "accepted",
+    "title": "'Shouldn't you be resting?' Why pregnant women struggle to stay active",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-20T20:20:31.328Z",
+    "score": 70,
+    "summary": "Research in Québec suggests that motivation is not the main obstacle to physical activity for pregnant women. Beliefs, support from others and whether exercise fits into daily life matter just as much.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/shouldnt-you-be-restin.jpg",
+    "article_published_at": "2026-12-20T19:00:04.000Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-lanternflies-pee-ways-invasive-insects.html",
+    "status": "accepted",
+    "title": "Studying spotted lanternflies' pee could help researchers devise ways to control these invasive insects",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-20T20:20:31.328Z",
+    "score": 65,
+    "summary": "Researchers at a U.S. Department of Agriculture lab in Massachusetts used high-speed, high-magnification cameras to study spotted lanternflies, which are native to Asia but invasive in the United States. The work could help devise ways to control them.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/brown-spotted-mothlike.jpg",
+    "article_published_at": "2026-12-20T19:00:01.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
+    "status": "accepted",
+    "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
+    "source_name": "BBC News",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-20T20:20:31.328Z",
+    "score": 40,
+    "summary": "The article looks at what history reveals about the significance of the Premier League table at Christmas, with Manchester United currently bottom.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e9f/live/bc6d3b20-fca3-11f1-b58d-1b7a227a3a13.jpg",
+    "article_published_at": "2026-12-20T18:53:52.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:20:31.328Z"
+  },
+  {
+    "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:20:31.328Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-lanternfly-sticky-built-catapult.html",
+    "status": "accepted",
+    "title": "Spotted lanternfly whips its sticky waste away with a built-in catapult",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-20T20:20:31.328Z",
+    "score": 70,
+    "summary": "The spotted lanternfly flings its sticky liquid waste away by whipping an appendage on its behind, with greater acceleration than a cheetah's sprint, using a catapult-like mechanism.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/spotted-lanternfly-whi.jpg",
+    "article_published_at": "2026-12-20T18:00:03.000Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-vivo-phage-display-uncovers-distinct.html",
+    "status": "accepted",
+    "title": "In vivo phage display uncovers distinct peptide organization in whole organs and tissues",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-20T20:20:31.328Z",
+    "score": 55,
+    "summary": "The study uses in vivo phage display to show that peptides are organized in distinct ways within whole organs and tissues. Previous research had usually focused on individual sequences recovered from target organs.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/mapping-an-organized-p.jpg",
+    "article_published_at": "2026-12-20T18:00:01.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
+    "status": "accepted",
+    "title": "England still 'miles off' despite SA win - Root",
+    "source_name": "BBC News",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-20T20:20:31.328Z",
+    "score": 50,
+    "summary": "England captain Joe Root says his team are still \"miles off\" despite an impressive victory over South Africa in the first Test in Johannesburg.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2aa5/live/18a88420-fca0-11f1-b58d-1b7a227a3a13.jpg",
+    "article_published_at": "2026-12-20T17:47:56.000Z"
+  },
+  {
+    "url": "https://www.theguardian.com/music/2026/dec/20/kylie-minogue-christmas-no-1-new-version-xmas-miracle",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:20:31.328Z"
+  },
+  {
+    "url": "https://www.theguardian.com/us-news/2026/dec/20/florida-shooting-teen-camping",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:20:31.328Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/c83vvxr5k903o?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-20T20:20:32.732Z"
   }
 ]
