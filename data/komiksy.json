@@ -5,12 +5,12 @@
     "serie": "XKCD",
     "autor": "Randall Munroe",
     "archiv_url": "https://xkcd.com/archive/",
-    "nazev": "Monthly",
-    "odkaz": "https://xkcd.com/3339/",
-    "obrazek_url": "https://imgs.xkcd.com/comics/monthly.png",
-    "popisek": "I don't see why they say to do a test restore from backup so often. A lot of the time it doesn't work and we lose everything!",
-    "vydano": "2026-12-18T00:00:00.000Z",
-    "zkontrolovano_at": "2026-12-21T05:52:59.433Z"
+    "nazev": "Landing Rockets",
+    "odkaz": "https://xkcd.com/3340/",
+    "obrazek_url": "https://imgs.xkcd.com/comics/landing_rockets.png",
+    "popisek": "It's just that it's not on the aerospace licensing exam for Earth, so we never had to learn it.",
+    "vydano": "2026-12-21T00:00:00.000Z",
+    "zkontrolovano_at": "2026-12-21T17:34:35.275Z"
   },
   {
     "klic": "smbc",
@@ -18,12 +18,12 @@
     "serie": "SMBC",
     "autor": "Zach Weinersmith",
     "archiv_url": "https://www.smbc-comics.com/",
-    "nazev": "Fact",
-    "odkaz": "https://www.smbc-comics.com/comic/fact",
-    "obrazek_url": "https://www.smbc-comics.com/comics/1797738316-20261220.webp",
-    "popisek": "One must imagine the Guy on Facebook happy.",
-    "vydano": "2026-12-20T16:20:00.000Z",
-    "zkontrolovano_at": "2026-12-21T05:52:59.433Z"
+    "nazev": "Math",
+    "odkaz": "https://www.smbc-comics.com/comic/math-6",
+    "obrazek_url": "https://www.smbc-comics.com/comics/1797819486-20261221.webp",
+    "popisek": "And don't get me started in the Shitegers.",
+    "vydano": "2026-12-21T16:30:00.000Z",
+    "zkontrolovano_at": "2026-12-21T17:34:35.275Z"
   },
   {
     "klic": "avian",
@@ -36,6 +36,6 @@
     "obrazek_url": "https://www.peppercarrot.com/0_sources/miniFantasyTheater/low-res/en_083_miniFantasyTheater.jpg",
     "popisek": "",
     "vydano": "2026-12-16T18:30:00.000Z",
-    "zkontrolovano_at": "2026-12-21T05:52:59.433Z"
+    "zkontrolovano_at": "2026-12-21T17:34:35.275Z"
   }
 ]
