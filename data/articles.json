@@ -1,203 +1,5 @@
 [
   {
-    "url": "https://www.irozhlas.cz/zpravy-svet/rusku-se-nepodarilo-primet-ukrajinu-ke-kapitulaci-ted-tlaci-na-evropu-rika_2612070010_bod",
-    "status": "rejected",
-    "first_seen_at": "2026-12-06T23:27:25.536Z"
-  },
-  {
-    "url": "https://www.idnes.cz/cestovani/vyzva-pro-vsechny-cestovatele-50-otazek-proveri-vase-znalosti-sveta.Q261203_171910_iglobe_misl",
-    "status": "accepted",
-    "title": "Výzva pro všechny cestovatele. 50 otázek prověří vaše znalosti světa",
-    "source_name": "iDNES Cestování",
-    "language": "cs",
-    "section": "cestovani",
-    "first_seen_at": "2026-12-06T23:27:25.536Z",
-    "score": 55,
-    "summary": "Kvíz se 50 otázkami prověří znalost zemí podle obrysu nebo vlajky a světových hlavních měst. Odpovědi je možné poslat do 14. 12. 2026 do 14:00.",
-    "summary_cs": "",
-    "b1_level": "",
-    "simplified": false,
-    "image_url": "https://1gr.cz/fotky/idnes/22/102/cl6/BHA96b3ce_depositphotos_3593107_xl.jpg",
-    "article_published_at": "2026-12-06T23:00:00.000Z"
-  },
-  {
-    "url": "https://www.irozhlas.cz/kultura/kuratorka-kazdy-den-je-pouzivame-ale-nic-o-nich-nevime-socialisticke-lampicky_2612062231_vsn",
-    "status": "accepted",
-    "title": "Kurátorka: Každý den je používáme, ale nic o nich nevíme. Socialistické lampičky navrhovali umělci",
-    "source_name": "iROZHLAS",
-    "language": "cs",
-    "section": "novinky",
-    "first_seen_at": "2026-12-06T23:27:25.536Z",
-    "score": 80,
-    "summary": "Retro lampičky Napoleon, Komisařka nebo Číňan vznikaly v druhé polovině 20. století v Československu a jejich autoři často zůstávali anonymní. Kurátorka Eva Slunéčková a designér Jaroslav Bejvl o nich mluví pro Radiožurnál.",
-    "summary_cs": "",
-    "b1_level": "",
-    "simplified": false,
-    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/images/bd434587c941df15b0e2d399af6cd85f.JPG?itok=4WFBl02C",
-    "article_published_at": "2026-12-06T21:31:00.000Z"
-  },
-  {
-    "url": "https://www.denik.cz/ostatni-fotbal/los-kvalifikace-me-2028-cesko-spanelsko-francie-santi-denia-luis-de-la-fuente-zinedine-zidane/",
-    "status": "accepted",
-    "title": "Chtěl bych znovu Santiho, říká Španěl De La Fuente o Deniovi. Zidane si nevybírá",
-    "source_name": "Deník.cz",
-    "language": "cs",
-    "section": "novinky",
-    "first_seen_at": "2026-12-06T23:27:25.536Z",
-    "score": 60,
-    "summary": "Trenér Luis de la Fuente by si v kvalifikaci na Euro 2028 přál znovu narazit na české fotbalisty vedené jeho přítelem Santim Deniou. Losování kvalifikace se konalo v Belfastu.",
-    "summary_cs": "",
-    "b1_level": "",
-    "simplified": false,
-    "image_url": "https://www.denik.cz/images/api/image/1366x768/329/329db939-1255-406c-894a-244e6e656a56.jpeg",
-    "article_published_at": "2026-12-06T21:22:32.000Z"
-  },
-  {
-    "url": "https://www.irozhlas.cz/veda-technologie/priroda/zvirata-maji-osobnost-vombat-trucuje-i-dva-mesice-a-luskoun-muze-byt-nachylny-na_2612062145_ako",
-    "status": "accepted",
-    "title": "Zvířata mají osobnost. Vombat trucuje i dva měsíce a luskoun může být náchylný na rýmy, říká ošetřovatel",
-    "source_name": "iROZHLAS",
-    "language": "cs",
-    "section": "novinky",
-    "first_seen_at": "2026-12-06T23:27:25.536Z",
-    "score": 75,
-    "summary": "Ošetřovatel Zoo Praha David Vala popisuje osobnost zvířat, například vombat Cooper dva měsíce trucuje. Luskoun a vombat podle něj většinu dne prospí.",
-    "summary_cs": "",
-    "b1_level": "",
-    "simplified": false,
-    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/uploader/foto_4_z09_4887_expo_230802-085609_kac.jpg?itok=fcopi1ki",
-    "article_published_at": "2026-12-06T20:45:00.000Z"
-  },
-  {
-    "url": "https://www.denik.cz/svet/moskva-rusko-usa-vladni-boeing-spekulace/",
-    "status": "rejected",
-    "first_seen_at": "2026-12-06T23:27:25.536Z"
-  },
-  {
-    "url": "https://brnensky.denik.cz/ostatni-sporty/hazena-mistrovstvi-evropy-cesky-tym-prohral-s-chorvatskem-brankarka-novotna-hodnoceni/",
-    "status": "rejected",
-    "first_seen_at": "2026-12-06T23:27:25.536Z"
-  },
-  {
-    "url": "https://www.20minutos.es/internacional/eeuu-confirma-derribo-fuego-amigo-f16-golfo-persico_7070424_0.html",
-    "status": "rejected",
-    "first_seen_at": "2026-12-06T23:27:29.343Z"
-  },
-  {
-    "url": "https://www.20minutos.es/internacional/varios-tornados-causan-destrozos-estados-sur-eeuu_7070423_0.html",
-    "status": "rejected",
-    "first_seen_at": "2026-12-06T23:27:29.343Z"
-  },
-  {
-    "url": "https://www.20minutos.es/nacional/izquierda-reflexiona-29n-sobre-futuro-alianzas-rumbo-espacio-sin-partidos-hegemonicos_7070422_0.html",
-    "status": "rejected",
-    "first_seen_at": "2026-12-06T23:27:29.343Z"
-  },
-  {
-    "url": "https://www.20minutos.es/comunidad-valenciana/valencia/valencia-vive-dia-diciembre-mas-lluvia-acumulada-desde-1975-tercero-1864_7070421_0.html",
-    "status": "rejected",
-    "first_seen_at": "2026-12-06T23:27:29.343Z"
-  },
-  {
-    "url": "https://www.20minutos.es/nacional/elma-saiz-defiende-liderazgo-psoe-recaiga-mujer-partido-ya-subida-tras-29n_7070419_0.html",
-    "status": "rejected",
-    "first_seen_at": "2026-12-06T23:27:29.343Z"
-  },
-  {
-    "url": "https://www.20minutos.es/melilla/exculpada-melillense-investigada-estafas-juzgados-descubrir-falsificaron-dni-ia_7070418_0.html",
-    "status": "rejected",
-    "first_seen_at": "2026-12-06T23:27:29.343Z"
-  },
-  {
-    "url": "https://www.20minutos.es/castilla-y-leon/valladolid/coche-circula-sentido-contrario-a6-valladolid-provoca-accidente-heridos_7070416_0.html",
-    "status": "rejected",
-    "first_seen_at": "2026-12-06T23:27:29.343Z"
-  },
-  {
-    "url": "https://www.20minutos.es/murcia/conductor-entrega-atropello-mortal-autovia-murcia_7070415_0.html",
-    "status": "rejected",
-    "first_seen_at": "2026-12-06T23:27:42.066Z"
-  },
-  {
-    "url": "https://www.directoalpaladar.com/salud/mitos-realidades-vitamina-c-realmente-sirve-para-prevenir-gripe-resfriados",
-    "status": "accepted",
-    "title": "Mitos y realidades de la vitamina C: ¿realmente sirve para prevenir la gripe y los resfriados?",
-    "source_name": "Directo al Paladar",
-    "language": "es",
-    "section": "vareni",
-    "first_seen_at": "2026-12-06T23:27:42.066Z",
-    "score": 72,
-    "summary": "En esta época del año son más frecuentes las enfermedades respiratorias, y mucha gente come alimentos con vitamina C para reducir el riesgo. El artículo se pregunta si de verdad la vitamina C sirve para prevenir la gripe y los resfriados. Para responder, quiere revisar lo que dice la ciencia. El texto empieza a explicar la relación entre la vitamina C y el sistema inmunitario.",
-    "summary_cs": "V tomto období roku jsou respirační onemocnění častější a mnoho lidí jí potraviny bohaté na vitamin C, aby snížilo riziko. Článek se ptá, zda vitamin C opravdu pomáhá předcházet chřipce a nachlazení. Odpověď chce hledat podle vědy. Text začíná vysvětlovat vztah mezi vitaminem C a imunitním systémem.",
-    "b1_level": "B2",
-    "simplified": true,
-    "image_url": "",
-    "article_published_at": "2026-12-06T21:00:22.000Z"
-  },
-  {
-    "url": "https://www.20minutos.es/gente/tu-horoscopo-diario-lunes-7-diciembre-2026_7070414_0.html",
-    "status": "rejected",
-    "first_seen_at": "2026-12-06T23:27:42.066Z"
-  },
-  {
-    "url": "https://www.20minutos.es/internacional/le-pen-apela-renacimiento-nacional-europeo-incluye-abascal-feijoo_7070410_0.html",
-    "status": "rejected",
-    "first_seen_at": "2026-12-06T23:27:42.066Z"
-  },
-  {
-    "url": "https://www.20minutos.es/nacional/loteria-nacional-deja-una-lluvia-premios-seis-provincias_7070407_0.html",
-    "status": "accepted",
-    "title": "La Lotería deja una lluvia de premios en seis provincias",
-    "source_name": "20minutos",
-    "language": "es",
-    "section": "novinky",
-    "first_seen_at": "2026-12-06T23:27:42.066Z",
-    "score": 40,
-    "summary": "El sorteo de la Lotería dejó premios en seis provincias. Había además un premio especial acumulado de 15 millones de euros para el décimo número 46448, serie 3 y fracción 9. La noticia informa sobre los premios repartidos en este sorteo.",
-    "summary_cs": "Losování loterie přineslo výhry v šesti provinciích. Navíc byla k dispozici zvláštní nahromaděná výhra 15 milionů eur pro los s číslem 46448, sérií 3 a zlomkem 9. Zpráva informuje o výhrách rozdaných v tomto losování.",
-    "b1_level": "B1",
-    "simplified": false,
-    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/06/6b15c6ce8ecfc9-21381970.jpeg",
-    "article_published_at": "2026-12-06T20:49:43.000Z"
-  },
-  {
-    "url": "https://www.20minutos.es/nacional/como-alcasec-convirtio-su-celda-un-centro-negocios-para-abrirse-mundo-narco_7070224_0.html",
-    "status": "rejected",
-    "first_seen_at": "2026-12-06T23:27:42.066Z"
-  },
-  {
-    "url": "https://www.20minutos.es/deportes/futbol/seleccion-espanola-ya-conoce-su-camino-hacia-eurocopa-2028-su-destino-depende-francia_7070406_0.html",
-    "status": "accepted",
-    "title": "La selección española ya conoce su camino hacia la Eurocopa 2028: su destino depende de Francia",
-    "source_name": "20minutos",
-    "language": "es",
-    "section": "novinky",
-    "first_seen_at": "2026-12-06T23:27:42.066Z",
-    "score": 60,
-    "summary": "España conoce ya su posible camino hacia la Eurocopa 2028. Estará en el grupo A o en el B, según el resultado de Francia en los cuartos de final de la Nations League. Por eso, su destino depende de lo que haga Francia en ese partido.",
-    "summary_cs": "Španělsko už zná svou možnou cestu na Euro 2028. Bude ve skupině A nebo B podle výsledku Francie ve čtvrtfinále Ligy národů. Jeho osud tedy závisí na tom, jak dopadne Francie.",
-    "b1_level": "B1",
-    "simplified": false,
-    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/06/6b15c2db6b80a7-27138985.jpeg",
-    "article_published_at": "2026-12-06T20:45:01.000Z"
-  },
-  {
-    "url": "https://www.20minutos.es/internacional/por-que-idiomas-nordicos-no-existe-palabra-signifique-por-favor_7070405_0.html",
-    "status": "accepted",
-    "title": "Por qué en idiomas nórdicos no existe una palabra que signifique \"por favor\"",
-    "source_name": "20minutos",
-    "language": "es",
-    "section": "novinky",
-    "first_seen_at": "2026-12-06T23:27:45.705Z",
-    "score": 70,
-    "summary": "En los idiomas nórdicos no existe una palabra que signifique \"por favor\". Según el artículo, en países como Noruega la entonación y una sonrisa suplen esa ausencia. El texto explica cómo se pide algo sin una expresión concreta.",
-    "summary_cs": "V severských jazycích neexistuje slovo, které by znamenalo \"prosím\". Podle článku v zemích jako Norsko tuto absenci nahrazuje intonace a úsměv. Text vysvětluje, jak se něco žádá bez konkrétního výrazu.",
-    "b1_level": "B1",
-    "simplified": false,
-    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2025/06/20/fotografia-madre-e-hijo-en-estocolmo.jpeg",
-    "article_published_at": "2026-12-06T20:32:53.000Z"
-  },
-  {
     "url": "http://www.osel.cz/15160-proc-zvirata-zkoumaji-sve-mrtve-jiny-uhel-pohledu-nabizi-morbidni-experiment.html",
     "status": "accepted",
     "title": "Proč zvířata zkoumají své mrtvé? Jiný úhel pohledu nabízí morbidní experiment",
@@ -109355,5 +109157,236 @@
     "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-staffer-caroline-wren-mocking-tweets",
     "status": "rejected",
     "first_seen_at": "2026-12-20T23:21:35.329Z"
+  },
+  {
+    "url": "http://www.osel.cz/15211-vitaminova-bomba-ktera-muze-bouchnout-naprazdno.html",
+    "status": "accepted",
+    "title": "Vitamínová bomba, která může bouchnout naprázdno",
+    "source_name": "OSEL.cz",
+    "language": "cs",
+    "section": "veda",
+    "first_seen_at": "2026-12-21T02:42:00.245Z",
+    "score": 60,
+    "summary": "Výzkum naznačuje, že vitamín C proti nachlazení není tak účinný, jak se běžně věří; pravidelné užívání může mírně zmírnit příznaky, ale megadávky mohou zvýšit zdravotní rizika.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-20T23:00:00.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/television/estos-son-los-nominados-gh-vip-9-que-se-juegan-salida-esta-semana-nochebuena-adelanta-adios_7075961_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-21T02:42:02.555Z"
+  },
+  {
+    "url": "https://www.20minutos.es/television/una-presencia-enmudece-equipo-cuarto-milenio-extrano-sorprendente-era-saber-que-encima-no-habia-nada_7075960_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-21T02:42:02.555Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-21T02:42:12.949Z"
+  },
+  {
+    "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+    "status": "rejected",
+    "first_seen_at": "2026-12-21T02:42:12.949Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/c699904zmj8vo?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-21T02:42:12.949Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-qa-crew-affect-office-success.html",
+    "status": "accepted",
+    "title": "Q&A: How does a film crew's experience affect box office success—or failure?",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-21T02:42:12.949Z",
+    "score": 60,
+    "summary": "New research by faculty at Penn State and UCLA suggests that film production teams may not find failure as effective a mentor as the hero's journey narrative implies. The study looks at how a crew's experience affects box office results.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/film-crew-1.jpg",
+    "article_published_at": "2026-12-21T01:30:04.000Z"
+  },
+  {
+    "url": "https://medicalxpress.com/news/2026-12-kids-adhd.html",
+    "status": "accepted",
+    "title": "Why kids with ADHD are more likely to get injured, and what to do about it",
+    "source_name": "MedicalXpress",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-21T02:42:12.949Z",
+    "score": 65,
+    "summary": "Children and adolescents with ADHD are more likely to take risks, which the article says leads to more accidents. The piece also discusses what parents can do about it.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/kid-injury.jpg",
+    "article_published_at": "2026-12-21T01:30:01.000Z"
+  },
+  {
+    "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+    "status": "rejected",
+    "first_seen_at": "2026-12-21T02:42:12.949Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+    "status": "accepted",
+    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+    "source_name": "TechCrunch AI",
+    "language": "en",
+    "section": "ai",
+    "first_seen_at": "2026-12-21T02:42:12.949Z",
+    "score": 50,
+    "summary": "In India, astrology app downloads grew more than 100% year over year between January and November. Over the same period, dating app downloads fell 15%.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-21T01:00:00.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+    "status": "accepted",
+    "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+    "source_name": "BBC News",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-21T02:42:12.949Z",
+    "score": 55,
+    "summary": "Experts share practical tips on how to sell unwanted Christmas presents, including keeping labels intact and avoiding online scammers.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b008/live/c9581a80-f96a-11f1-bfa6-13e94cc62d08.jpg",
+    "article_published_at": "2026-12-21T00:43:14.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cqvg22ggjpzwo?at_medium=RSS&at_campaign=rss",
+    "status": "accepted",
+    "title": "Are you using your dehumidifier wrong? Three expert tips on how to get the most out of them",
+    "source_name": "BBC News",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-21T02:42:12.949Z",
+    "score": 55,
+    "summary": "Expert tips explain how to get more out of a dehumidifier, since more condensation forms in cold houses and can lead to damp, mould and allergens.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e21/live/a21da8a0-faea-11f1-a992-c729a2a68608.jpg",
+    "article_published_at": "2026-12-21T00:41:33.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cr1ew4y994ylo?at_medium=RSS&at_campaign=rss",
+    "status": "accepted",
+    "title": "How much damage can a Christmas break actually do to your diet and fitness?",
+    "source_name": "BBC News",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-21T02:42:12.949Z",
+    "score": 45,
+    "summary": "Dietitians and personal trainers explain what a few weeks of Christmas overindulging, with more sugar and fat and less fibre, means for the body.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7272/live/0d7c9f90-f896-11f1-bf9a-b5a2f62eb40e.jpg",
+    "article_published_at": "2026-12-21T00:36:12.000Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-sugar-key-crop-yields.html",
+    "status": "accepted",
+    "title": "Sugar transport in plants is key to crop yields and plant protection",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-21T02:42:12.949Z",
+    "score": 60,
+    "summary": "The phloem transports energy-rich substances made during photosynthesis from leaves to fruits, roots and tubers, which affects crop yields. Its nutrient-rich sap also attracts pests.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/2-wissenschaftlerinnen.jpg",
+    "article_published_at": "2026-12-21T00:30:01.000Z"
+  },
+  {
+    "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+    "status": "rejected",
+    "first_seen_at": "2026-12-21T02:42:12.949Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-21T02:42:12.949Z"
+  },
+  {
+    "url": "https://www.theguardian.com/lifeandstyle/2026/dec/21/christmas-pudding-rises-to-the-occasion-waitrose",
+    "status": "accepted",
+    "title": "Christmas pudding rises to the occasion as lighter options get their just deserts",
+    "source_name": "The Guardian World",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-21T02:42:12.949Z",
+    "score": 55,
+    "summary": "Traditional Christmas pudding was thought to be in decline in Britain, but Waitrose reports strong sales growth for it. The supermarket describes a major revival of the festive dessert.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://i.guim.co.uk/img/media/c23387a2bb3946850840f63815be1f3f0a34ff5a/315_4015_4905_3922/master/4905.jpg?width=140&quality=85&auto=format&fit=max&s=012fe8299f882a802b4325b2aef9b9e5",
+    "article_published_at": "2026-12-21T00:01:19.000Z"
+  },
+  {
+    "url": "https://www.nature.com/articles/s41598-026-85191-7",
+    "status": "accepted",
+    "title": "Larvicidal efficacy of selected medicinal plant extracts against larvae of medically important malaria and arbovirus vectors",
+    "source_name": "Nature – Biotechnology",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-21T02:42:12.949Z",
+    "score": 40,
+    "summary": "A study examines the larvicidal efficacy of selected medicinal plant extracts against larvae of malaria and arbovirus vectors.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-21T00:00:00.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/videos/ckgeedqwndrro?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-21T02:42:12.949Z"
+  },
+  {
+    "url": "https://www.theguardian.com/australia-news/2026/dec/21/william-tyrrell-inquest-coroner-open-finding-ntwnfb",
+    "status": "rejected",
+    "first_seen_at": "2026-12-21T02:42:12.949Z"
+  },
+  {
+    "url": "https://phys.org/news/2026-12-satellites-traditional-knowledge-nature-grocery.html",
+    "status": "accepted",
+    "title": "Using satellites and traditional knowledge to map nature's grocery store",
+    "source_name": "Phys.org",
+    "language": "en",
+    "section": "veda",
+    "first_seen_at": "2026-12-21T02:42:12.949Z",
+    "score": 70,
+    "summary": "Satellite imagery, Indigenous knowledge and machine learning are being combined to map northern Australia's wetlands, which are hard to map due to weather and remoteness.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/using-satellites-and-t.jpg",
+    "article_published_at": "2026-12-20T23:30:01.000Z"
+  },
+  {
+    "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+    "status": "rejected",
+    "first_seen_at": "2026-12-21T02:42:12.949Z"
   }
 ]
