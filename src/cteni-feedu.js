@@ -52,7 +52,8 @@ async function main() {
   }
 }
 
-main().catch((err) => {
+// Skončit hned, i kdyby nějaké síťové spojení zůstalo viset (každá minuta běhu se počítá).
+main().then(() => process.exit(0), (err) => {
   console.error(err);
   process.exit(1);
 });

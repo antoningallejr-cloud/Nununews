@@ -217,7 +217,7 @@ export function renderPage({ editionRows = [], comics = [], authors = [], albert
 
   if (!current) {
     headerLine = 'Připravujeme';
-    body += '<div class="empty">' + sunflower(110) + '<h2>První vydání se připravuje</h2><p>Brzy tu najdete první várku nejhezčích zpráv. Zkuste to v 6:00, 12:00 nebo 18:00.</p></div>';
+    body += '<div class="empty">' + sunflower(110) + '<h2>První vydání se připravuje</h2><p>Brzy tu najdete první várku nejhezčích zpráv. Zkuste to v 6:00 nebo 18:00.</p></div>';
   } else {
     headerLine = editionName(current) + ' · ' + dateLabel(current.at);
     if (archived) body += '<div class="notice">Prohlížíte <strong>archivní vydání</strong>. <a href="index.html">Přejít na nejnovější vydání</a></div>';
@@ -243,7 +243,7 @@ export function renderPage({ editionRows = [], comics = [], authors = [], albert
   const comicRows = comics.filter((r) => r && r.klic && safeUrl(r.obrazek_url))
     .sort((a, b) => (Number(a.poradi) || 99) - (Number(b.poradi) || 99));
   body += '<section id="komiksy" class="sec"><h2><span class="dot"></span>Komiksy</h2>' +
-    (comicRows.length ? '<div class="comics">' + comicRows.map((c) => comicCard(c, now)).join('') + '</div>' : soon('Komiksy se načtou s nejbližším vydáním v 6:00, 12:00 nebo 18:00.')) + '</section>';
+    (comicRows.length ? '<div class="comics">' + comicRows.map((c) => comicCard(c, now)).join('') + '</div>' : soon('Komiksy se načtou s nejbližším vydáním v 6:00 nebo 18:00.')) + '</section>';
   body += '<div class="divider">' + sunflower(46) + sunflower(60) + sunflower(46) + '</div>';
 
   // --- Slevy v Albertu ---

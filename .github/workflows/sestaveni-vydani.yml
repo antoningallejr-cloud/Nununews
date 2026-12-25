@@ -7,10 +7,11 @@ on:
   workflow_dispatch:
 
   # Automatické spouštění (vypnete ho tak, že před dva řádky schedule/cron dáte "#").
-  # n8n vydává v 6, 12 a 18 h pražského času. GitHub počítá v UTC: v zimě to sedí přesně,
+  # Vydání vychází v 6 a 18 h pražského času (polední ve 12 h bylo zrušeno kvůli minutám
+  # GitHub Actions; ruční spuštění kolem poledne ho ale pořád vytvoří). GitHub počítá v UTC: v zimě to sedí přesně,
   # v létě proběhne o hodinu později (program to pozná a vydání pojmenuje správně).
   schedule:
-    - cron: '0 5,11,17 * * *'
+    - cron: '0 5,17 * * *'
 
 concurrency:
   group: nununews-data
