@@ -5,12 +5,12 @@
     "serie": "XKCD",
     "autor": "Randall Munroe",
     "archiv_url": "https://xkcd.com/archive/",
-    "nazev": "Landing Rockets",
-    "odkaz": "https://xkcd.com/3340/",
-    "obrazek_url": "https://imgs.xkcd.com/comics/landing_rockets.png",
-    "popisek": "It's just that it's not on the aerospace licensing exam for Earth, so we never had to learn it.",
-    "vydano": "2026-12-21T00:00:00.000Z",
-    "zkontrolovano_at": "2026-12-21T17:34:35.275Z"
+    "nazev": "Triple Slit Experiment",
+    "odkaz": "https://xkcd.com/3342/",
+    "obrazek_url": "https://imgs.xkcd.com/comics/triple_slit_experiment.png",
+    "popisek": "Finally, we can add a third slit to all our tiny experiments and stop having to worry about the stupid wavefunction.",
+    "vydano": "2026-12-25T00:00:00.000Z",
+    "zkontrolovano_at": "2026-12-25T16:06:30.964Z"
   },
   {
     "klic": "smbc",
@@ -18,12 +18,12 @@
     "serie": "SMBC",
     "autor": "Zach Weinersmith",
     "archiv_url": "https://www.smbc-comics.com/",
-    "nazev": "Math",
-    "odkaz": "https://www.smbc-comics.com/comic/math-6",
-    "obrazek_url": "https://www.smbc-comics.com/comics/1797819486-20261221.webp",
-    "popisek": "And don't get me started in the Shitegers.",
-    "vydano": "2026-12-21T16:30:00.000Z",
-    "zkontrolovano_at": "2026-12-21T17:34:35.275Z"
+    "nazev": "Fly",
+    "odkaz": "https://www.smbc-comics.com/comic/fly",
+    "obrazek_url": "https://www.smbc-comics.com/comics/1798095490-20261223.webp",
+    "popisek": "Kelly said the last panel was too much, but she looks so serene.",
+    "vydano": "2026-12-24T16:20:00.000Z",
+    "zkontrolovano_at": "2026-12-25T16:06:30.964Z"
   },
   {
     "klic": "avian",
@@ -31,11 +31,11 @@
     "serie": "Avian Intelligence",
     "autor": "David Revoy",
     "archiv_url": "https://www.peppercarrot.com/en/webcomics/miniFantasyTheater__Avian-Intelligence.html",
-    "nazev": "83. Rogue Avian Intelligence",
-    "odkaz": "https://www.peppercarrot.com/en/miniFantasyTheater/083.html",
-    "obrazek_url": "https://www.peppercarrot.com/0_sources/miniFantasyTheater/low-res/en_083_miniFantasyTheater.jpg",
+    "nazev": "84. Profit Strategy",
+    "odkaz": "https://www.peppercarrot.com/en/miniFantasyTheater/084.html",
+    "obrazek_url": "https://www.peppercarrot.com/0_sources/miniFantasyTheater/low-res/en_084_miniFantasyTheater.jpg",
     "popisek": "",
-    "vydano": "2026-12-16T18:30:00.000Z",
-    "zkontrolovano_at": "2026-12-21T17:34:35.275Z"
+    "vydano": "2026-12-23T18:30:00.000Z",
+    "zkontrolovano_at": "2026-12-25T16:06:30.964Z"
   }
 ]
