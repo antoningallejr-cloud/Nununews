@@ -6,10 +6,11 @@ on:
   workflow_dispatch:
 
   # Automatické spouštění (vypnete ho tak, že před dva řádky schedule/cron dáte "#").
-  # GitHub počítá čas v UTC. n8n běží v :45 hodin 2,5,8,...,23 pražského času.
-  # V zimě (UTC+1) to odpovídá níže uvedeným hodinám přesně, v létě (UTC+2) poběží o hodinu později.
+  # GitHub počítá čas v UTC. Čte se 4× denně v 5:45, 11:45, 17:45 a 23:45 pražského času
+  # (čtvrt hodiny před ranním a večerním vydáním). V létě (UTC+2) poběží o hodinu později.
+  # Dřív se četlo 8× denně, ale to se v soukromém repozitáři nevešlo do 2 000 minut měsíčně.
   schedule:
-    - cron: '45 1,4,7,10,13,16,19,22 * * *'
+    - cron: '45 4,10,16,22 * * *'
 
 # Nikdy neběží dva běhy najednou (všechny workflow zapisují do složky data/).
 concurrency:
