@@ -1,643 +1,5 @@
 [
   {
-    "url": "https://www.irozhlas.cz/zpravy-svet/odpor-vuci-sexualni-vychove-po-celem-svete-sili-stava-se-z-nej-politicky-nastroj_2612130010_lhv",
-    "status": "rejected",
-    "first_seen_at": "2026-12-12T23:43:33.205Z"
-  },
-  {
-    "url": "https://www.idnes.cz/cestovani/po-cesku/na-co-zira-masinfira-trat-092-kralupy-nad-vltavou-neratovice.A261208_211115_po-cesku_vrja",
-    "status": "accepted",
-    "title": "Na co zírá mašinfíra: Po středočeské lokálce mezi rafinerií a chemičkou",
-    "source_name": "iDNES Cestování",
-    "language": "cs",
-    "section": "cestovani",
-    "first_seen_at": "2026-12-12T23:43:33.205Z",
-    "score": 72,
-    "summary": "Dnešní Mašinfíra představuje středočeskou lokálku mezi Kralupy nad Vltavou a Neratovicemi, která vznikla v 19. století jako koncový úsek Turnovsko-kralupsko-pražské dráhy. Dnes vede od Vltavy k Labi, od rafinerie k chemičce.",
-    "summary_cs": "",
-    "b1_level": "",
-    "simplified": false,
-    "image_url": "https://1gr.cz/fotky/idnes/26/121/cl6/VRJ91791540fa_20260620_080441.jpg",
-    "article_published_at": "2026-12-12T23:00:00.000Z"
-  },
-  {
-    "url": "https://www.denik.cz/tenis/kumstat-si-na-turnaji-mistru-do-20-let-o-titul-nezahraje-vypadl-v-semifinale/",
-    "status": "accepted",
-    "title": "Kumstát na Turnaji mistrů do 20 let narazil v semifinále, titul nezíská",
-    "source_name": "Deník.cz",
-    "language": "cs",
-    "section": "novinky",
-    "first_seen_at": "2026-12-12T23:43:33.205Z",
-    "score": 50,
-    "summary": "Devatenáctiletý Jan Kumstát vypadl na Turnaji mistrů do 20 let v semifinále s Darwinem Blanchem, kterému podlehl 1:4, 4:1, 3:4 a 2:4. Titul tak nezíská a Američan Blanche se utká se Španělem Martínem Landalucem.",
-    "summary_cs": "",
-    "b1_level": "",
-    "simplified": false,
-    "image_url": "https://www.denik.cz/images/api/image/1366x768/eb3/eb31d42b-39bc-48b1-8fb3-7fd5085586c2.jpeg",
-    "article_published_at": "2026-12-12T22:01:00.000Z"
-  },
-  {
-    "url": "https://www.irozhlas.cz/zpravy-svet/v-tel-avivu-protestuji-tisice-lidi-proti-nove-vlade-zasahla-policie-k_2612122252_lhv",
-    "status": "rejected",
-    "first_seen_at": "2026-12-12T23:43:33.205Z"
-  },
-  {
-    "url": "https://www.irozhlas.cz/kultura/literatura/praha-lezi-na-srdci-mnoha-lidem-svatosovi-vydali-pohadkoveho-pruvodce-mestem_2612122230_cen",
-    "status": "accepted",
-    "title": "‚Praha leží na srdci mnoha lidem.‘ Svatošovi vydali pohádkového průvodce městem",
-    "source_name": "iROZHLAS",
-    "language": "cs",
-    "section": "novinky",
-    "first_seen_at": "2026-12-12T23:43:33.205Z",
-    "score": 80,
-    "summary": "Nová knížka Neuvěřitelná dobrodružství vodníčka Toníčka od malíře Ivana Svatoše a jeho syna Jana Eliáše Svatoše slouží dětem i rodičům jako netradiční průvodce starou Prahou. Vltavský vodníček Toníček čtenáře provází pražskými zákoutími a seznamuje je s historií města.",
-    "summary_cs": "",
-    "b1_level": "",
-    "simplified": false,
-    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/images/fd0241c554fcee0e195d7c7347e09b20.jpg?itok=wiG48WW2",
-    "article_published_at": "2026-12-12T21:30:00.000Z"
-  },
-  {
-    "url": "https://www.denik.cz/krimi/zdravotni-sestra-plzen-obzaloba-dite-vychova-pes-obojek-miska/",
-    "status": "rejected",
-    "first_seen_at": "2026-12-12T23:43:33.205Z"
-  },
-  {
-    "url": "https://www.20minutos.es/internacional/tesoro-frances-victima-nuevo-ciberataque-robos-verano_7072712_0.html",
-    "status": "rejected",
-    "first_seen_at": "2026-12-12T23:43:39.370Z"
-  },
-  {
-    "url": "https://www.20minutos.es/cinemania/noticias/muere-anos-leong-celebre-villano-junga-cristal-arma-letal_7072711_0.html",
-    "status": "rejected",
-    "first_seen_at": "2026-12-12T23:43:39.370Z"
-  },
-  {
-    "url": "https://www.20minutos.es/comunidad-valenciana/alicante/investigan-muerte-disparos-bala-hombre-guardamar-segura_7072710_0.html",
-    "status": "rejected",
-    "first_seen_at": "2026-12-12T23:43:39.370Z"
-  },
-  {
-    "url": "https://www.20minutos.es/internacional/ruso-gana-millon-dolares-loteria-no-cobra_7072709_0.html",
-    "status": "accepted",
-    "title": "Un ruso gana un millón de dólares en la lotería pero no lo cobra",
-    "source_name": "20minutos",
-    "language": "es",
-    "section": "novinky",
-    "first_seen_at": "2026-12-12T23:43:39.370Z",
-    "score": 60,
-    "summary": "Un ruso ganó un millón de dólares en la lotería, pero todavía no ha cobrado el premio. Según los organizadores del sorteo, compró su billete por unos 6 dólares. Es posible que ni siquiera sea consciente de la suerte que le ha tocado.",
-    "summary_cs": "Ruský muž vyhrál v loterii milion dolarů, ale výhru zatím nevybral. Podle organizátorů sorteio si koupil lístek za zhruba 6 dolarů. Možná si ani neuvědomuje, jaké štěstí měl.",
-    "b1_level": "A2",
-    "simplified": false,
-    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/12/6b1dc78e25bbb5-74345873.jpeg",
-    "article_published_at": "2026-12-12T22:16:25.000Z"
-  },
-  {
-    "url": "https://www.20minutos.es/cataluna/aec-acuerda-nuevas-movilizaciones-huelgas-educacion-catalana-segundo-trimestre_7072707_0.html",
-    "status": "rejected",
-    "first_seen_at": "2026-12-12T23:43:39.370Z"
-  },
-  {
-    "url": "https://www.20minutos.es/television/miguel-frigenti-alexia-rivas-estallan-contra-las-campos-si-no-quieren-que-opinemos-los-periodistas-que-no-vendan-su-vida_7072702_0.html",
-    "status": "rejected",
-    "first_seen_at": "2026-12-12T23:43:39.370Z"
-  },
-  {
-    "url": "https://www.20minutos.es/internacional/trump-responde-invitacion-zelenski-ucrania-cuanto-paz-ire_7072704_0.html",
-    "status": "rejected",
-    "first_seen_at": "2026-12-12T23:43:39.370Z"
-  },
-  {
-    "url": "https://www.20minutos.es/nacional/feijoo-revela-formara-gobierno-centroderecha-reformista-defendera-politica-europea-refuerzo-fronterizo_7072700_0.html",
-    "status": "rejected",
-    "first_seen_at": "2026-12-12T23:43:53.489Z"
-  },
-  {
-    "url": "https://www.20minutos.es/nacional/dos-acertantes-primitiva-ganan-mas-600-000-euros-bote-sube-16-3-millones_7072701_0.html",
-    "status": "rejected",
-    "first_seen_at": "2026-12-12T23:43:53.489Z"
-  },
-  {
-    "url": "https://www.20minutos.es/television/reaccion-juan-val-felicitacion-navidad-familia-real-foto-podria-ser-un-domingo-7-abril_7072697_0.html",
-    "status": "rejected",
-    "first_seen_at": "2026-12-12T23:43:53.489Z"
-  },
-  {
-    "url": "https://www.20minutos.es/nacional/alvarez-toledo-junto-corina-machado-vamos-derribar-dictadura-delcy-derribamos-muro-sanchez_7072699_0.html",
-    "status": "rejected",
-    "first_seen_at": "2026-12-12T23:43:53.489Z"
-  },
-  {
-    "url": "https://www.xataka.com/magnet/1962-remoto-pueblo-tanzania-sufrio-epidemia-risas-a-dia-hoy-todavia-no-hemos-logrado-curarla-1",
-    "status": "accepted",
-    "title": "En 1962 un remoto pueblo de Tanzania sufrió una epidemia de risas. A día de hoy todavía no hemos logrado curarla",
-    "source_name": "Xataka",
-    "language": "es",
-    "section": "ai",
-    "first_seen_at": "2026-12-12T23:43:53.489Z",
-    "score": 60,
-    "summary": "En 1962 un pueblo remoto de Tanzania sufrió una epidemia de risas. Todo empezó cuando tres alumnas de un colegio misionero femenino de Kashasha comenzaron a bromear. Dos médicos recopilaron los hechos de aquel episodio, ocurrido el 30 de enero de 1962.",
-    "summary_cs": "V roce 1962 postihla vzdálenou tanzanskou vesnici epidemie smíchu. Všechno začalo, když tři žačky dívčí misijní školy v Kashasze začaly žertovat. Dva lékaři zdokumentovali tyto události, k nimž došlo 30. ledna 1962.",
-    "b1_level": "B2",
-    "simplified": true,
-    "image_url": "",
-    "article_published_at": "2026-12-12T21:01:20.000Z"
-  },
-  {
-    "url": "https://www.20minutos.es/deportes/tenis/martin-landaluce-disputara-titulo-las-next-gen-atp-finals-despues-tumbar-rei-sakamoto_7072696_0.html",
-    "status": "accepted",
-    "title": "Martín Landaluce disputará el título de las Next Gen ATP Finals después de tumbar a Rei Sakamoto",
-    "source_name": "20minutos",
-    "language": "es",
-    "section": "novinky",
-    "first_seen_at": "2026-12-12T23:43:53.489Z",
-    "score": 70,
-    "summary": "Martín Landaluce ha eliminado a Rei Sakamoto en las semifinales de las Next Gen ATP Finals. El tenista español ganó el partido en cuatro sets. Disputará la final contra Darwin Blanch o Jan Kumstát.",
-    "summary_cs": "Martín Landaluce vyřadil Rei Sakamota v semifinále Next Gen ATP Finals. Španělský tenista zvítězil ve čtyřech setech. Ve finále nastoupí proti Darwinu Blanchovi nebo Janu Kumstátovi.",
-    "b1_level": "B1",
-    "simplified": false,
-    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/12/6b1db5d1c60f36-19232935.r_d.1447-773-6546.jpeg",
-    "article_published_at": "2026-12-12T21:00:34.000Z"
-  },
-  {
-    "url": "https://www.20minutos.es/gente/tu-horoscopo-diario-domingo-13-diciembre-2026_7072695_0.html",
-    "status": "rejected",
-    "first_seen_at": "2026-12-12T23:43:53.489Z"
-  },
-  {
-    "url": "https://www.20minutos.es/internacional/detenidos-disturbios-producidos-manifestacion-conta-nuevo-gobierno-gadi-eisenkot-tel-aviv_7072694_0.html",
-    "status": "rejected",
-    "first_seen_at": "2026-12-12T23:43:57.770Z"
-  },
-  {
-    "url": "https://www.20minutos.es/gente/comentario-travis-kelce-que-aviva-los-rumores-embarazo-taylor-swift_7072693_0.html",
-    "status": "rejected",
-    "first_seen_at": "2026-12-12T23:43:57.770Z"
-  },
-  {
-    "url": "https://www.20minutos.es/ciencia/asi-lugar-mas-alienigena-tierra-lagos-acido-crateres-magna-nubes-gas-metros-bajo-nivel-mar_7072690_0.html",
-    "status": "accepted",
-    "title": "Así es el lugar más 'alienígena' de la Tierra: lagos de ácido, cráteres de magma y nubes de gas a 100 metros bajo el nivel del mar",
-    "source_name": "20minutos Ciencia",
-    "language": "es",
-    "section": "veda",
-    "first_seen_at": "2026-12-12T23:43:57.770Z",
-    "score": 72,
-    "summary": "La depresión de Danakil está en Etiopía. Es una zona donde se separan tres placas tectónicas. Está a 100 metros por debajo del nivel del mar. Tiene lagos de ácido, cráteres de magma y nubes de gas.",
-    "summary_cs": "Depresi Danakil se nachází v Etiopii. Je to oblast, kde se oddalují tři tektonické desky. Leží 100 metrů pod hladinou moře. Jsou tu kyselá jezera, magmatické krátery a oblaka plynu.",
-    "b1_level": "B2",
-    "simplified": true,
-    "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/12/6b1dab06900935-82751667.jpeg",
-    "article_published_at": "2026-12-12T20:46:39.000Z"
-  },
-  {
-    "url": "https://phys.org/news/2026-12-biosensor-millions-birds-halt-animal.html",
-    "status": "accepted",
-    "title": "New biosensor could save millions of birds and halt the animal-to-human spread of avian influenza",
-    "source_name": "Phys.org",
-    "language": "en",
-    "section": "veda",
-    "first_seen_at": "2026-12-12T23:44:09.006Z",
-    "score": 70,
-    "summary": "Researchers present a new biosensor intended to protect birds and stop avian influenza from spreading to humans. The snippet notes that zoonotic pathogens remain a constant public health threat.",
-    "summary_cs": "",
-    "b1_level": "",
-    "simplified": false,
-    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-biosensor-could-sa.jpg",
-    "article_published_at": "2026-12-12T23:30:01.000Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-    "status": "rejected",
-    "first_seen_at": "2026-12-12T23:44:09.006Z"
-  },
-  {
-    "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
-    "status": "rejected",
-    "first_seen_at": "2026-12-12T23:44:09.006Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-    "status": "rejected",
-    "first_seen_at": "2026-12-12T23:44:09.006Z"
-  },
-  {
-    "url": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/",
-    "status": "accepted",
-    "title": "STAT+: At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma",
-    "source_name": "STAT News",
-    "language": "en",
-    "section": "veda",
-    "first_seen_at": "2026-12-12T23:44:09.006Z",
-    "score": 70,
-    "summary": "The ASH meeting opened with promising data on Beam's sickle cell therapy. Experts also debated whether multiple myeloma might be considered curable.",
-    "summary_cs": "",
-    "b1_level": "",
-    "simplified": false,
-    "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/afnohouses12.12.26-1024x576.jpg",
-    "article_published_at": "2026-12-12T22:49:42.000Z"
-  },
-  {
-    "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
-    "status": "rejected",
-    "first_seen_at": "2026-12-12T23:44:09.006Z"
-  },
-  {
-    "url": "https://www.theguardian.com/politics/2026/dec/12/burnham-pledges-youth-clubs-libraries-and-green-spaces-for-deprived-english-towns",
-    "status": "rejected",
-    "first_seen_at": "2026-12-12T23:44:09.006Z"
-  },
-  {
-    "url": "https://medicalxpress.com/news/2026-12-short-immunotherapy-multiple-myeloma-patients.html",
-    "status": "accepted",
-    "title": "Short-course immunotherapy eliminates detectable multiple myeloma in 92% of patients in clinical trial",
-    "source_name": "MedicalXpress",
-    "language": "en",
-    "section": "veda",
-    "first_seen_at": "2026-12-12T23:44:09.006Z",
-    "score": 85,
-    "summary": "A short course of immunotherapy eliminated detectable residual cancer in 92% of multiple myeloma patients in a phase 2 clinical trial. All 10 patients who reached the one-year follow-up remained negative for minimal residual disease.",
-    "summary_cs": "",
-    "b1_level": "",
-    "simplified": false,
-    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/multiple-myeloma-1.jpg",
-    "article_published_at": "2026-12-12T22:00:04.000Z"
-  },
-  {
-    "url": "https://phys.org/news/2026-12-dark-fandom-criminals-bodies.html",
-    "status": "rejected",
-    "first_seen_at": "2026-12-12T23:44:09.006Z"
-  },
-  {
-    "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
-    "status": "rejected",
-    "first_seen_at": "2026-12-12T23:44:09.006Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo?at_medium=RSS&at_campaign=rss",
-    "status": "accepted",
-    "title": "Drama, chaos and uncertainty - a game to sum up Man City's season",
-    "source_name": "BBC News",
-    "language": "en",
-    "section": "novinky",
-    "first_seen_at": "2026-12-12T23:44:09.006Z",
-    "score": 40,
-    "summary": "Manchester City drew 3-3 with Chelsea in a dramatic 101-minute match. The article describes it as a summary of the club's chaotic season.",
-    "summary_cs": "",
-    "b1_level": "",
-    "simplified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8477/live/de1ba2d0-f66c-11f1-87da-8f7c42777607.jpg",
-    "article_published_at": "2026-12-12T21:19:01.000Z"
-  },
-  {
-    "url": "https://phys.org/news/2026-12-cells-protein-genes.html",
-    "status": "accepted",
-    "title": "How cells use protein levels to control genes",
-    "source_name": "Phys.org",
-    "language": "en",
-    "section": "veda",
-    "first_seen_at": "2026-12-12T23:44:09.006Z",
-    "score": 65,
-    "summary": "Researchers describe how cells use protein levels to control gene activity. Gene regulation determines when and where genes are activated as cells develop and specialize.",
-    "summary_cs": "",
-    "b1_level": "",
-    "simplified": false,
-    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/microscopic-image-of-a.jpg",
-    "article_published_at": "2026-12-12T21:00:01.000Z"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-    "status": "rejected",
-    "first_seen_at": "2026-12-12T23:44:09.006Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/c6jd7494ynp8o?at_medium=RSS&at_campaign=rss",
-    "status": "rejected",
-    "first_seen_at": "2026-12-12T23:44:09.006Z"
-  },
-  {
-    "url": "https://www.goodnewsnetwork.org/freshwater-fish-populations-increased-over-last-1-4-century-in-england/",
-    "status": "accepted",
-    "title": "Freshwater Fish Populations Increased Over Last 1/4 Century, ‘Encouraging’ Numbers From England’s Rivers",
-    "source_name": "Good News Network",
-    "language": "en",
-    "section": "novinky",
-    "first_seen_at": "2026-12-12T23:44:09.006Z",
-    "score": 80,
-    "summary": "A new study shows that freshwater fish populations in England's rivers have increased over the past two decades. Researchers also found that the range of fish species has risen since 2000.",
-    "summary_cs": "",
-    "b1_level": "",
-    "simplified": false,
-    "image_url": "",
-    "article_published_at": "2026-12-12T19:00:25.000Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo?at_medium=RSS&at_campaign=rss",
-    "status": "rejected",
-    "first_seen_at": "2026-12-12T23:44:09.006Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/sport/boxing/articles/cj3vg0en3d2qo?at_medium=RSS&at_campaign=rss",
-    "status": "rejected",
-    "first_seen_at": "2026-12-12T23:44:09.006Z"
-  },
-  {
-    "url": "https://www.goodnewsnetwork.org/blind-boy-creates-first-track-records-for-8-yo-age-group/",
-    "status": "accepted",
-    "title": "Blind Boy Creates First Track Records for 8-yo Age Group So Other Kids Could Set a Goal",
-    "source_name": "Good News Network",
-    "language": "en",
-    "section": "novinky",
-    "first_seen_at": "2026-12-12T23:44:09.006Z",
-    "score": 90,
-    "summary": "Eight-year-old Balthazar Winter, who is registered blind, organized the first timed events for blind children his age. He set the first records for that age group at 400m, 800m, 1.5km and 2km.",
-    "summary_cs": "",
-    "b1_level": "",
-    "simplified": false,
-    "image_url": "",
-    "article_published_at": "2026-12-12T16:00:46.000Z"
-  },
-  {
-    "url": "https://www.goodnewsnetwork.org/instead-of-breast-cancer-surgery-tumors-can-be-frozen-phase-iii-trial-is-100-successful/",
-    "status": "accepted",
-    "title": "Instead of Breast Cancer Surgery, Tumors Can be Frozen – Phase III Trial is 100% Successful",
-    "source_name": "Good News Network",
-    "language": "en",
-    "section": "novinky",
-    "first_seen_at": "2026-12-12T23:44:09.006Z",
-    "score": 80,
-    "summary": "A less invasive outpatient procedure can freeze breast cancer tumors, depriving their cells of oxygen and destroying them. A new phase III trial of the procedure is reported as 100% successful.",
-    "summary_cs": "",
-    "b1_level": "",
-    "simplified": false,
-    "image_url": "",
-    "article_published_at": "2026-12-12T13:00:14.000Z"
-  },
-  {
-    "url": "https://www.goodnewsnetwork.org/events061212/",
-    "status": "accepted",
-    "title": "Good News in History, December 12",
-    "source_name": "Good News Network",
-    "language": "en",
-    "section": "novinky",
-    "first_seen_at": "2026-12-12T23:44:09.006Z",
-    "score": 60,
-    "summary": "Edvard Munch, the Norwegian painter known for The Scream, was born 163 years ago today. One of his works later commanded the highest price ever paid for a painting at auction.",
-    "summary_cs": "",
-    "b1_level": "",
-    "simplified": false,
-    "image_url": "",
-    "article_published_at": "2026-12-12T08:00:00.000Z"
-  },
-  {
-    "url": "https://www.denik.cz/spolecnost/tydenni-horoskop-od-14-prosince/",
-    "status": "rejected",
-    "first_seen_at": "2026-12-13T03:26:48.845Z"
-  },
-  {
-    "url": "https://www.denik.cz/doprava/kamery-odhali-ridice-bez-dalnicni-znamky-pokuty-ale-nechodi-to-se-ma-zmenit/",
-    "status": "accepted",
-    "title": "Kamery odhalí řidiče bez dálniční známky, pokuty ale nechodí. To se má změnit",
-    "source_name": "Deník.cz",
-    "language": "cs",
-    "section": "novinky",
-    "first_seen_at": "2026-12-13T03:26:48.845Z",
-    "score": 55,
-    "summary": "Kamery na dálnicích čtou registrační značky, ale řidič za chybějící elektronickou dálniční známku pokutu poštou nedostane, sankci uloží jen hlídka na silnici. Ministerstvo dopravy proto zvažuje přechod na automatické pokuty podle zahraničních vzorů.",
-    "summary_cs": "",
-    "b1_level": "",
-    "simplified": false,
-    "image_url": "https://www.denik.cz/images/api/image/1366x768/3e7/3e76a0b8-1a02-412c-83ef-bf6b3cc31042.jpeg",
-    "article_published_at": "2026-12-13T03:00:00.000Z"
-  },
-  {
-    "url": "https://muyinteresante.okdiario.com/uncategorized/de-263-a-642-kilometros-por-que-los-electricos-de-renault-llevan-baterias-tan-diferentes.html",
-    "status": "accepted",
-    "title": "De 263 a 642 kilómetros: por qué los eléctricos de Renault llevan baterías tan diferentes",
-    "source_name": "Muy Interesante",
-    "language": "es",
-    "section": "veda",
-    "first_seen_at": "2026-12-13T03:26:53.774Z",
-    "score": 60,
-    "summary": "Un coche que circula cada día por calles estrechas necesita cosas distintas que uno que viaja con cinco personas y el maletero lleno. Durante años, el debate sobre los coches eléctricos se centró casi solo en una cifra: cuántos kilómetros se pueden recorrer antes de recargar. El titular indica que los eléctricos de Renault tienen baterías muy distintas, con autonomías de entre 263 y 642 kilómetros.",
-    "summary_cs": "Auto, které denně jezdí po úzkých ulicích, potřebuje něco jiného než vůz, který vyráží s pěti cestujícími a plným kufrem. Léta se debata o elektromobilech točila téměř jen kolem jediného čísla: kolik kilometrů lze ujet před dobitím. Titulek uvádí, že elektromobily Renault mají velmi rozdílné baterie, s dojezdem od 263 do 642 kilometrů.",
-    "b1_level": "B2",
-    "simplified": true,
-    "image_url": "",
-    "article_published_at": "2026-12-12T23:00:00.000Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss",
-    "status": "rejected",
-    "first_seen_at": "2026-12-13T03:27:04.205Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
-    "status": "accepted",
-    "title": "Escaped tiger recaptured alive in India after a week on loose",
-    "source_name": "BBC News",
-    "language": "en",
-    "section": "novinky",
-    "first_seen_at": "2026-12-13T03:27:04.205Z",
-    "score": 70,
-    "summary": "An escaped tiger was recaptured alive in India after a week on the loose, following an intensive search that used elephants, armed commandos, thermal drones and live goats.",
-    "summary_cs": "",
-    "b1_level": "",
-    "simplified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/632f/live/8acd1ec0-f693-11f1-8f90-d52a49eac251.jpg",
-    "article_published_at": "2026-12-13T02:25:54.000Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/cmr4gpre6pxxo?at_medium=RSS&at_campaign=rss",
-    "status": "accepted",
-    "title": "Pride and Prejudice fans fired-up over 'feminist' scene - how far is too far when reinventing a classic?",
-    "source_name": "BBC News",
-    "language": "en",
-    "section": "novinky",
-    "first_seen_at": "2026-12-13T03:27:04.205Z",
-    "score": 40,
-    "summary": "The new Pride and Prejudice series has drawn fan debate over a 'feminist' scene and changes to some characters.",
-    "summary_cs": "",
-    "b1_level": "",
-    "simplified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60d2/live/4a558560-f555-11f1-a177-cdd300155b36.jpg",
-    "article_published_at": "2026-12-13T02:21:28.000Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/cq23j55pjzryo?at_medium=RSS&at_campaign=rss",
-    "status": "rejected",
-    "first_seen_at": "2026-12-13T03:27:04.205Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/cqkgm3p4y5lvo?at_medium=RSS&at_campaign=rss",
-    "status": "rejected",
-    "first_seen_at": "2026-12-13T03:27:04.205Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
-    "status": "accepted",
-    "title": "How to keep your parcels safe from thieves ahead of Christmas",
-    "source_name": "BBC News",
-    "language": "en",
-    "section": "novinky",
-    "first_seen_at": "2026-12-13T03:27:04.205Z",
-    "score": 60,
-    "summary": "Experts share practical tips on preventing doorstep parcel theft ahead of Christmas and explain what to do if a parcel is stolen.",
-    "summary_cs": "",
-    "b1_level": "",
-    "simplified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a510/live/4295cdc0-f53d-11f1-9603-853cf5de6bc0.jpg",
-    "article_published_at": "2026-12-13T01:30:35.000Z"
-  },
-  {
-    "url": "https://phys.org/news/2026-12-disinformation-delaying-climate-action-universities.html",
-    "status": "rejected",
-    "first_seen_at": "2026-12-13T03:27:04.205Z"
-  },
-  {
-    "url": "https://medicalxpress.com/news/2026-12-doctors-urge-early-measles-shots.html",
-    "status": "accepted",
-    "title": "Doctors now urge early measles shots for more babies",
-    "source_name": "MedicalXpress",
-    "language": "en",
-    "section": "veda",
-    "first_seen_at": "2026-12-13T03:27:04.205Z",
-    "score": 70,
-    "summary": "Under new American Academy of Pediatrics guidance, more babies and young children can get early measles shots as the disease spreads widely, instead of the usual first MMR shot at 12 to 15 months.",
-    "summary_cs": "",
-    "b1_level": "",
-    "simplified": false,
-    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2018/toddler.jpg",
-    "article_published_at": "2026-12-13T01:30:01.000Z"
-  },
-  {
-    "url": "https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions",
-    "status": "rejected",
-    "first_seen_at": "2026-12-13T03:27:04.205Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/cqde1jzkkw5wo?at_medium=RSS&at_campaign=rss",
-    "status": "rejected",
-    "first_seen_at": "2026-12-13T03:27:04.205Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
-    "status": "accepted",
-    "title": "It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
-    "source_name": "BBC World",
-    "language": "en",
-    "section": "novinky",
-    "first_seen_at": "2026-12-13T03:27:04.205Z",
-    "score": 55,
-    "summary": "In a BBC interview, Karan Johar discusses Kabhi Khushi Kabhie Gham as the Bollywood family drama marks its 25th anniversary.",
-    "summary_cs": "",
-    "b1_level": "",
-    "simplified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fad/live/7bfe9ab0-f63c-11f1-bbc1-63997c6f5d9c.jpg",
-    "article_published_at": "2026-12-13T00:33:20.000Z"
-  },
-  {
-    "url": "https://phys.org/news/2026-12-doppelgnger-frogs-reveal-evolutionary.html",
-    "status": "accepted",
-    "title": "Doppelgänger frogs reveal separate evolutionary origins",
-    "source_name": "Phys.org",
-    "language": "en",
-    "section": "veda",
-    "first_seen_at": "2026-12-13T03:27:04.205Z",
-    "score": 85,
-    "summary": "Researchers at the University of Hawaiʻi at Mānoa identified a new genus of tree-dwelling frogs that look nearly identical to related species, revealing a previously unrecognized branch of evolutionary history.",
-    "summary_cs": "",
-    "b1_level": "",
-    "simplified": false,
-    "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/look-alike-doppelgnger.jpg",
-    "article_published_at": "2026-12-13T00:30:01.000Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/cj752gxznryxo?at_medium=RSS&at_campaign=rss",
-    "status": "rejected",
-    "first_seen_at": "2026-12-13T03:27:04.205Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
-    "status": "rejected",
-    "first_seen_at": "2026-12-13T03:27:04.205Z"
-  },
-  {
-    "url": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-mosque-security-guard-killed",
-    "status": "rejected",
-    "first_seen_at": "2026-12-13T03:27:04.205Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
-    "status": "accepted",
-    "title": "Christmas rail travel and last day for post: Your essential guide to the festive period",
-    "source_name": "BBC News",
-    "language": "en",
-    "section": "novinky",
-    "first_seen_at": "2026-12-13T03:27:04.205Z",
-    "score": 60,
-    "summary": "A practical guide covers roads, supermarkets, GPs, dentists, rail travel and the last day for post over the Christmas and New Year period.",
-    "summary_cs": "",
-    "b1_level": "",
-    "simplified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c66/live/1c555c60-f485-11f1-aca7-67635249aad1.jpg",
-    "article_published_at": "2026-12-13T00:10:35.000Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
-    "status": "accepted",
-    "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
-    "source_name": "BBC News",
-    "language": "en",
-    "section": "novinky",
-    "first_seen_at": "2026-12-13T03:27:04.205Z",
-    "score": 55,
-    "summary": "A £22 pigeon cap illustrates how British museums have changed over the last 20 years, with more focus on parties, shops and experiences.",
-    "summary_cs": "",
-    "b1_level": "",
-    "simplified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aeed/live/d527a440-f580-11f1-a11e-7d1d67700488.jpg",
-    "article_published_at": "2026-12-13T00:03:30.000Z"
-  },
-  {
-    "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
-    "status": "accepted",
-    "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-    "source_name": "Simon Willison",
-    "language": "en",
-    "section": "ai",
-    "first_seen_at": "2026-12-13T03:27:04.205Z",
-    "score": 50,
-    "summary": "A video introduces the datasette-auth-atproto plugin, which lets users sign in to Datasette with Bluesky or another AT Protocol identity, and explains Datasette permissions.",
-    "summary_cs": "",
-    "b1_level": "",
-    "simplified": false,
-    "image_url": "",
-    "article_published_at": "2026-12-12T23:54:53.000Z"
-  },
-  {
-    "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
-    "status": "accepted",
-    "title": "datasette-auth-atproto 0.1",
-    "source_name": "Simon Willison",
-    "language": "en",
-    "section": "ai",
-    "first_seen_at": "2026-12-13T03:27:04.205Z",
-    "score": 45,
-    "summary": "Version 0.1 of datasette-auth-atproto, a new authentication plugin, lets users sign in to any Datasette instance with a Bluesky account or other compatible AT Protocol identifier.",
-    "summary_cs": "",
-    "b1_level": "",
-    "simplified": false,
-    "image_url": "",
-    "article_published_at": "2026-12-12T23:35:39.000Z"
-  },
-  {
-    "url": "https://www.findingtheuniverse.com/best-camera-for-beginners/",
-    "status": "rejected",
-    "first_seen_at": "2026-12-13T03:27:04.205Z"
-  },
-  {
     "url": "https://www.irozhlas.cz/zpravy-domov/za-rostouci-pocet-poskozenych-borovic-muze-sucho-v-pardubickem-lesoparku-jich_2612130600_aln",
     "status": "accepted",
     "title": "Za rostoucí počet poškozených borovic může sucho. V pardubickém lesoparku jich proto padne více než 150",
@@ -78100,5 +77462,299 @@
     "simplified": false,
     "image_url": "",
     "article_published_at": "2026-12-26T04:28:36.000Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/vdecim-mu-za-ze-jsem-nazivu-vytahl-ridicku-z-potapejiciho-se-auta-poznal-v-ni_2612270620_ako",
+    "status": "accepted",
+    "title": "‚Vděčím mu za to, že jsem naživu.‘ Vytáhl řidičku z potápějícího se auta, poznal v ní svou známou",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-27T05:28:31.138Z",
+    "score": 85,
+    "summary": "Jakub Vrbka zachránil v květnu řidičku, která zůstala uvězněná v potápějícím se autě v rybníce. Doplaval k vozu a vytáhl ji na poslední chvíli, přičemž se ukázalo, že jde o jeho sousedku.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/uploader/untitled_design_261216-075332_ako.jpg?itok=XhpvrJ0j",
+    "article_published_at": "2026-12-27T05:20:00.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/bydleni/skladovani-ve-sklepe/",
+    "status": "accepted",
+    "title": "Dobře uspořádaný sklep šetří místo i peníze. Co se do něj vyplatí uložit",
+    "source_name": "Deník.cz",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-27T05:28:31.138Z",
+    "score": 60,
+    "summary": "Suchý a dobře uspořádaný sklep může uvolnit místo v bytě, pomoci s uchováváním potravin a omezit zbytečné výdaje. Článek radí, co se do sklepa vyplatí uložit.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.denik.cz/images/api/image/1366x768/f46/f46c0d48-fcdc-4865-bd4f-b363b9f8f36d.jpeg",
+    "article_published_at": "2026-12-27T05:00:00.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/kultura/kviz-slunce-seno-a-par-facek-zdenek-troska/",
+    "status": "accepted",
+    "title": "KVÍZ: Slunce, seno... Dokážete doplnit hlášky z legendární trilogie?",
+    "source_name": "Deník.cz",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-27T05:28:31.138Z",
+    "score": 40,
+    "summary": "Kvíz otestuje znalost hlášek, postav a komických situací ze všech tří dílů trilogie Slunce, seno a pár facek Zdeňka Trošky. Komedii uvede televize Prima v neděli ve 20.15.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.denik.cz/images/api/image/1366x768/427/427f9627-87dc-41cc-b5cf-d1f4e37603ad.jpeg",
+    "article_published_at": "2026-12-27T04:30:00.000Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zpravy-domov/jedno-rizeni-jedno-razitko-stavebni-rizeni-bude-mit-od-ledna-na-starosti-jeden_2612270500_vdv",
+    "status": "rejected",
+    "first_seen_at": "2026-12-27T05:28:31.138Z"
+  },
+  {
+    "url": "https://www.denik.cz/historie/jan-jesensky-johannes-kepler-hvezdy-vesmir/",
+    "status": "accepted",
+    "title": "Spojily je hvězdy. Jesenský i Kepler se narodili v týž den, předurčil jim osud",
+    "source_name": "Deník.cz",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-27T05:28:31.138Z",
+    "score": 60,
+    "summary": "Ján Jesenský se narodil 27. prosince 1566 ve Vratislavi a Johannes Kepler přišel na svět ve stejný den o pět let později. Článek připomíná jejich osudy a Kepler přežil Jesenského o devět let.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.denik.cz/images/api/image/1366x768/99d/99dc9034-b344-4e8f-b862-768ff0697bd1.jpeg",
+    "article_published_at": "2026-12-27T04:00:00.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/ekonomika/cesko-bydleni-reality-prodej-pronajem-cena/",
+    "status": "accepted",
+    "title": "Realitní trh se mění. Bytů přibývá, kupující mohou usmlouvat i milion",
+    "source_name": "Deník.cz",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-27T05:28:31.138Z",
+    "score": 55,
+    "summary": "Na realitním trhu přibývá bytů a kupující mohou usmlouvat slevu i ve výši milionu korun. Prodeje trvají déle, plošný propad cen však velcí hráči zatím nečekají.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.denik.cz/images/api/image/1366x768/8fb/8fbe58ed-f360-4a86-9b32-3b73bb4ff275.jpeg",
+    "article_published_at": "2026-12-27T03:30:00.000Z"
+  },
+  {
+    "url": "https://www.denik.cz/spolecnost/tydenni-horoskop-od-28-prosince/",
+    "status": "rejected",
+    "first_seen_at": "2026-12-27T05:28:31.138Z"
+  },
+  {
+    "url": "https://www.denik.cz/ekonomika/ceny-potravin-2027-co-zdrazi-prehled/",
+    "status": "accepted",
+    "title": "Ceny potravin v roce 2027 porostou. Známe seznam zboží, které v obchodech zdraží",
+    "source_name": "Deník.cz",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-27T05:28:31.138Z",
+    "score": 50,
+    "summary": "Experti očekávají, že ceny potravin v roce 2027 vzrostou o pár procent kvůli dražším energiím a pohonným hmotám. Velké cenové šoky ale znalci nepředpokládají.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.denik.cz/images/api/image/1366x768/8b7/8b7aacfe-88a4-4b3b-8039-b70deef04e77.jpeg",
+    "article_published_at": "2026-12-27T03:00:00.000Z"
+  },
+  {
+    "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/nejvic-si-odpocinu-kdyz-si-na-chalupe-lehnu-na-pec-a-moje-zena-pode-mnou_2612270010_nob",
+    "status": "accepted",
+    "title": "Nejvíc si odpočinu, když si na chalupě lehnu na pec a moje žena pode mnou přikládá, říká Jiří Strach",
+    "source_name": "iROZHLAS",
+    "language": "cs",
+    "section": "novinky",
+    "first_seen_at": "2026-12-27T05:28:31.138Z",
+    "score": 50,
+    "summary": "Režisér Jiří Strach v rozhovoru popisuje, že si nejvíc odpočine na chalupě na peci, zatímco mu žena přikládá. Zmiňuje také své pohádky Anděl Páně a jeho pokračování.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://www.irozhlas.cz/sites/default/files/styles/zpravy_maly_nahled/public/images/f4553464006e515f5cc9b1c8fe327b1d.jpg?itok=S31y9fn0",
+    "article_published_at": "2026-12-26T23:10:00.000Z"
+  },
+  {
+    "url": "http://www.osel.cz/15226-aerogel-o-tloustce-5-milimetru-odola-teplotam-zhave-lavy.html",
+    "status": "accepted",
+    "title": "Aerogel o tloušťce 5 milimetrů odolá teplotám žhavé lávy",
+    "source_name": "OSEL.cz",
+    "language": "cs",
+    "section": "veda",
+    "first_seen_at": "2026-12-27T05:28:31.138Z",
+    "score": 75,
+    "summary": "Čínská společnost Hebei Zhongzeng vyvinula aerogel o tloušťce 5 milimetrů, který odolá teplotám přesahujícím 1 000 °C. Materiál tvoří z více než 90 procent prázdný prostor a své možnosti předvedl s plynovými hořáky.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "",
+    "article_published_at": "2026-12-26T23:00:00.000Z"
+  },
+  {
+    "url": "https://www.idnes.cz/cestovani/po-cesku/na-co-zira-masinfira-301-olomouc-nezamyslice-kromerizska-draha.A261220_184402_po-cesku_vrja",
+    "status": "accepted",
+    "title": "Na co zírá mašinfíra: S Hurvínkem pod dráty z Olomouce do Nezamyslic",
+    "source_name": "iDNES Cestování",
+    "language": "cs",
+    "section": "cestovani",
+    "first_seen_at": "2026-12-27T05:28:31.138Z",
+    "score": 45,
+    "summary": "Poslední Mašinfíra roku 2026 vede historickým vlakem z Olomouce přes Prostějov až do Nezamyslic, včetně jízdy po elektrifikované trati 301. Vlak Hurvínek M131.1454 provozuje spolek Kroměřížská dráha.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://1gr.cz/fotky/idnes/26/122/cl6/VRJb80bd14a27_20260328_163426.jpg",
+    "article_published_at": "2026-12-26T23:00:00.000Z"
+  },
+  {
+    "url": "https://www.20minutos.es/ofertas-descuentos/los-guisos-tambien-se-modernizan-las-ollas-expres-se-hacen-electricas-funcionan-igual-mejor-que-las-antes_7077673_0.html",
+    "status": "rejected",
+    "first_seen_at": "2026-12-27T05:28:32.280Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-27T05:28:41.622Z"
+  },
+  {
+    "url": "https://www.theguardian.com/australia-news/2026/dec/27/up-to-88-per-swim-victorian-council-latest-to-consider-closing-or-scaling-back-public-pools-over-cost",
+    "status": "accepted",
+    "title": "Up to $88 per swim: Victorian council latest to consider closing or scaling back public pools over cost",
+    "source_name": "The Guardian World",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-27T05:28:41.622Z",
+    "score": 40,
+    "summary": "Royal Life Saving Australia estimates that $13.4bn is needed to repair or replace 500 Australian public pools reaching the end of their lifespan. Five public pools in a cluster of small towns in central Victoria now face the threat of permanent closure.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://i.guim.co.uk/img/media/f151ad2e7cb4919bc346b6a212dadd58fc6b5f01/203_0_1658_1326/master/1658.jpg?width=140&quality=85&auto=format&fit=max&s=b0fc3a75710270557afc66784570ff31",
+    "article_published_at": "2026-12-27T05:12:28.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-27T05:28:41.622Z"
+  },
+  {
+    "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+    "status": "rejected",
+    "first_seen_at": "2026-12-27T05:28:41.622Z"
+  },
+  {
+    "url": "https://www.theguardian.com/world/2026/dec/27/kerala-nun-fight-for-justice-catholic-bishop",
+    "status": "rejected",
+    "first_seen_at": "2026-12-27T05:28:41.622Z"
+  },
+  {
+    "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+    "status": "rejected",
+    "first_seen_at": "2026-12-27T05:28:41.622Z"
+  },
+  {
+    "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
+    "status": "rejected",
+    "first_seen_at": "2026-12-27T05:28:41.622Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-27T05:28:41.622Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/c6x22ywwq58eo?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-27T05:28:41.622Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+    "status": "accepted",
+    "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+    "source_name": "BBC News",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-27T05:28:41.622Z",
+    "score": 60,
+    "summary": "Nigerians are finding ways to enjoy the month-long 'Detty December' party season despite economic woes. The article asks how they celebrate without spending money they cannot afford.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81df/live/40accde0-fe0e-11f1-946f-6352b676968a.jpg",
+    "article_published_at": "2026-12-27T00:03:03.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-27T05:28:41.622Z"
+  },
+  {
+    "url": "https://www.theguardian.com/us-news/2026/dec/26/kwanzaa-60th-anniversary-celebration",
+    "status": "accepted",
+    "title": "Millions of Americans celebrate beginning of 60th anniversary of Kwanzaa",
+    "source_name": "The Guardian World",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-27T05:28:41.622Z",
+    "score": 75,
+    "summary": "Millions of people across the US gathered on Saturday to celebrate the beginning of Kwanzaa, marking the 60th anniversary of the Pan-African festive holiday. More Americans are publicly honoring the holiday, which is often a private celebration.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://i.guim.co.uk/img/media/dfe97c971e8e8b12f21ca5193771f1f2f98c1f0f/379_0_2997_2398/master/2997.jpg?width=140&quality=85&auto=format&fit=max&s=d7d5e9e9d3106ca3e023bbbdbc0f729a",
+    "article_published_at": "2026-12-26T23:44:34.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-27T05:28:41.622Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
+    "status": "accepted",
+    "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+    "source_name": "BBC World",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-27T05:28:41.622Z",
+    "score": 62,
+    "summary": "The BBC's Jake Kwon cooks Korean dishes while explaining why traditional restaurants are slowly disappearing across the country.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d622/live/21b5d0e0-fda9-11f1-83aa-1be806eb3ef7.jpg",
+    "article_published_at": "2026-12-26T23:06:43.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+    "status": "accepted",
+    "title": "Korean food is having a global moment - but is struggling at home",
+    "source_name": "BBC News",
+    "language": "en",
+    "section": "novinky",
+    "first_seen_at": "2026-12-27T05:28:41.622Z",
+    "score": 60,
+    "summary": "Korean food is enjoying a global moment, yet its unique culinary traditions that have long defined it are becoming harder to keep alive at home.",
+    "summary_cs": "",
+    "b1_level": "",
+    "simplified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg",
+    "article_published_at": "2026-12-26T23:05:52.000Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
+    "status": "rejected",
+    "first_seen_at": "2026-12-27T05:28:41.622Z"
   }
 ]
