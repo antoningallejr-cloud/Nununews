@@ -10,7 +10,7 @@
     "obrazek_url": "https://imgs.xkcd.com/comics/triple_slit_experiment.png",
     "popisek": "Finally, we can add a third slit to all our tiny experiments and stop having to worry about the stupid wavefunction.",
     "vydano": "2026-12-25T00:00:00.000Z",
-    "zkontrolovano_at": "2026-12-28T05:49:01.622Z"
+    "zkontrolovano_at": "2026-12-28T17:35:23.327Z"
   },
   {
     "klic": "smbc",
@@ -18,12 +18,12 @@
     "serie": "SMBC",
     "autor": "Zach Weinersmith",
     "archiv_url": "https://www.smbc-comics.com/",
-    "nazev": "Unhappy",
-    "odkaz": "https://www.smbc-comics.com/comic/unhappy",
-    "obrazek_url": "https://www.smbc-comics.com/comics/1798410294-20261227.webp",
-    "popisek": "Late in life he discovers his true passion was playing Solitaire on company time.",
-    "vydano": "2026-12-27T16:20:00.000Z",
-    "zkontrolovano_at": "2026-12-28T05:49:01.622Z"
+    "nazev": "Lean In",
+    "odkaz": "https://www.smbc-comics.com/comic/lean-in",
+    "obrazek_url": "https://www.smbc-comics.com/comics/1798459459-20261228.webp",
+    "popisek": "I was worried I wouldn't be able to come up with enough tech platitudes, but in the end I had to pick and choose.",
+    "vydano": "2026-12-28T12:05:00.000Z",
+    "zkontrolovano_at": "2026-12-28T17:35:23.327Z"
   },
   {
     "klic": "avian",
@@ -36,6 +36,6 @@
     "obrazek_url": "https://www.peppercarrot.com/0_sources/miniFantasyTheater/low-res/en_084_miniFantasyTheater.jpg",
     "popisek": "",
     "vydano": "2026-12-23T18:30:00.000Z",
-    "zkontrolovano_at": "2026-12-28T05:49:01.622Z"
+    "zkontrolovano_at": "2026-12-28T17:35:23.327Z"
   }
 ]
