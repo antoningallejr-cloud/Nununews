@@ -10,7 +10,7 @@
     "obrazek_url": "https://imgs.xkcd.com/comics/leap_seconds.png",
     "popisek": "Authorities are planning to mitigate the damage by adding extra leap days; after February 394th, 2028, we'll be back on schedule.",
     "vydano": "2026-12-28T00:00:00.000Z",
-    "zkontrolovano_at": "2026-12-29T06:15:14.851Z"
+    "zkontrolovano_at": "2026-12-29T17:34:19.740Z"
   },
   {
     "klic": "smbc",
@@ -18,12 +18,12 @@
     "serie": "SMBC",
     "autor": "Zach Weinersmith",
     "archiv_url": "https://www.smbc-comics.com/",
-    "nazev": "Lean In",
-    "odkaz": "https://www.smbc-comics.com/comic/lean-in",
-    "obrazek_url": "https://www.smbc-comics.com/comics/1798459459-20261228.webp",
-    "popisek": "I was worried I wouldn't be able to come up with enough tech platitudes, but in the end I had to pick and choose.",
-    "vydano": "2026-12-28T12:05:00.000Z",
-    "zkontrolovano_at": "2026-12-29T06:15:14.851Z"
+    "nazev": "Words Words Words",
+    "odkaz": "https://www.smbc-comics.com/comic/words-words-words",
+    "obrazek_url": "https://www.smbc-comics.com/comics/1798517856-20261229.webp",
+    "popisek": "I like to read Beyond The Headline.",
+    "vydano": "2026-12-29T16:20:00.000Z",
+    "zkontrolovano_at": "2026-12-29T17:34:19.740Z"
   },
   {
     "klic": "avian",
@@ -36,6 +36,6 @@
     "obrazek_url": "https://www.peppercarrot.com/0_sources/miniFantasyTheater/low-res/en_084_miniFantasyTheater.jpg",
     "popisek": "",
     "vydano": "2026-12-23T18:30:00.000Z",
-    "zkontrolovano_at": "2026-12-29T06:15:14.851Z"
+    "zkontrolovano_at": "2026-12-29T17:34:19.740Z"
   }
 ]
