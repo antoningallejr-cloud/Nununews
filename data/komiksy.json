@@ -10,7 +10,7 @@
     "obrazek_url": "https://imgs.xkcd.com/comics/leap_seconds.png",
     "popisek": "Authorities are planning to mitigate the damage by adding extra leap days; after February 394th, 2028, we'll be back on schedule.",
     "vydano": "2026-12-28T00:00:00.000Z",
-    "zkontrolovano_at": "2026-12-30T05:42:32.020Z"
+    "zkontrolovano_at": "2026-12-30T17:30:50.773Z"
   },
   {
     "klic": "smbc",
@@ -18,12 +18,12 @@
     "serie": "SMBC",
     "autor": "Zach Weinersmith",
     "archiv_url": "https://www.smbc-comics.com/",
-    "nazev": "Words Words Words",
-    "odkaz": "https://www.smbc-comics.com/comic/words-words-words",
-    "obrazek_url": "https://www.smbc-comics.com/comics/1798517856-20261229.webp",
-    "popisek": "I like to read Beyond The Headline.",
-    "vydano": "2026-12-29T16:20:00.000Z",
-    "zkontrolovano_at": "2026-12-30T05:42:32.020Z"
+    "nazev": "Emotion",
+    "odkaz": "https://www.smbc-comics.com/comic/emotion-5",
+    "obrazek_url": "https://www.smbc-comics.com/comics/1798600615-20261230.webp",
+    "popisek": "Later he outsources all ego to developing world laborers and achieves total oneness.",
+    "vydano": "2026-12-30T16:20:00.000Z",
+    "zkontrolovano_at": "2026-12-30T17:30:50.773Z"
   },
   {
     "klic": "avian",
@@ -31,11 +31,11 @@
     "serie": "Avian Intelligence",
     "autor": "David Revoy",
     "archiv_url": "https://www.peppercarrot.com/en/webcomics/miniFantasyTheater__Avian-Intelligence.html",
-    "nazev": "84. Profit Strategy",
-    "odkaz": "https://www.peppercarrot.com/en/miniFantasyTheater/084.html",
-    "obrazek_url": "https://www.peppercarrot.com/0_sources/miniFantasyTheater/low-res/en_084_miniFantasyTheater.jpg",
+    "nazev": "85. Destination Unknown",
+    "odkaz": "https://www.peppercarrot.com/en/miniFantasyTheater/085.html",
+    "obrazek_url": "https://www.peppercarrot.com/0_sources/miniFantasyTheater/low-res/en_085_miniFantasyTheater.jpg",
     "popisek": "",
-    "vydano": "2026-12-23T18:30:00.000Z",
-    "zkontrolovano_at": "2026-12-30T05:42:32.020Z"
+    "vydano": "2026-12-30T18:30:00.000Z",
+    "zkontrolovano_at": "2026-12-30T17:30:50.773Z"
   }
 ]
