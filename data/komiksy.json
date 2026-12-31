@@ -10,7 +10,7 @@
     "obrazek_url": "https://imgs.xkcd.com/comics/full_control.png",
     "popisek": "Unfortunately, the correlation was exactly zero; the field of statistics is grappling with the news that the null hypothesis is correct after all.",
     "vydano": "2026-12-30T00:00:00.000Z",
-    "zkontrolovano_at": "2026-12-31T05:41:39.378Z"
+    "zkontrolovano_at": "2026-12-31T17:35:03.490Z"
   },
   {
     "klic": "smbc",
@@ -18,12 +18,12 @@
     "serie": "SMBC",
     "autor": "Zach Weinersmith",
     "archiv_url": "https://www.smbc-comics.com/",
-    "nazev": "Emotion",
-    "odkaz": "https://www.smbc-comics.com/comic/emotion-5",
-    "obrazek_url": "https://www.smbc-comics.com/comics/1798600615-20261230.webp",
-    "popisek": "Later he outsources all ego to developing world laborers and achieves total oneness.",
-    "vydano": "2026-12-30T16:20:00.000Z",
-    "zkontrolovano_at": "2026-12-31T05:41:39.378Z"
+    "nazev": "Hero",
+    "odkaz": "https://www.smbc-comics.com/comic/hero",
+    "obrazek_url": "https://www.smbc-comics.com/comics/1798678899-20261231.webp",
+    "popisek": "Grant me that it's clever the way he enters by going up then coming right back down.",
+    "vydano": "2026-12-31T16:20:00.000Z",
+    "zkontrolovano_at": "2026-12-31T17:35:03.490Z"
   },
   {
     "klic": "avian",
@@ -36,6 +36,6 @@
     "obrazek_url": "https://www.peppercarrot.com/0_sources/miniFantasyTheater/low-res/en_085_miniFantasyTheater.jpg",
     "popisek": "",
     "vydano": "2026-12-30T18:30:00.000Z",
-    "zkontrolovano_at": "2026-12-31T05:41:39.378Z"
+    "zkontrolovano_at": "2026-12-31T17:35:03.490Z"
   }
 ]
